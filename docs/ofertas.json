@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Processador manual 500 ml com 3 lâminas, para picar alho, cebola e legumes",
+      "link": "https://s.shopee.com.br/W8bC8byb3",
+      "preco": "R$ 14,99",
+      "conferido": "29/11 18:36",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "processador-manual-500ml-3-laminas-aquiutil",
+      "foto": "img/processador-manual-500ml-3-laminas-aquiutil.jpg"
+    },
+    {
       "nome": "Cortador de frutas e legumes Fasini, 9 peças em inox com formatos (estrela, coração, flor, urso)",
       "link": "https://meli.la/28VbuwU",
       "preco": "R$ 24,62",
@@ -418,17 +428,6 @@
       "categoria": "organizacao",
       "id": "caixa-saco-organizador-cobertor-guarda-roupa-tiko",
       "foto": "img/caixa-saco-organizador-cobertor-guarda-roupa-tiko.jpg"
-    },
-    {
-      "nome": "Jogo de talheres inox 24 peças (faqueiro com garfo, faca e colher)",
-      "preco": "a partir de R$ 39,99",
-      "link": "https://s.shopee.com.br/6AmhzNAt96",
-      "conferido": "19/11 19:07",
-      "ano": 2026,
-      "detalhe": "Nota 4,9 com 1,6 mil+ vendidos",
-      "categoria": "cozinha",
-      "id": "kit-24-talheres-inox-belifou",
-      "foto": "img/kit-24-talheres-inox-belifou.jpg"
     }
   ]
 }

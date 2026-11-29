@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Cortador de frutas e legumes Fasini, 9 peças em inox com formatos (estrela, coração, flor, urso)",
+      "link": "https://meli.la/28VbuwU",
+      "preco": "R$ 24,62",
+      "conferido": "29/11 11:10",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "cortador-frutas-legumes-fasini-9-formatos",
+      "foto": "img/cortador-frutas-legumes-fasini-9-formatos.jpg"
+    },
+    {
       "nome": "Liquidificador Britânia BLQ970P Turbo, 900 W, 2,6 L, 4 lâminas",
       "link": "https://s.shopee.com.br/5VXDxdFdCi",
       "preco": "R$ 99,90",
@@ -419,17 +429,6 @@
       "categoria": "cozinha",
       "id": "kit-24-talheres-inox-belifou",
       "foto": "img/kit-24-talheres-inox-belifou.jpg"
-    },
-    {
-      "nome": "Escova sanitária de silicone 2 em 1 com base, para vaso sanitário",
-      "preco": "a partir de R$ 13,99",
-      "link": "https://s.shopee.com.br/BVUq3f4Oe",
-      "conferido": "19/11 17:36",
-      "ano": 2026,
-      "detalhe": "Nota 4,8 com 7,8 mil+ vendidos",
-      "categoria": "organizacao",
-      "id": "escova-sanitaria-silicone-2em1-base-ocasa",
-      "foto": "img/escova-sanitaria-silicone-2em1-base-ocasa.jpg"
     }
   ]
 }

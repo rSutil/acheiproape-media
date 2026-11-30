@@ -1,6 +1,17 @@
 {
   "ofertas": [
     {
+      "nome": "Kit 10 escovas finas para limpar e desentupir os furos do chuveiro",
+      "link": "https://s.shopee.com.br/4fyBk8Igl8",
+      "preco": "R$ 11,90",
+      "conferido": "30/11 17:37",
+      "ano": 2026,
+      "detalhe": "Shopee · 248 vendidos · nota 4,9",
+      "categoria": "banheiro",
+      "id": "kit-10-escovas-desentupir-chuveiro-vincee",
+      "foto": "img/kit-10-escovas-desentupir-chuveiro-vincee.jpg"
+    },
+    {
       "nome": "Suporte para tampa de panela e porta-colher de bancada, organizador de cozinha",
       "link": "https://s.shopee.com.br/AAJ8IDBgn7",
       "preco": "R$ 17,99",
@@ -417,17 +428,6 @@
       "categoria": "organizacao",
       "id": "kit-lava-azulejo-esfregao-rodo-abrasivo-casa-utilidades",
       "foto": "img/kit-lava-azulejo-esfregao-rodo-abrasivo-casa-utilidades.jpg"
-    },
-    {
-      "nome": "Garrafa térmica para café 1 L com cabo de madeira",
-      "link": "https://s.shopee.com.br/3VlyP8rX5P",
-      "preco": "R$ 43,99",
-      "conferido": "20/11 11:53",
-      "ano": 2026,
-      "detalhe": "Nota 4,8 com 5,9 mil+ vendidos",
-      "categoria": "cozinha",
-      "id": "garrafa-termica-cabo-madeira-cafe-1l-sellneeds",
-      "foto": "img/garrafa-termica-cabo-madeira-cafe-1l-sellneeds.jpg"
     }
   ]
 }

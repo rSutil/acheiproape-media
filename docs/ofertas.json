@@ -1,6 +1,17 @@
 {
   "ofertas": [
     {
+      "nome": "Suporte para tampa de panela e porta-colher de bancada, organizador de cozinha",
+      "link": "https://s.shopee.com.br/AAJ8IDBgn7",
+      "preco": "R$ 17,99",
+      "conferido": "30/11 11:52",
+      "ano": 2026,
+      "detalhe": "Shopee · 200 vendidos · nota 4,9",
+      "categoria": "cozinha",
+      "id": "suporte-tampa-panela-porta-colher-bancada-ca-solucoes",
+      "foto": "img/suporte-tampa-panela-porta-colher-bancada-ca-solucoes.jpg"
+    },
+    {
       "nome": "Kit 4 acessórios para banheiro Stander, quadrado preto em metal: papeleira, 2 porta-toalhas e cabide",
       "link": "https://s.shopee.com.br/AUvyh7cPpk",
       "preco": "R$ 24,05",
@@ -417,17 +428,6 @@
       "categoria": "cozinha",
       "id": "garrafa-termica-cabo-madeira-cafe-1l-sellneeds",
       "foto": "img/garrafa-termica-cabo-madeira-cafe-1l-sellneeds.jpg"
-    },
-    {
-      "nome": "Kit duo para pia do banheiro: porta-sabonete líquido e porta-escovas com bandeja coletora",
-      "link": "https://s.shopee.com.br/6fj0Arz5U5",
-      "preco": "R$ 19,60",
-      "conferido": "20/11 09:44",
-      "ano": 2026,
-      "detalhe": "Nota 5 com 807 vendidos",
-      "categoria": "banheiro",
-      "id": "kit-duo-banheiro-porta-sabonete-escovas-bandeja-basica",
-      "foto": "img/kit-duo-banheiro-porta-sabonete-escovas-bandeja-basica.jpg"
     }
   ]
 }

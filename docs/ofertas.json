@@ -1,6 +1,17 @@
 {
   "ofertas": [
     {
+      "nome": "Kit 4 acessórios para banheiro Stander, quadrado preto em metal: papeleira, 2 porta-toalhas e cabide",
+      "link": "https://s.shopee.com.br/AUvyh7cPpk",
+      "preco": "R$ 24,05",
+      "conferido": "30/11 09:52",
+      "ano": 2026,
+      "detalhe": "Shopee · 977 vendidos · nota 4,9",
+      "categoria": "banheiro",
+      "id": "kit-4-acessorios-banheiro-stander-preto-tony-metais",
+      "foto": "img/kit-4-acessorios-banheiro-stander-preto-tony-metais.jpg"
+    },
+    {
       "nome": "Processador manual 500 ml com 3 lâminas, para picar alho, cebola e legumes",
       "link": "https://s.shopee.com.br/W8bC8byb3",
       "preco": "R$ 14,99",
@@ -417,17 +428,6 @@
       "categoria": "banheiro",
       "id": "kit-duo-banheiro-porta-sabonete-escovas-bandeja-basica",
       "foto": "img/kit-duo-banheiro-porta-sabonete-escovas-bandeja-basica.jpg"
-    },
-    {
-      "nome": "Caixa saco organizador para cobertor e roupa de cama, anti-poeira e umidade",
-      "preco": "a partir de R$ 13,81",
-      "link": "https://s.shopee.com.br/3g5N0WI8g3",
-      "conferido": "19/11 21:38",
-      "ano": 2026,
-      "detalhe": "Nota 4,9 com 8,9 mil+ vendidos",
-      "categoria": "organizacao",
-      "id": "caixa-saco-organizador-cobertor-guarda-roupa-tiko",
-      "foto": "img/caixa-saco-organizador-cobertor-guarda-roupa-tiko.jpg"
     }
   ]
 }

@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Kit 10 petisqueiras barquinha (canoa) brancas, para servir à mesa",
+      "preco": "R$ 19,98",
+      "link": "https://s.shopee.com.br/9pgJUaSdnn",
+      "conferido": "01/12 19:15",
+      "categoria": "cozinha",
+      "ano": 2026,
+      "id": "kit-10-petisqueira-barquinha-canoa-atenas",
+      "foto": "img/kit-10-petisqueira-barquinha-canoa-atenas.jpg"
+    },
+    {
       "nome": "Escova de limpeza 5 em 1 com alça longa, para garrafas, copos e canudos",
       "preco": "R$ 19,99",
       "link": "https://s.shopee.com.br/60TavWhdcx",
@@ -413,17 +423,6 @@
       "categoria": "cozinha",
       "id": "kit-porta-mantimentos-9-pecas-economico-tpw",
       "foto": "img/kit-porta-mantimentos-9-pecas-economico-tpw.jpg"
-    },
-    {
-      "nome": "Cesta suspensa de parede trançada, organizadora e decorativa",
-      "preco": "R$ 24,90",
-      "link": "https://meli.la/15ytMYB",
-      "conferido": "21/11 21:08",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · +500 vendidos · nota 4,8",
-      "categoria": "decor",
-      "id": "cesta-suspensa-parede-trancada-decorativa-palha",
-      "foto": "img/cesta-suspensa-parede-trancada-decorativa-palha.jpg"
     }
   ]
 }

@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Relógio de parede analógico redondo 24 cm preto clássico",
+      "preco": "R$ 30,00",
+      "link": "https://meli.la/1nghR3k",
+      "conferido": "30/11 21:44",
+      "categoria": "decor",
+      "ano": 2026,
+      "id": "relogio-parede-redondo-24cm-preto-classico",
+      "foto": "img/relogio-parede-redondo-24cm-preto-classico.jpg"
+    },
+    {
       "nome": "Kit 3 saladeiras ovais com tampa, 3 L, para servir e guardar",
       "preco": "a partir de R$ 28,30",
       "link": "https://meli.la/1VhnZNQ",
@@ -417,17 +427,6 @@
       "categoria": "decor",
       "id": "abajur-recarregavel-touch-retratil-aco-led-nova-link",
       "foto": "img/abajur-recarregavel-touch-retratil-aco-led-nova-link.jpg"
-    },
-    {
-      "nome": "Jogo com 6 pratos rasos de 26 cm, Opaline branco liso",
-      "preco": "R$ 54,90",
-      "link": "https://s.shopee.com.br/2VtPcdg28w",
-      "conferido": "20/11 19:12",
-      "ano": 2026,
-      "detalhe": "Shopee · 2,2 mil+ vendidos · nota 4,7",
-      "categoria": "cozinha",
-      "id": "jogo-6-pratos-rasos-26cm-opaline-branco",
-      "foto": "img/jogo-6-pratos-rasos-26cm-opaline-branco.jpg"
     }
   ]
 }

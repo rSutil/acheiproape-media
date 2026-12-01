@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Peneira grande de inox 20 cm para cozinha, para coar e escorrer",
+      "preco": "R$ 23,50",
+      "link": "https://meli.la/1ewun9r",
+      "conferido": "01/12 11:49",
+      "categoria": "cozinha",
+      "ano": 2026,
+      "id": "peneira-inox-20cm-bulmex",
+      "foto": "img/peneira-inox-20cm-bulmex.jpg"
+    },
+    {
       "nome": "Separador de cabides de acrílico, 10 unidades, para dividir as roupas por tipo no guarda-roupa",
       "preco": "R$ 26,80",
       "link": "https://meli.la/174E73o",
@@ -415,17 +425,6 @@
       "categoria": "organizacao",
       "id": "porta-xicaras-suspenso-8-boutique-home",
       "foto": "img/porta-xicaras-suspenso-8-boutique-home.jpg"
-    },
-    {
-      "nome": "Varal sanfonado de parede 60 cm em alumínio, recolhível (Ordez)",
-      "preco": "R$ 49,90",
-      "link": "https://meli.la/2XLBsu9",
-      "conferido": "21/11 10:08",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · +1000 vendidos · nota 4,7",
-      "categoria": "organizacao",
-      "id": "varal-sanfonado-parede-60cm-aluminio-ordez",
-      "foto": "img/varal-sanfonado-parede-60cm-aluminio-ordez.jpg"
     }
   ]
 }

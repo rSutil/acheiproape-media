@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Separador de cabides de acrílico, 10 unidades, para dividir as roupas por tipo no guarda-roupa",
+      "preco": "R$ 26,80",
+      "link": "https://meli.la/174E73o",
+      "conferido": "01/12 09:37",
+      "categoria": "organizacao",
+      "ano": 2026,
+      "id": "separador-cabides-acrilico-10un-atrmshopping",
+      "foto": "img/separador-cabides-acrilico-10un-atrmshopping.jpg"
+    },
+    {
       "nome": "Relógio de parede analógico redondo 24 cm preto clássico",
       "preco": "R$ 30,00",
       "link": "https://meli.la/1nghR3k",
@@ -416,17 +426,6 @@
       "categoria": "organizacao",
       "id": "varal-sanfonado-parede-60cm-aluminio-ordez",
       "foto": "img/varal-sanfonado-parede-60cm-aluminio-ordez.jpg"
-    },
-    {
-      "nome": "Abajur recarregável touch, retrátil, em aço, com LED branco quente ajustável (USB)",
-      "preco": "R$ 29,99",
-      "link": "https://s.shopee.com.br/2VtRDFW5IG",
-      "conferido": "20/11 21:40",
-      "ano": 2026,
-      "detalhe": "Shopee · 4,9 mil+ vendidos · nota 4,8",
-      "categoria": "decor",
-      "id": "abajur-recarregavel-touch-retratil-aco-led-nova-link",
-      "foto": "img/abajur-recarregavel-touch-retratil-aco-led-nova-link.jpg"
     }
   ]
 }

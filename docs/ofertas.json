@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Escova de limpeza 5 em 1 com alça longa, para garrafas, copos e canudos",
+      "preco": "R$ 19,99",
+      "link": "https://s.shopee.com.br/60TavWhdcx",
+      "conferido": "01/12 17:52",
+      "categoria": "cozinha",
+      "ano": 2026,
+      "id": "escova-limpeza-5em1-garrafas-copos-onxe",
+      "foto": "img/escova-limpeza-5em1-garrafas-copos-onxe.jpg"
+    },
+    {
       "nome": "Peneira grande de inox 20 cm para cozinha, para coar e escorrer",
       "preco": "R$ 23,50",
       "link": "https://meli.la/1ewun9r",
@@ -414,17 +424,6 @@
       "categoria": "decor",
       "id": "cesta-suspensa-parede-trancada-decorativa-palha",
       "foto": "img/cesta-suspensa-parede-trancada-decorativa-palha.jpg"
-    },
-    {
-      "nome": "Porta-xícaras suspenso para 8 xícaras, encaixa na prateleira do armário",
-      "preco": "R$ 20,99",
-      "link": "https://s.shopee.com.br/7puzA8gZQ9",
-      "conferido": "21/11 17:37",
-      "ano": 2026,
-      "detalhe": "Shopee · 735 vendidos · nota 4,9",
-      "categoria": "organizacao",
-      "id": "porta-xicaras-suspenso-8-boutique-home",
-      "foto": "img/porta-xicaras-suspenso-8-boutique-home.jpg"
     }
   ]
 }

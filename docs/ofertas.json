@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Jogo 6 copos baixos Diamond 300 ml de vidro grosso",
+      "preco": "R$ 28,98",
+      "link": "https://s.shopee.com.br/AAJBUMlPZJ",
+      "conferido": "02/12 19:09",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "jogo-6-copos-baixos-diamond-300ml-pratitudo",
+      "foto": "img/jogo-6-copos-baixos-diamond-300ml-pratitudo.jpg"
+    },
+    {
       "nome": "Varal de chão dobrável 3 andares com rodinhas, portátil",
       "preco": "R$ 76,34",
       "link": "https://s.shopee.com.br/1W1DAONsWY",
@@ -410,17 +420,6 @@
       "categoria": "cozinha",
       "id": "escorredor-aco-inox-28cm-grand",
       "foto": "img/escorredor-aco-inox-28cm-grand.jpg"
-    },
-    {
-      "nome": "Kit 3 potes porta-algodão e cotonete de acrílico com tampa, transparentes",
-      "preco": "R$ 29,69",
-      "link": "https://meli.la/2QZvV2r",
-      "conferido": "23/11 09:43",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · +5 mil vendidos · nota 4,8",
-      "categoria": "banheiro",
-      "id": "kit-3-porta-algodao-cotonete-acrilico-banheiro",
-      "foto": "img/kit-3-porta-algodao-cotonete-acrilico-banheiro.jpg"
     }
   ]
 }

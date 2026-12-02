@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Varal de chão dobrável 3 andares com rodinhas, portátil",
+      "preco": "R$ 76,34",
+      "link": "https://s.shopee.com.br/1W1DAONsWY",
+      "conferido": "02/12 17:39",
+      "ano": 2026,
+      "categoria": "organizacao",
+      "id": "varal-chao-3-andares-dobravel-naweb",
+      "foto": "img/varal-chao-3-andares-dobravel-naweb.jpg"
+    },
+    {
       "nome": "Kit 2 bonsais artificiais nuvem com vaso verde, para mesa, rack ou escritório",
       "preco": "R$ 33,99",
       "link": "https://meli.la/2WM5VY9",
@@ -411,17 +421,6 @@
       "categoria": "banheiro",
       "id": "kit-3-porta-algodao-cotonete-acrilico-banheiro",
       "foto": "img/kit-3-porta-algodao-cotonete-acrilico-banheiro.jpg"
-    },
-    {
-      "nome": "Cortador de legumes 16 em 1 com recipiente coletor: fatiador, ralador, picador e descascador",
-      "preco": "R$ 38,90",
-      "link": "https://meli.la/1brhJGK",
-      "conferido": "22/11 18:40",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · +1000 vendidos · nota 4,7",
-      "categoria": "cozinha",
-      "id": "cortador-legumes-16em1-recipiente-coletor-ml",
-      "foto": "img/cortador-legumes-16em1-recipiente-coletor-ml.jpg"
     }
   ]
 }

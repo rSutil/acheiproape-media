@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Kit 2 bonsais artificiais nuvem com vaso verde, para mesa, rack ou escritório",
+      "preco": "R$ 33,99",
+      "link": "https://meli.la/2WM5VY9",
+      "conferido": "01/12 21:45",
+      "ano": 2026,
+      "categoria": "decor",
+      "id": "kit-2-bonsai-artificial-nuvem-vaso-siriloko",
+      "foto": "img/kit-2-bonsai-artificial-nuvem-vaso-siriloko.jpg"
+    },
+    {
       "nome": "Kit 10 petisqueiras barquinha (canoa) brancas, para servir à mesa",
       "preco": "R$ 19,98",
       "link": "https://s.shopee.com.br/9pgJUaSdnn",
@@ -412,17 +422,6 @@
       "categoria": "cozinha",
       "id": "cortador-legumes-16em1-recipiente-coletor-ml",
       "foto": "img/cortador-legumes-16em1-recipiente-coletor-ml.jpg"
-    },
-    {
-      "nome": "Kit porta-mantimentos 9 peças com etiquetas, para arroz, feijão, açúcar, café e sal",
-      "preco": "R$ 37,19",
-      "link": "https://meli.la/2qdJSB2",
-      "conferido": "22/11 11:15",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · +1000 vendidos · nota 4,7",
-      "categoria": "cozinha",
-      "id": "kit-porta-mantimentos-9-pecas-economico-tpw",
-      "foto": "img/kit-porta-mantimentos-9-pecas-economico-tpw.jpg"
     }
   ]
 }

@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Espelho redondo decorativo Adnet com alça de couro, para sala, quarto ou banheiro",
+      "preco": "a partir de R$ 22,90",
+      "link": "https://s.shopee.com.br/9fMutTvEmT",
+      "conferido": "02/12 21:44",
+      "ano": 2026,
+      "categoria": "decor",
+      "id": "espelho-redondo-adnet-alca-couro-eddias",
+      "foto": "img/espelho-redondo-adnet-alca-couro-eddias.jpg"
+    },
+    {
       "nome": "Jogo 6 copos baixos Diamond 300 ml de vidro grosso",
       "preco": "R$ 28,98",
       "link": "https://s.shopee.com.br/AAJBUMlPZJ",
@@ -409,17 +419,6 @@
       "categoria": "organizacao",
       "id": "kit-5-panos-prato-algodao-xadrez-laune-haus",
       "foto": "img/kit-5-panos-prato-algodao-xadrez-laune-haus.jpg"
-    },
-    {
-      "nome": "Escorredor de aço inox 28 cm, prateado",
-      "preco": "R$ 23,50",
-      "link": "https://meli.la/1guqSgn",
-      "conferido": "23/11 11:52",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · +1000 vendidos · nota 4,8",
-      "categoria": "cozinha",
-      "id": "escorredor-aco-inox-28cm-grand",
-      "foto": "img/escorredor-aco-inox-28cm-grand.jpg"
     }
   ]
 }

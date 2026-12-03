@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Cafeteira elétrica Mondial Dolce Arome C-30, 18 xícaras, preta",
+      "preco": "R$ 106,29",
+      "link": "https://s.shopee.com.br/8pnpUYwqdb",
+      "conferido": "03/12 19:14",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "cafeteira-eletrica-mondial-dolce-arome-c30-magalu",
+      "foto": "img/cafeteira-eletrica-mondial-dolce-arome-c30-magalu.jpg"
+    },
+    {
       "nome": "Conjunto de potes de vidro hermético 640 ml com tampa 4 travas, para marmita",
       "preco": "a partir de R$ 29,90",
       "link": "https://s.shopee.com.br/4LLQ8Bco0I",
@@ -406,17 +416,6 @@
       "categoria": "banheiro",
       "id": "kit-2-tapetes-magicos-banheiro-antiderrapante-absorvente",
       "foto": "img/kit-2-tapetes-magicos-banheiro-antiderrapante-absorvente.jpg"
-    },
-    {
-      "nome": "Vaso de vidro 23 cm para flores e plantas, transparente",
-      "preco": "R$ 39,90",
-      "link": "https://meli.la/32GcDgQ",
-      "conferido": "23/11 21:43",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · +5 mil vendidos · nota 4,9",
-      "categoria": "decor",
-      "id": "vaso-vidro-23cm-flores-plantas",
-      "foto": "img/vaso-vidro-23cm-flores-plantas.jpg"
     }
   ]
 }

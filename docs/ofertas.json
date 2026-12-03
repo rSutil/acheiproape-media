@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Conjunto de potes de vidro hermético 640 ml com tampa 4 travas, para marmita",
+      "preco": "a partir de R$ 29,90",
+      "link": "https://s.shopee.com.br/4LLQ8Bco0I",
+      "conferido": "03/12 11:50",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "potes-vidro-hermetico-640ml-4-travas-larsul",
+      "foto": "img/potes-vidro-hermetico-640ml-4-travas-larsul.jpg"
+    },
+    {
       "nome": "Sapateira vertical de pendurar atrás da porta, 24 bolsos, bege",
       "preco": "R$ 37,89",
       "link": "https://meli.la/2yLjSaD",
@@ -407,17 +417,6 @@
       "categoria": "decor",
       "id": "vaso-vidro-23cm-flores-plantas",
       "foto": "img/vaso-vidro-23cm-flores-plantas.jpg"
-    },
-    {
-      "nome": "Ventilador de mesa Mondial VSP-30-B, 30 cm, 6 pás e 3 velocidades",
-      "preco": "R$ 116,91",
-      "link": "https://s.shopee.com.br/W8RcJufC5",
-      "conferido": "23/11 19:13",
-      "ano": 2026,
-      "detalhe": "Shopee · 4,2 mil+ vendidos · nota 4,9",
-      "categoria": "decor",
-      "id": "ventilador-mesa-mondial-vsp-30-b-30cm-dutra",
-      "foto": "img/ventilador-mesa-mondial-vsp-30-b-30cm-dutra.jpg"
     }
   ]
 }

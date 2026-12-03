@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Sapateira vertical de pendurar atrás da porta, 24 bolsos, bege",
+      "preco": "R$ 37,89",
+      "link": "https://meli.la/2yLjSaD",
+      "conferido": "03/12 09:37",
+      "ano": 2026,
+      "categoria": "organizacao",
+      "id": "sapateira-vertical-24-bolsos-guarde-bem",
+      "foto": "img/sapateira-vertical-24-bolsos-guarde-bem.jpg"
+    },
+    {
       "nome": "Espelho redondo decorativo Adnet com alça de couro, para sala, quarto ou banheiro",
       "preco": "a partir de R$ 22,90",
       "link": "https://s.shopee.com.br/9fMutTvEmT",
@@ -408,17 +418,6 @@
       "categoria": "decor",
       "id": "ventilador-mesa-mondial-vsp-30-b-30cm-dutra",
       "foto": "img/ventilador-mesa-mondial-vsp-30-b-30cm-dutra.jpg"
-    },
-    {
-      "nome": "Kit 5 panos de prato de algodão xadrez branco, 70 x 40 cm (Laune Haus)",
-      "preco": "R$ 35,90",
-      "link": "https://meli.la/2WFy7jk",
-      "conferido": "23/11 17:38",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · +10 mil vendidos · nota 4,8",
-      "categoria": "organizacao",
-      "id": "kit-5-panos-prato-algodao-xadrez-laune-haus",
-      "foto": "img/kit-5-panos-prato-algodao-xadrez-laune-haus.jpg"
     }
   ]
 }

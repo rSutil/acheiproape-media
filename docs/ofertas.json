@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Frigideira cerâmica antiaderente para fogão a gás, elétrico e indução",
+      "preco": "a partir de R$ 49,99",
+      "link": "https://s.shopee.com.br/6fjMW0wGn2",
+      "conferido": "04/12 19:12",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "frigideira-ceramica-antiaderente-inducao-vyrox",
+      "foto": "img/frigideira-ceramica-antiaderente-inducao-vyrox.jpg"
+    },
+    {
       "nome": "Porta-queijo minas hermético com escorredor de soro e tampa preta",
       "preco": "R$ 20,00",
       "link": "https://meli.la/2S96j6J",
@@ -403,17 +413,6 @@
       "categoria": "cozinha",
       "id": "kit-4-silicone-concha-colher-escumadeira-espatula-eqline",
       "foto": "img/kit-4-silicone-concha-colher-escumadeira-espatula-eqline.jpg"
-    },
-    {
-      "nome": "Kit 10 panos de microfibra 30×30, cores sortidas",
-      "preco": "R$ 26,98",
-      "link": "https://meli.la/1UUFhND",
-      "conferido": "24/11 17:45",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · +5 mil vendidos",
-      "categoria": "organizacao",
-      "id": "kit-10-panos-microfibra-alta-absorcao-multiuso-nao-risca",
-      "foto": "img/kit-10-panos-microfibra-alta-absorcao-multiuso-nao-risca.jpg"
     }
   ]
 }

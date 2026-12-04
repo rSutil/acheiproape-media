@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Porta-queijo minas hermético com escorredor de soro e tampa preta",
+      "preco": "R$ 20,00",
+      "link": "https://meli.la/2S96j6J",
+      "conferido": "04/12 11:47",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "porta-queijo-minas-hermetico-escorredor-soro-inox",
+      "foto": "img/porta-queijo-minas-hermetico-escorredor-soro-inox.jpg"
+    },
+    {
       "nome": "Kit 4 capas de almofada decorativas de Natal (Papai Noel, boneco de neve e rena)",
       "preco": "R$ 38,17",
       "link": "https://s.shopee.com.br/1LhoYr5v1q",
@@ -404,17 +414,6 @@
       "categoria": "organizacao",
       "id": "kit-10-panos-microfibra-alta-absorcao-multiuso-nao-risca",
       "foto": "img/kit-10-panos-microfibra-alta-absorcao-multiuso-nao-risca.jpg"
-    },
-    {
-      "nome": "Porta-talher portátil para marmita com garfo, faca e colher",
-      "preco": "R$ 21,76",
-      "link": "https://meli.la/2tXK4hQ",
-      "conferido": "24/11 11:52",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · +5 mil vendidos · nota 4,6",
-      "categoria": "cozinha",
-      "id": "porta-talher-portatil-marmita-garfo-faca-colher-branden",
-      "foto": "img/porta-talher-portatil-marmita-garfo-faca-colher-branden.jpg"
     }
   ]
 }

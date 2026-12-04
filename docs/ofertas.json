@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Kit 4 capas de almofada decorativas de Natal (Papai Noel, boneco de neve e rena)",
+      "preco": "R$ 38,17",
+      "link": "https://s.shopee.com.br/1LhoYr5v1q",
+      "conferido": "03/12 21:41",
+      "ano": 2026,
+      "categoria": "decor",
+      "id": "kit-4-capas-almofada-natal-45x45-bibili",
+      "foto": "img/kit-4-capas-almofada-natal-45x45-bibili.jpg"
+    },
+    {
       "nome": "Cafeteira elétrica Mondial Dolce Arome C-30, 18 xícaras, preta",
       "preco": "R$ 106,29",
       "link": "https://s.shopee.com.br/8pnpUYwqdb",
@@ -405,17 +415,6 @@
       "categoria": "cozinha",
       "id": "porta-talher-portatil-marmita-garfo-faca-colher-branden",
       "foto": "img/porta-talher-portatil-marmita-garfo-faca-colher-branden.jpg"
-    },
-    {
-      "nome": "Kit 2 tapetes mágicos para banheiro, de alta absorção",
-      "preco": "R$ 26,90",
-      "link": "https://meli.la/1vrFaYh",
-      "conferido": "24/11 09:41",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · +50 mil vendidos · nota 4,7",
-      "categoria": "banheiro",
-      "id": "kit-2-tapetes-magicos-banheiro-antiderrapante-absorvente",
-      "foto": "img/kit-2-tapetes-magicos-banheiro-antiderrapante-absorvente.jpg"
     }
   ]
 }

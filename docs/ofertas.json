@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Kit 2 prateleiras suspensas de madeira 50 cm com alça de couro",
+      "preco": "R$ 43,69",
+      "link": "https://meli.la/2hssZHA",
+      "conferido": "05/12 17:46",
+      "ano": 2026,
+      "categoria": "organizacao",
+      "id": "kit-2-prateleiras-suspensas-alca-couro-50cm-pesmah",
+      "foto": "img/kit-2-prateleiras-suspensas-alca-couro-50cm-pesmah.jpg"
+    },
+    {
       "nome": "Tapete de banheiro antiderrapante de bolinhas, várias cores",
       "preco": "a partir de R$ 17,59",
       "link": "https://s.shopee.com.br/9V3WHfAOiW",
@@ -400,17 +410,6 @@
       "categoria": "cozinha",
       "id": "ralador-grande-tramontina-inox-utilita",
       "foto": "img/ralador-grande-tramontina-inox-utilita.jpg"
-    },
-    {
-      "nome": "Kit 20 suportes adesivos (gancho) para quadro, sem prego e sem furo",
-      "preco": "R$ 19,68",
-      "link": "https://meli.la/2jt18ds",
-      "conferido": "25/11 09:41",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · +5 mil vendidos · nota 4,7",
-      "categoria": "organizacao",
-      "id": "kit-20-suportes-adesivos-quadro-sem-furo",
-      "foto": "img/kit-20-suportes-adesivos-quadro-sem-furo.jpg"
     }
   ]
 }

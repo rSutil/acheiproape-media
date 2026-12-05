@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Tapete de banheiro antiderrapante de bolinhas, várias cores",
+      "preco": "a partir de R$ 17,59",
+      "link": "https://s.shopee.com.br/9V3WHfAOiW",
+      "conferido": "05/12 10:11",
+      "ano": 2026,
+      "categoria": "banheiro",
+      "id": "tapete-banheiro-antiderrapante-bolinhas-mg-enxovais",
+      "foto": "img/tapete-banheiro-antiderrapante-bolinhas-mg-enxovais.jpg"
+    },
+    {
       "nome": "Kit 10 mini pinheiros nevados para decoração de Natal de mesa",
       "preco": "R$ 49,79",
       "link": "https://meli.la/2WMCsdG",
@@ -401,17 +411,6 @@
       "categoria": "organizacao",
       "id": "kit-20-suportes-adesivos-quadro-sem-furo",
       "foto": "img/kit-20-suportes-adesivos-quadro-sem-furo.jpg"
-    },
-    {
-      "nome": "Kit 2 luminárias LED bastão recarregáveis com sensor de movimento, marrom-claro",
-      "preco": "R$ 38,90",
-      "link": "https://meli.la/2nYnPtv",
-      "conferido": "24/11 21:45",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · +10 mil vendidos · nota 4,7",
-      "categoria": "decor",
-      "id": "kit-2-luminarias-led-bastao-recarregaveis-sensor-movimento",
-      "foto": "img/kit-2-luminarias-led-bastao-recarregaveis-sensor-movimento.jpg"
     }
   ]
 }

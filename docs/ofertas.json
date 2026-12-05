@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Kit 10 mini pinheiros nevados para decoração de Natal de mesa",
+      "preco": "R$ 49,79",
+      "link": "https://meli.la/2WMCsdG",
+      "conferido": "04/12 21:35",
+      "ano": 2026,
+      "categoria": "decor",
+      "id": "kit-10-mini-pinheiros-nevados-vila-natalina",
+      "foto": "img/kit-10-mini-pinheiros-nevados-vila-natalina.jpg"
+    },
+    {
       "nome": "Frigideira cerâmica antiaderente para fogão a gás, elétrico e indução",
       "preco": "a partir de R$ 49,99",
       "link": "https://s.shopee.com.br/6fjMW0wGn2",
@@ -402,17 +412,6 @@
       "categoria": "decor",
       "id": "kit-2-luminarias-led-bastao-recarregaveis-sensor-movimento",
       "foto": "img/kit-2-luminarias-led-bastao-recarregaveis-sensor-movimento.jpg"
-    },
-    {
-      "nome": "Kit 4 utensílios de silicone: concha, colher, escumadeira e espátula, preto",
-      "preco": "R$ 35,90",
-      "link": "https://meli.la/19c3Kps",
-      "conferido": "24/11 19:13",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · +500 vendidos · nota 4,8",
-      "categoria": "cozinha",
-      "id": "kit-4-silicone-concha-colher-escumadeira-espatula-eqline",
-      "foto": "img/kit-4-silicone-concha-colher-escumadeira-espatula-eqline.jpg"
     }
   ]
 }

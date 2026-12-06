@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Porta-temperos giratório com 12 potes de vidro, preto",
+      "preco": "R$ 43,49",
+      "link": "https://meli.la/1X3T3TG",
+      "conferido": "06/12 11:08",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "porta-temperos-giratorio-12-potes-vidro-wow-preto",
+      "foto": "img/porta-temperos-giratorio-12-potes-vidro-wow-preto.jpg"
+    },
+    {
       "nome": "Abajur de mesa Pama Decor com cúpula rústica e base de madeira imbuia",
       "preco": "R$ 65,22",
       "link": "https://meli.la/2yY88G7",
@@ -398,17 +408,6 @@
       "categoria": "cozinha",
       "id": "grill-sanduicheira-britania-fama-fgr01-750w",
       "foto": "img/grill-sanduicheira-britania-fama-fgr01-750w.jpg"
-    },
-    {
-      "nome": "Percarbonato 100% puro tira manchas para roupas brancas e coloridas",
-      "preco": "a partir de R$ 16,49",
-      "link": "https://s.shopee.com.br/7VIF9cn7IQ",
-      "conferido": "25/11 17:44",
-      "ano": 2026,
-      "detalhe": "Shopee · 56.020 vendidos · nota 4,9",
-      "categoria": "organizacao",
-      "id": "percarbonato-sodio-puro-tira-manchas-roupas",
-      "foto": "img/percarbonato-sodio-puro-tira-manchas-roupas.jpg"
     }
   ]
 }

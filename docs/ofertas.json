@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Abajur de mesa Pama Decor com cúpula rústica e base de madeira imbuia",
+      "preco": "R$ 65,22",
+      "link": "https://meli.la/2yY88G7",
+      "conferido": "05/12 21:08",
+      "ano": 2026,
+      "categoria": "decor",
+      "id": "abajur-mesa-pama-decor-russia-madeira-imbuia",
+      "foto": "img/abajur-mesa-pama-decor-russia-madeira-imbuia.jpg"
+    },
+    {
       "nome": "Kit 2 prateleiras suspensas de madeira 50 cm com alça de couro",
       "preco": "R$ 43,69",
       "link": "https://meli.la/2hssZHA",
@@ -399,17 +409,6 @@
       "categoria": "organizacao",
       "id": "percarbonato-sodio-puro-tira-manchas-roupas",
       "foto": "img/percarbonato-sodio-puro-tira-manchas-roupas.jpg"
-    },
-    {
-      "nome": "Ralador grande Tramontina inox para queijo, legumes e frutas",
-      "preco": "R$ 39,43",
-      "link": "https://meli.la/2Pfh14J",
-      "conferido": "25/11 11:48",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · +1.000 vendidos · nota 4,9",
-      "categoria": "cozinha",
-      "id": "ralador-grande-tramontina-inox-utilita",
-      "foto": "img/ralador-grande-tramontina-inox-utilita.jpg"
     }
   ]
 }

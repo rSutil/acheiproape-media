@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Kit 24 potes descartáveis 350 ml com tampa, para freezer e marmita",
+      "preco": "R$ 30,24",
+      "link": "https://meli.la/238yWaD",
+      "conferido": "06/12 18:38",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "kit-24-potes-descartaveis-350ml-freezer-marmita-embalagensweb",
+      "foto": "img/kit-24-potes-descartaveis-350ml-freezer-marmita-embalagensweb.jpg"
+    },
+    {
       "nome": "Porta-temperos giratório com 12 potes de vidro, preto",
       "preco": "R$ 43,49",
       "link": "https://meli.la/1X3T3TG",
@@ -397,17 +407,6 @@
       "categoria": "decor",
       "id": "kit-2-guirlandas-natal-verdes-30cm-laco",
       "foto": "img/kit-2-guirlandas-natal-verdes-30cm-laco.jpg"
-    },
-    {
-      "nome": "Grill e sanduicheira Britânia Fama FGR01 com revestimento cerâmico, 750W",
-      "preco": "R$ 49,90",
-      "link": "https://s.shopee.com.br/9fMjjPS7Lk",
-      "conferido": "25/11 19:14",
-      "ano": 2026,
-      "detalhe": "Shopee · 8.640 vendidos · nota 4,9",
-      "categoria": "cozinha",
-      "id": "grill-sanduicheira-britania-fama-fgr01-750w",
-      "foto": "img/grill-sanduicheira-britania-fama-fgr01-750w.jpg"
     }
   ]
 }

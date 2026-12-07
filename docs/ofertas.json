@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Ventilador de mesa Arno Ultra Silence Force VDBT, 6 pás",
+      "preco": "R$ 277,29",
+      "link": "https://meli.la/2ot42tN",
+      "conferido": "07/12 19:14",
+      "categoria": "decor",
+      "ano": 2026,
+      "id": "ventilador-mesa-arno-ultra-silence-force-vdbt",
+      "foto": "img/ventilador-mesa-arno-ultra-silence-force-vdbt.jpg"
+    },
+    {
       "nome": "Pano umedecido com álcool 70° Bacfree Coperalcool, refil",
       "preco": "R$ 17,49",
       "link": "https://meli.la/1mAN1zN",
@@ -393,16 +403,6 @@
       "categoria": "decor",
       "id": "manta-sofa-gigante-240x180-vesthouse",
       "foto": "img/manta-sofa-gigante-240x180-vesthouse.jpg"
-    },
-    {
-      "nome": "Aspirador de pó vertical Philco 2 em 1, 1300 W, PAS1450C",
-      "link": "https://s.shopee.com.br/3B9JBLBnQo",
-      "preco": "R$ 129,90",
-      "conferido": "27/11 19:11",
-      "ano": 2026,
-      "categoria": "organizacao",
-      "id": "aspirador-vertical-philco-2em1-1300w-pas1450c",
-      "foto": "img/aspirador-vertical-philco-2em1-1300w-pas1450c.jpg"
     }
   ]
 }

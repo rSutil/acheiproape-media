@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Pote hermético com 6 divisórias para geladeira, para frutas, legumes e frios",
+      "preco": "R$ 32,16",
+      "link": "https://meli.la/1aNBhvw",
+      "conferido": "07/12 11:53",
+      "categoria": "cozinha",
+      "ano": 2026,
+      "id": "pote-hermetico-6-divisorias-geladeira-kilate",
+      "foto": "img/pote-hermetico-6-divisorias-geladeira-kilate.jpg"
+    },
+    {
       "nome": "Saboneteira de inox adesiva para parede, sem furar",
       "preco": "R$ 11,99",
       "link": "https://s.shopee.com.br/6q2rVD01mz",
@@ -393,16 +403,6 @@
       "categoria": "banheiro",
       "id": "kit-escova-sanitaria-refis-descartaveis-brilho-novo",
       "foto": "img/kit-escova-sanitaria-refis-descartaveis-brilho-novo.jpg"
-    },
-    {
-      "nome": "Kit 10 potes de 1 L transparentes com tampa hermética, para marmita, micro-ondas e freezer",
-      "link": "https://meli.la/2cmgG6s",
-      "preco": "R$ 27,45",
-      "conferido": "27/11 11:48",
-      "ano": 2026,
-      "categoria": "cozinha",
-      "id": "kit-10-potes-1l-marmita-tampa-hermetica-ponte-lar",
-      "foto": "img/kit-10-potes-1l-marmita-tampa-hermetica-ponte-lar.jpg"
     }
   ]
 }

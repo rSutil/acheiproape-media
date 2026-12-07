@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Pano umedecido com álcool 70° Bacfree Coperalcool, refil",
+      "preco": "R$ 17,49",
+      "link": "https://meli.la/1mAN1zN",
+      "conferido": "07/12 17:39",
+      "categoria": "organizacao",
+      "ano": 2026,
+      "id": "pano-umedecido-alcool-70-bacfree-refil",
+      "foto": "img/pano-umedecido-alcool-70-bacfree-refil.jpg"
+    },
+    {
       "nome": "Pote hermético com 6 divisórias para geladeira, para frutas, legumes e frios",
       "preco": "R$ 32,16",
       "link": "https://meli.la/1aNBhvw",
@@ -393,16 +403,6 @@
       "categoria": "organizacao",
       "id": "aspirador-vertical-philco-2em1-1300w-pas1450c",
       "foto": "img/aspirador-vertical-philco-2em1-1300w-pas1450c.jpg"
-    },
-    {
-      "nome": "Kit escova sanitária com refis descartáveis com detergente, cabo e base",
-      "preco": "a partir de R$ 38,90",
-      "link": "https://s.shopee.com.br/60TUYj0pRf",
-      "conferido": "27/11 17:41",
-      "ano": 2026,
-      "categoria": "banheiro",
-      "id": "kit-escova-sanitaria-refis-descartaveis-brilho-novo",
-      "foto": "img/kit-escova-sanitaria-refis-descartaveis-brilho-novo.jpg"
     }
   ]
 }

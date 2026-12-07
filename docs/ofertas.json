@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Saboneteira de inox adesiva para parede, sem furar",
+      "preco": "R$ 11,99",
+      "link": "https://s.shopee.com.br/6q2rVD01mz",
+      "conferido": "07/12 09:39",
+      "categoria": "banheiro",
+      "ano": 2026,
+      "id": "saboneteira-inox-adesiva-sem-furo-starshop",
+      "foto": "img/saboneteira-inox-adesiva-sem-furo-starshop.jpg"
+    },
+    {
       "nome": "Kit 8 enfeites de Natal espelhados",
       "preco": "R$ 19,97",
       "link": "https://s.shopee.com.br/7VIV5uOXCO",
@@ -393,16 +403,6 @@
       "categoria": "cozinha",
       "id": "kit-10-potes-1l-marmita-tampa-hermetica-ponte-lar",
       "foto": "img/kit-10-potes-1l-marmita-tampa-hermetica-ponte-lar.jpg"
-    },
-    {
-      "nome": "Kit 2 prateleiras adesivas aramadas de canto para banheiro, sem furo",
-      "link": "https://s.shopee.com.br/7AfQLFafLa",
-      "preco": "R$ 19,98",
-      "conferido": "27/11 09:42",
-      "ano": 2026,
-      "categoria": "banheiro",
-      "id": "kit-2-prateleiras-banheiro-adesivas-aramadas-canto-ding-tudo",
-      "foto": "img/kit-2-prateleiras-banheiro-adesivas-aramadas-canto-ding-tudo.jpg"
     }
   ]
 }

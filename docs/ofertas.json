@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Quadro decorativo para sala com moldura, kit 50x70, abstrato bege",
+      "preco": "R$ 178,39",
+      "link": "https://meli.la/1eD5JFz",
+      "conferido": "07/12 21:37",
+      "categoria": "decor",
+      "ano": 2026,
+      "id": "quadro-decorativo-sala-moldura-kit-50x70-abstrato-bege-gqdecor",
+      "foto": "img/quadro-decorativo-sala-moldura-kit-50x70-abstrato-bege-gqdecor.jpg"
+    },
+    {
       "nome": "Ventilador de mesa Arno Ultra Silence Force VDBT, 6 pás",
       "preco": "R$ 277,29",
       "link": "https://meli.la/2ot42tN",
@@ -393,16 +403,6 @@
       "categoria": "banheiro",
       "id": "jogo-toalha-banho-4-pecas-algodao-habitat-mg-enxovais",
       "foto": "img/jogo-toalha-banho-4-pecas-algodao-habitat-mg-enxovais.jpg"
-    },
-    {
-      "nome": "Manta gigante para sofá 2,40 x 1,80 m, decorativa e protetora",
-      "link": "https://meli.la/2kyeygr",
-      "preco": "R$ 37,49",
-      "conferido": "27/11 21:39",
-      "ano": 2026,
-      "categoria": "decor",
-      "id": "manta-sofa-gigante-240x180-vesthouse",
-      "foto": "img/manta-sofa-gigante-240x180-vesthouse.jpg"
     }
   ]
 }

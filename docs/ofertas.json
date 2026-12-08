@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Kit 33 feltros adesivos para pés de cadeira, sofá e mesa, cinza",
+      "preco": "R$ 19,00",
+      "link": "https://meli.la/33GnMAY",
+      "conferido": "08/12 09:44",
+      "categoria": "organizacao",
+      "ano": 2026,
+      "id": "kit-33-feltros-adesivos-pes-cadeira-gv",
+      "foto": "img/kit-33-feltros-adesivos-pes-cadeira-gv.jpg"
+    },
+    {
       "nome": "Quadro decorativo para sala com moldura, kit 50x70, abstrato bege",
       "preco": "R$ 178,39",
       "link": "https://meli.la/1eD5JFz",
@@ -393,16 +403,6 @@
       "categoria": "organizacao",
       "id": "kit-3-caixas-organizadoras-rattan-7l-tampa-arqplast-preto",
       "foto": "img/kit-3-caixas-organizadoras-rattan-7l-tampa-arqplast-preto.jpg"
-    },
-    {
-      "nome": "Jogo de toalhas 4 peças, 100% algodão, felpudas (New Premier Habitat)",
-      "link": "https://s.shopee.com.br/1W16muKA8F",
-      "preco": "R$ 74,90",
-      "conferido": "28/11 10:24",
-      "ano": 2026,
-      "categoria": "banheiro",
-      "id": "jogo-toalha-banho-4-pecas-algodao-habitat-mg-enxovais",
-      "foto": "img/jogo-toalha-banho-4-pecas-algodao-habitat-mg-enxovais.jpg"
     }
   ]
 }

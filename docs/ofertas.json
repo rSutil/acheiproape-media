@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Mop spray com reservatório de água e cabo regulável",
+      "preco": "a partir de R$ 36,48",
+      "link": "https://meli.la/1wtQ8L5",
+      "conferido": "08/12 17:43",
+      "categoria": "organizacao",
+      "ano": 2026,
+      "id": "mop-spray-reservatorio-cabo-regulavel-powermaid",
+      "foto": "img/mop-spray-reservatorio-cabo-regulavel-powermaid.jpg"
+    },
+    {
       "nome": "Porta-talheres organizador de gaveta com extensor, 8 divisórias, cinza",
       "preco": "R$ 47,37",
       "link": "https://meli.la/1RCWFHu",
@@ -393,16 +403,6 @@
       "categoria": "cozinha",
       "id": "cortador-frutas-legumes-fasini-9-formatos",
       "foto": "img/cortador-frutas-legumes-fasini-9-formatos.jpg"
-    },
-    {
-      "nome": "Liquidificador Britânia BLQ970P Turbo, 900 W, 2,6 L, 4 lâminas",
-      "link": "https://s.shopee.com.br/5VXDxdFdCi",
-      "preco": "R$ 99,90",
-      "conferido": "28/11 21:11",
-      "ano": 2026,
-      "categoria": "cozinha",
-      "id": "liquidificador-britania-blq970p-turbo-900w-2-6l",
-      "foto": "img/liquidificador-britania-blq970p-turbo-900w-2-6l.jpg"
     }
   ]
 }

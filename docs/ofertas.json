@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Porta-talheres organizador de gaveta com extensor, 8 divisórias, cinza",
+      "preco": "R$ 47,37",
+      "link": "https://meli.la/1RCWFHu",
+      "conferido": "08/12 11:52",
+      "categoria": "organizacao",
+      "ano": 2026,
+      "id": "porta-talheres-gaveta-extensor-8-divisorias-delini",
+      "foto": "img/porta-talheres-gaveta-extensor-8-divisorias-delini.jpg"
+    },
+    {
       "nome": "Kit 33 feltros adesivos para pés de cadeira, sofá e mesa, cinza",
       "preco": "R$ 19,00",
       "link": "https://meli.la/33GnMAY",
@@ -393,16 +403,6 @@
       "categoria": "cozinha",
       "id": "liquidificador-britania-blq970p-turbo-900w-2-6l",
       "foto": "img/liquidificador-britania-blq970p-turbo-900w-2-6l.jpg"
-    },
-    {
-      "nome": "Kit 3 caixas organizadoras rattan 7 L com tampa (Arqplast), pretas",
-      "link": "https://meli.la/1AYG1iR",
-      "preco": "R$ 33,67",
-      "conferido": "28/11 17:51",
-      "ano": 2026,
-      "categoria": "organizacao",
-      "id": "kit-3-caixas-organizadoras-rattan-7l-tampa-arqplast-preto",
-      "foto": "img/kit-3-caixas-organizadoras-rattan-7l-tampa-arqplast-preto.jpg"
     }
   ]
 }

@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Kit 4 rolos de saco de lixo 10 L, 160 unidades, para pia e banheiro",
+      "link": "https://s.shopee.com.br/2BH586ZDPo",
+      "preco": "R$ 25,99",
+      "conferido": "09/12 17:36",
+      "ano": 2026,
+      "categoria": "organizacao",
+      "id": "kit-4-rolos-saco-lixo-10l-160un-evolute",
+      "foto": "img/kit-4-rolos-saco-lixo-10l-160un-evolute.jpg"
+    },
+    {
       "nome": "Escorredor de louças dobrável de inox para pia, prata com preto",
       "link": "https://meli.la/1vj9CZn",
       "preco": "R$ 23,74",
@@ -390,17 +400,6 @@
       "ano": 2026,
       "id": "kit-3-saladeiras-ovais-tampa-3l",
       "foto": "img/kit-3-saladeiras-ovais-tampa-3l.jpg"
-    },
-    {
-      "nome": "Kit 10 escovas finas para limpar e desentupir os furos do chuveiro",
-      "link": "https://s.shopee.com.br/4fyBk8Igl8",
-      "preco": "R$ 11,90",
-      "conferido": "30/11 17:37",
-      "ano": 2026,
-      "detalhe": "Shopee · 248 vendidos · nota 4,9",
-      "categoria": "banheiro",
-      "id": "kit-10-escovas-desentupir-chuveiro-vincee",
-      "foto": "img/kit-10-escovas-desentupir-chuveiro-vincee.jpg"
     }
   ]
 }

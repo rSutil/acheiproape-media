@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Escorredor de louças dobrável de inox para pia, prata com preto",
+      "link": "https://meli.la/1vj9CZn",
+      "preco": "R$ 23,74",
+      "conferido": "09/12 11:50",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "escorredor-loucas-dobravel-inox-comprae",
+      "foto": "img/escorredor-loucas-dobravel-inox-comprae.jpg"
+    },
+    {
       "nome": "Kit 5 pinos de parede para pendurar espelho e casaco",
       "link": "https://meli.la/1iuam8r",
       "preco": "R$ 23,98",
@@ -391,17 +401,6 @@
       "categoria": "banheiro",
       "id": "kit-10-escovas-desentupir-chuveiro-vincee",
       "foto": "img/kit-10-escovas-desentupir-chuveiro-vincee.jpg"
-    },
-    {
-      "nome": "Suporte para tampa de panela e porta-colher de bancada, organizador de cozinha",
-      "link": "https://s.shopee.com.br/AAJ8IDBgn7",
-      "preco": "R$ 17,99",
-      "conferido": "30/11 11:52",
-      "ano": 2026,
-      "detalhe": "Shopee · 200 vendidos · nota 4,9",
-      "categoria": "cozinha",
-      "id": "suporte-tampa-panela-porta-colher-bancada-ca-solucoes",
-      "foto": "img/suporte-tampa-panela-porta-colher-bancada-ca-solucoes.jpg"
     }
   ]
 }

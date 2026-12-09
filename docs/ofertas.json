@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Kit 2 formas de pizza 36 cm de aço carbono antiaderente, cinza-escuro",
+      "link": "https://meli.la/2rUU6KH",
+      "preco": "R$ 32,59",
+      "conferido": "09/12 19:08",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "kit-2-formas-pizza-36cm-aco-carbono-thl-home",
+      "foto": "img/kit-2-formas-pizza-36cm-aco-carbono-thl-home.jpg"
+    },
+    {
       "nome": "Kit 4 rolos de saco de lixo 10 L, 160 unidades, para pia e banheiro",
       "link": "https://s.shopee.com.br/2BH586ZDPo",
       "preco": "R$ 25,99",
@@ -389,17 +399,6 @@
       "ano": 2026,
       "id": "relogio-parede-redondo-24cm-preto-classico",
       "foto": "img/relogio-parede-redondo-24cm-preto-classico.jpg"
-    },
-    {
-      "nome": "Kit 3 saladeiras ovais com tampa, 3 L, para servir e guardar",
-      "preco": "a partir de R$ 28,30",
-      "link": "https://meli.la/1VhnZNQ",
-      "conferido": "30/11 19:13",
-      "detalhe": "Mercado Livre · +500 vendidos · nota 4,8",
-      "categoria": "cozinha",
-      "ano": 2026,
-      "id": "kit-3-saladeiras-ovais-tampa-3l",
-      "foto": "img/kit-3-saladeiras-ovais-tampa-3l.jpg"
     }
   ]
 }

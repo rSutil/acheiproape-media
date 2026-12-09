@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Kit 5 pinos de parede para pendurar espelho e casaco",
+      "link": "https://meli.la/1iuam8r",
+      "preco": "R$ 23,98",
+      "conferido": "09/12 09:37",
+      "ano": 2026,
+      "categoria": "organizacao",
+      "id": "kit-5-pinos-parede-pendurador-newrise",
+      "foto": "img/kit-5-pinos-parede-pendurador-newrise.jpg"
+    },
+    {
       "nome": "Arandela LED 8 W retangular, 2 focos, luz branco quente, preta",
       "link": "https://meli.la/31Y6n1G",
       "preco": "R$ 38,00",
@@ -392,17 +402,6 @@
       "categoria": "cozinha",
       "id": "suporte-tampa-panela-porta-colher-bancada-ca-solucoes",
       "foto": "img/suporte-tampa-panela-porta-colher-bancada-ca-solucoes.jpg"
-    },
-    {
-      "nome": "Kit 4 acessórios para banheiro Stander, quadrado preto em metal: papeleira, 2 porta-toalhas e cabide",
-      "link": "https://s.shopee.com.br/AUvyh7cPpk",
-      "preco": "R$ 24,05",
-      "conferido": "30/11 09:52",
-      "ano": 2026,
-      "detalhe": "Shopee · 977 vendidos · nota 4,9",
-      "categoria": "banheiro",
-      "id": "kit-4-acessorios-banheiro-stander-preto-tony-metais",
-      "foto": "img/kit-4-acessorios-banheiro-stander-preto-tony-metais.jpg"
     }
   ]
 }

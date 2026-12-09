@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Arandela LED 8 W retangular, 2 focos, luz branco quente, preta",
+      "link": "https://meli.la/31Y6n1G",
+      "preco": "R$ 38,00",
+      "conferido": "08/12 21:41",
+      "ano": 2026,
+      "categoria": "decor",
+      "id": "arandela-led-8w-retangular-2-focos-preta-qina",
+      "foto": "img/arandela-led-8w-retangular-2-focos-preta-qina.jpg"
+    },
+    {
       "nome": "Panela de pressão antiaderente 4,5 L com fechamento externo",
       "preco": "R$ 139,90",
       "link": "https://s.shopee.com.br/1CXMcDmvu",
@@ -393,16 +403,6 @@
       "categoria": "banheiro",
       "id": "kit-4-acessorios-banheiro-stander-preto-tony-metais",
       "foto": "img/kit-4-acessorios-banheiro-stander-preto-tony-metais.jpg"
-    },
-    {
-      "nome": "Processador manual 500 ml com 3 lâminas, para picar alho, cebola e legumes",
-      "link": "https://s.shopee.com.br/W8bC8byb3",
-      "preco": "R$ 14,99",
-      "conferido": "29/11 18:36",
-      "ano": 2026,
-      "categoria": "cozinha",
-      "id": "processador-manual-500ml-3-laminas-aquiutil",
-      "foto": "img/processador-manual-500ml-3-laminas-aquiutil.jpg"
     }
   ]
 }

@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Kit 3 rodos de espuma passa-cera para piso laminado e porcelanato",
+      "preco": "R$ 24,48",
+      "link": "https://meli.la/2wZydmu",
+      "conferido": "10/12 17:42",
+      "categoria": "organizacao",
+      "ano": 2026,
+      "id": "kit-3-rodos-espuma-passa-cera-casa-pratika",
+      "foto": "img/kit-3-rodos-espuma-passa-cera-casa-pratika.jpg"
+    },
+    {
       "nome": "Tábua de corte dupla face: inox de um lado e plástico PP do outro, 36,5 x 25 cm",
       "preco": "a partir de R$ 30,36",
       "link": "https://meli.la/2CJyAg8",
@@ -389,16 +399,6 @@
       "ano": 2026,
       "id": "kit-10-petisqueira-barquinha-canoa-atenas",
       "foto": "img/kit-10-petisqueira-barquinha-canoa-atenas.jpg"
-    },
-    {
-      "nome": "Escova de limpeza 5 em 1 com alça longa, para garrafas, copos e canudos",
-      "preco": "R$ 19,99",
-      "link": "https://s.shopee.com.br/60TavWhdcx",
-      "conferido": "01/12 17:52",
-      "categoria": "cozinha",
-      "ano": 2026,
-      "id": "escova-limpeza-5em1-garrafas-copos-onxe",
-      "foto": "img/escova-limpeza-5em1-garrafas-copos-onxe.jpg"
     }
   ]
 }

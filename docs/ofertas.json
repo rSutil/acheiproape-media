@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Cabide de 5 camadas organizador para blusas, calças e toalhas",
+      "preco": "a partir de R$ 10,97",
+      "link": "https://s.shopee.com.br/5fqyt7LH5Z",
+      "conferido": "10/12 09:43",
+      "categoria": "organizacao",
+      "ano": 2026,
+      "id": "cabide-5-camadas-organizador-blusas-qalix",
+      "foto": "img/cabide-5-camadas-organizador-blusas-qalix.jpg"
+    },
+    {
       "nome": "Costela-de-adão artificial com vaso de polietileno e casca de pinus",
       "preco": "a partir de R$ 67,90",
       "link": "https://s.shopee.com.br/5AudW2QSIv",
@@ -389,16 +399,6 @@
       "ano": 2026,
       "id": "peneira-inox-20cm-bulmex",
       "foto": "img/peneira-inox-20cm-bulmex.jpg"
-    },
-    {
-      "nome": "Separador de cabides de acrílico, 10 unidades, para dividir as roupas por tipo no guarda-roupa",
-      "preco": "R$ 26,80",
-      "link": "https://meli.la/174E73o",
-      "conferido": "01/12 09:37",
-      "categoria": "organizacao",
-      "ano": 2026,
-      "id": "separador-cabides-acrilico-10un-atrmshopping",
-      "foto": "img/separador-cabides-acrilico-10un-atrmshopping.jpg"
     }
   ]
 }

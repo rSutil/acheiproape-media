@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Jogo de facas de cozinha 8 peças Genebra, antiaderente",
+      "preco": "R$ 29,99",
+      "link": "https://s.shopee.com.br/40iku7ujTO",
+      "conferido": "10/12 19:15",
+      "categoria": "cozinha",
+      "ano": 2026,
+      "id": "jogo-facas-8-pecas-genebra-maq-tools",
+      "foto": "img/jogo-facas-8-pecas-genebra-maq-tools.jpg"
+    },
+    {
       "nome": "Kit 3 rodos de espuma passa-cera para piso laminado e porcelanato",
       "preco": "R$ 24,48",
       "link": "https://meli.la/2wZydmu",
@@ -389,16 +399,6 @@
       "categoria": "decor",
       "id": "kit-2-bonsai-artificial-nuvem-vaso-siriloko",
       "foto": "img/kit-2-bonsai-artificial-nuvem-vaso-siriloko.jpg"
-    },
-    {
-      "nome": "Kit 10 petisqueiras barquinha (canoa) brancas, para servir à mesa",
-      "preco": "R$ 19,98",
-      "link": "https://s.shopee.com.br/9pgJUaSdnn",
-      "conferido": "01/12 19:15",
-      "categoria": "cozinha",
-      "ano": 2026,
-      "id": "kit-10-petisqueira-barquinha-canoa-atenas",
-      "foto": "img/kit-10-petisqueira-barquinha-canoa-atenas.jpg"
     }
   ]
 }

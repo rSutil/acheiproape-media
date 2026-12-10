@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Costela-de-adão artificial com vaso de polietileno e casca de pinus",
+      "preco": "a partir de R$ 67,90",
+      "link": "https://s.shopee.com.br/5AudW2QSIv",
+      "conferido": "09/12 21:36",
+      "categoria": "decor",
+      "ano": 2026,
+      "id": "costela-de-adao-artificial-vaso-polietileno-kardia",
+      "foto": "img/costela-de-adao-artificial-vaso-polietileno-kardia.jpg"
+    },
+    {
       "nome": "Kit 2 formas de pizza 36 cm de aço carbono antiaderente, cinza-escuro",
       "link": "https://meli.la/2rUU6KH",
       "preco": "R$ 32,59",
@@ -389,16 +399,6 @@
       "ano": 2026,
       "id": "separador-cabides-acrilico-10un-atrmshopping",
       "foto": "img/separador-cabides-acrilico-10un-atrmshopping.jpg"
-    },
-    {
-      "nome": "Relógio de parede analógico redondo 24 cm preto clássico",
-      "preco": "R$ 30,00",
-      "link": "https://meli.la/1nghR3k",
-      "conferido": "30/11 21:44",
-      "categoria": "decor",
-      "ano": 2026,
-      "id": "relogio-parede-redondo-24cm-preto-classico",
-      "foto": "img/relogio-parede-redondo-24cm-preto-classico.jpg"
     }
   ]
 }

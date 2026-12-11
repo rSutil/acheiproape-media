@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Tapete antiderrapante para sala ou quarto, 2,00 x 1,40 m, caramelo",
+      "preco": "R$ 72,98",
+      "link": "https://meli.la/15R2rCx",
+      "conferido": "10/12 21:42",
+      "categoria": "decor",
+      "ano": 2026,
+      "id": "tapete-antiderrapante-sala-quarto-200x140-casakazi",
+      "foto": "img/tapete-antiderrapante-sala-quarto-200x140-casakazi.jpg"
+    },
+    {
       "nome": "Jogo de facas de cozinha 8 peças Genebra, antiaderente",
       "preco": "R$ 29,99",
       "link": "https://s.shopee.com.br/40iku7ujTO",
@@ -389,16 +399,6 @@
       "categoria": "organizacao",
       "id": "varal-chao-3-andares-dobravel-naweb",
       "foto": "img/varal-chao-3-andares-dobravel-naweb.jpg"
-    },
-    {
-      "nome": "Kit 2 bonsais artificiais nuvem com vaso verde, para mesa, rack ou escritório",
-      "preco": "R$ 33,99",
-      "link": "https://meli.la/2WM5VY9",
-      "conferido": "01/12 21:45",
-      "ano": 2026,
-      "categoria": "decor",
-      "id": "kit-2-bonsai-artificial-nuvem-vaso-siriloko",
-      "foto": "img/kit-2-bonsai-artificial-nuvem-vaso-siriloko.jpg"
     }
   ]
 }

@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Cafeteira italiana Carneiri de aço inox para 6 xícaras, vai no fogão de indução",
+      "link": "https://meli.la/1MdPsTt",
+      "preco": "R$ 51,99",
+      "conferido": "11/12 11:46",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "cafeteira-italiana-carneiri-de-aco-inox-",
+      "foto": "img/cafeteira-italiana-carneiri-de-aco-inox-.jpg"
+    },
+    {
       "nome": "Cesto caixa organizadora dobrável grande, para guarda-roupa e gaveta, cinza",
       "link": "https://meli.la/1xwqTUa",
       "preco": "R$ 28,91",
@@ -389,16 +399,6 @@
       "categoria": "decor",
       "id": "espelho-redondo-adnet-alca-couro-eddias",
       "foto": "img/espelho-redondo-adnet-alca-couro-eddias.jpg"
-    },
-    {
-      "nome": "Jogo 6 copos baixos Diamond 300 ml de vidro grosso",
-      "preco": "R$ 28,98",
-      "link": "https://s.shopee.com.br/AAJBUMlPZJ",
-      "conferido": "02/12 19:09",
-      "ano": 2026,
-      "categoria": "cozinha",
-      "id": "jogo-6-copos-baixos-diamond-300ml-pratitudo",
-      "foto": "img/jogo-6-copos-baixos-diamond-300ml-pratitudo.jpg"
     }
   ]
 }

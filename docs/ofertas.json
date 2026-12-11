@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Jogo de 6 pratos fundos de vidro liso, para almoço e jantar",
+      "link": "https://s.shopee.com.br/AUwGFHSg8s",
+      "preco": "R$ 36,90",
+      "conferido": "11/12 19:11",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "jogo-de-6-pratos-fundos-de-vidro-liso-pa",
+      "foto": "img/jogo-de-6-pratos-fundos-de-vidro-liso-pa.jpg"
+    },
+    {
       "nome": "Kit 5 potes de vidro borossilicato 370 ml com tampa hermética, para marmita",
       "link": "https://meli.la/1eR1Ey4",
       "preco": "R$ 42,27",
@@ -389,16 +399,6 @@
       "categoria": "cozinha",
       "id": "potes-vidro-hermetico-640ml-4-travas-larsul",
       "foto": "img/potes-vidro-hermetico-640ml-4-travas-larsul.jpg"
-    },
-    {
-      "nome": "Sapateira vertical de pendurar atrás da porta, 24 bolsos, bege",
-      "preco": "R$ 37,89",
-      "link": "https://meli.la/2yLjSaD",
-      "conferido": "03/12 09:37",
-      "ano": 2026,
-      "categoria": "organizacao",
-      "id": "sapateira-vertical-24-bolsos-guarde-bem",
-      "foto": "img/sapateira-vertical-24-bolsos-guarde-bem.jpg"
     }
   ]
 }

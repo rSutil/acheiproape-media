@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Kit 5 potes de vidro borossilicato 370 ml com tampa hermética, para marmita",
+      "link": "https://meli.la/1eR1Ey4",
+      "preco": "R$ 42,27",
+      "conferido": "11/12 17:43",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "kit-5-potes-de-vidro-borossilicato-370-m",
+      "foto": "img/kit-5-potes-de-vidro-borossilicato-370-m.jpg"
+    },
+    {
       "nome": "Cafeteira italiana Carneiri de aço inox para 6 xícaras, vai no fogão de indução",
       "link": "https://meli.la/1MdPsTt",
       "preco": "R$ 51,99",
@@ -389,16 +399,6 @@
       "categoria": "organizacao",
       "id": "sapateira-vertical-24-bolsos-guarde-bem",
       "foto": "img/sapateira-vertical-24-bolsos-guarde-bem.jpg"
-    },
-    {
-      "nome": "Espelho redondo decorativo Adnet com alça de couro, para sala, quarto ou banheiro",
-      "preco": "a partir de R$ 22,90",
-      "link": "https://s.shopee.com.br/9fMutTvEmT",
-      "conferido": "02/12 21:44",
-      "ano": 2026,
-      "categoria": "decor",
-      "id": "espelho-redondo-adnet-alca-couro-eddias",
-      "foto": "img/espelho-redondo-adnet-alca-couro-eddias.jpg"
     }
   ]
 }

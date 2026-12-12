@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Massa mágica tapa-furo para parede, 2 unidades de 250 g com espátula e lixa",
+      "preco": "R$ 27,90",
+      "link": "https://meli.la/1hfzv2d",
+      "conferido": "12/12 17:44",
+      "ano": 2026,
+      "categoria": "organizacao",
+      "id": "massa-magica-tapa-furo-parede-2un-espatula-lixa",
+      "foto": "img/massa-magica-tapa-furo-parede-2un-espatula-lixa.jpg"
+    },
+    {
       "nome": "Espuma limpa estofados Zip Clean 300 ml, limpeza a seco de sofá, colchão e banco de carro",
       "preco": "a partir de R$ 17,18",
       "link": "https://s.shopee.com.br/60TsTjAl9w",
@@ -389,16 +399,6 @@
       "categoria": "cozinha",
       "id": "porta-queijo-minas-hermetico-escorredor-soro-inox",
       "foto": "img/porta-queijo-minas-hermetico-escorredor-soro-inox.jpg"
-    },
-    {
-      "nome": "Kit 4 capas de almofada decorativas de Natal (Papai Noel, boneco de neve e rena)",
-      "preco": "R$ 38,17",
-      "link": "https://s.shopee.com.br/1LhoYr5v1q",
-      "conferido": "03/12 21:41",
-      "ano": 2026,
-      "categoria": "decor",
-      "id": "kit-4-capas-almofada-natal-45x45-bibili",
-      "foto": "img/kit-4-capas-almofada-natal-45x45-bibili.jpg"
     }
   ]
 }

@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Espuma limpa estofados Zip Clean 300 ml, limpeza a seco de sofá, colchão e banco de carro",
+      "preco": "a partir de R$ 17,18",
+      "link": "https://s.shopee.com.br/60TsTjAl9w",
+      "conferido": "12/12 10:09",
+      "ano": 2026,
+      "categoria": "organizacao",
+      "id": "espuma-limpa-estofados-zip-clean-300ml",
+      "foto": "img/espuma-limpa-estofados-zip-clean-300ml.jpg"
+    },
+    {
       "nome": "Cortina de luz de Natal com estrelas de 5 pontas, 3 m, pisca-pisca LED bivolt",
       "preco": "a partir de R$ 33,99",
       "link": "https://s.shopee.com.br/40imVO7wso",
@@ -389,16 +399,6 @@
       "categoria": "decor",
       "id": "kit-4-capas-almofada-natal-45x45-bibili",
       "foto": "img/kit-4-capas-almofada-natal-45x45-bibili.jpg"
-    },
-    {
-      "nome": "Cafeteira elétrica Mondial Dolce Arome C-30, 18 xícaras, preta",
-      "preco": "R$ 106,29",
-      "link": "https://s.shopee.com.br/8pnpUYwqdb",
-      "conferido": "03/12 19:14",
-      "ano": 2026,
-      "categoria": "cozinha",
-      "id": "cafeteira-eletrica-mondial-dolce-arome-c30-magalu",
-      "foto": "img/cafeteira-eletrica-mondial-dolce-arome-c30-magalu.jpg"
     }
   ]
 }

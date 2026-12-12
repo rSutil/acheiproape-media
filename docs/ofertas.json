@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Cortina de luz de Natal com estrelas de 5 pontas, 3 m, pisca-pisca LED bivolt",
+      "preco": "a partir de R$ 33,99",
+      "link": "https://s.shopee.com.br/40imVO7wso",
+      "conferido": "11/12 21:38",
+      "ano": 2026,
+      "categoria": "decor",
+      "id": "cortina-luz-natal-estrela-5-pontas-3m",
+      "foto": "img/cortina-luz-natal-estrela-5-pontas-3m.jpg"
+    },
+    {
       "nome": "Jogo de 6 pratos fundos de vidro liso, para almoço e jantar",
       "link": "https://s.shopee.com.br/AUwGFHSg8s",
       "preco": "R$ 36,90",
@@ -389,16 +399,6 @@
       "categoria": "cozinha",
       "id": "cafeteira-eletrica-mondial-dolce-arome-c30-magalu",
       "foto": "img/cafeteira-eletrica-mondial-dolce-arome-c30-magalu.jpg"
-    },
-    {
-      "nome": "Conjunto de potes de vidro hermético 640 ml com tampa 4 travas, para marmita",
-      "preco": "a partir de R$ 29,90",
-      "link": "https://s.shopee.com.br/4LLQ8Bco0I",
-      "conferido": "03/12 11:50",
-      "ano": 2026,
-      "categoria": "cozinha",
-      "id": "potes-vidro-hermetico-640ml-4-travas-larsul",
-      "foto": "img/potes-vidro-hermetico-640ml-4-travas-larsul.jpg"
     }
   ]
 }

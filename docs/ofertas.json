@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Kit 10 mini porta-retratos estilo polaroid para mesa, brancos",
+      "preco": "R$ 39,92",
+      "link": "https://meli.la/1UU395h",
+      "conferido": "12/12 21:06",
+      "ano": 2026,
+      "categoria": "decor",
+      "id": "kit-10-mini-porta-retratos-polaroid-mesa-branco",
+      "foto": "img/kit-10-mini-porta-retratos-polaroid-mesa-branco.jpg"
+    },
+    {
       "nome": "Massa mágica tapa-furo para parede, 2 unidades de 250 g com espátula e lixa",
       "preco": "R$ 27,90",
       "link": "https://meli.la/1hfzv2d",
@@ -389,16 +399,6 @@
       "categoria": "cozinha",
       "id": "frigideira-ceramica-antiaderente-inducao-vyrox",
       "foto": "img/frigideira-ceramica-antiaderente-inducao-vyrox.jpg"
-    },
-    {
-      "nome": "Porta-queijo minas hermético com escorredor de soro e tampa preta",
-      "preco": "R$ 20,00",
-      "link": "https://meli.la/2S96j6J",
-      "conferido": "04/12 11:47",
-      "ano": 2026,
-      "categoria": "cozinha",
-      "id": "porta-queijo-minas-hermetico-escorredor-soro-inox",
-      "foto": "img/porta-queijo-minas-hermetico-escorredor-soro-inox.jpg"
     }
   ]
 }

@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Centrífuga de salada manual 4 L, all black (WOW)",
+      "preco": "R$ 25,11",
+      "link": "https://s.shopee.com.br/2LabhzQJim",
+      "conferido": "13/12 18:32",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "centrifuga-salada-4l-manual-all-black-wow",
+      "foto": "img/centrifuga-salada-4l-manual-all-black-wow.jpg"
+    },
+    {
       "nome": "Rack organizador de armário de cozinha em aço, prateleira 40 x 24 x 20 cm, branco",
       "preco": "R$ 41,80",
       "link": "https://meli.la/2oVZNkJ",
@@ -389,16 +399,6 @@
       "categoria": "banheiro",
       "id": "tapete-banheiro-antiderrapante-bolinhas-mg-enxovais",
       "foto": "img/tapete-banheiro-antiderrapante-bolinhas-mg-enxovais.jpg"
-    },
-    {
-      "nome": "Kit 10 mini pinheiros nevados para decoração de Natal de mesa",
-      "preco": "R$ 49,79",
-      "link": "https://meli.la/2WMCsdG",
-      "conferido": "04/12 21:35",
-      "ano": 2026,
-      "categoria": "decor",
-      "id": "kit-10-mini-pinheiros-nevados-vila-natalina",
-      "foto": "img/kit-10-mini-pinheiros-nevados-vila-natalina.jpg"
     }
   ]
 }

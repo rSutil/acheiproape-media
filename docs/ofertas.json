@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Rack organizador de armário de cozinha em aço, prateleira 40 x 24 x 20 cm, branco",
+      "preco": "R$ 41,80",
+      "link": "https://meli.la/2oVZNkJ",
+      "conferido": "13/12 11:05",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "rack-40-organizador-armario-cozinha-aco-branco",
+      "foto": "img/rack-40-organizador-armario-cozinha-aco-branco.jpg"
+    },
+    {
       "nome": "Kit 10 mini porta-retratos estilo polaroid para mesa, brancos",
       "preco": "R$ 39,92",
       "link": "https://meli.la/1UU395h",
@@ -389,16 +399,6 @@
       "categoria": "decor",
       "id": "kit-10-mini-pinheiros-nevados-vila-natalina",
       "foto": "img/kit-10-mini-pinheiros-nevados-vila-natalina.jpg"
-    },
-    {
-      "nome": "Frigideira cerâmica antiaderente para fogão a gás, elétrico e indução",
-      "preco": "a partir de R$ 49,99",
-      "link": "https://s.shopee.com.br/6fjMW0wGn2",
-      "conferido": "04/12 19:12",
-      "ano": 2026,
-      "categoria": "cozinha",
-      "id": "frigideira-ceramica-antiaderente-inducao-vyrox",
-      "foto": "img/frigideira-ceramica-antiaderente-inducao-vyrox.jpg"
     }
   ]
 }

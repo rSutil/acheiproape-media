@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Descascador multifuncional de zinco para legumes, batata e frutas, prateado",
+      "preco": "R$ 39,78",
+      "link": "https://meli.la/33MTmmz",
+      "conferido": "14/12 11:53",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "descascador-multifuncional-zinco-legumes-batata",
+      "foto": "img/descascador-multifuncional-zinco-legumes-batata.jpg"
+    },
+    {
       "nome": "Porta-escova de dentes autoadesivo de parede, organizador de banheiro",
       "preco": "a partir de R$ 12,90",
       "link": "https://s.shopee.com.br/7pvZr0EDK0",
@@ -389,16 +399,6 @@
       "ano": 2026,
       "id": "balanca-cozinha-digital-portatil-tara-pholex-branca",
       "foto": "img/balanca-cozinha-digital-portatil-tara-pholex-branca.jpg"
-    },
-    {
-      "nome": "Suporte porta-chaves de parede multiuso, organizador decorativo freijó",
-      "preco": "R$ 37,66",
-      "link": "https://meli.la/2HEM6C3",
-      "conferido": "06/12 21:13",
-      "categoria": "organizacao",
-      "ano": 2026,
-      "id": "suporte-porta-chaves-parede-multiuso-freijo-techlline",
-      "foto": "img/suporte-porta-chaves-parede-multiuso-freijo-techlline.jpg"
     }
   ]
 }

@@ -1,6 +1,46 @@
 {
   "ofertas": [
     {
+      "nome": "Cesto organizador de brinquedos dobrável, 30 cm",
+      "preco": "R$ 34,63",
+      "link": "https://meli.la/2TZ5cL4",
+      "conferido": "13/12 21:09",
+      "ano": 2026,
+      "categoria": "organizacao",
+      "id": "cesto-organizador-brinquedos-dobravel-30cm",
+      "foto": "img/cesto-organizador-brinquedos-dobravel-30cm.jpg"
+    },
+    {
+      "nome": "Toalha de mesa natalina de oxford estampada, 4, 6 ou 8 lugares",
+      "preco": "a partir de R$ 44,99",
+      "link": "https://s.shopee.com.br/907U3GpJsU",
+      "conferido": "13/12 21:09",
+      "ano": 2026,
+      "categoria": "decor",
+      "id": "toalha-mesa-natalina-oxford-realeza",
+      "foto": "img/toalha-mesa-natalina-oxford-realeza.jpg"
+    },
+    {
+      "nome": "Forro protetor de armário e gaveta, 5 m x 0,50 m, transparente fosco",
+      "preco": "R$ 58,90",
+      "link": "https://meli.la/2XSLw34",
+      "conferido": "13/12 21:09",
+      "ano": 2026,
+      "categoria": "organizacao",
+      "id": "forro-protetor-armario-gaveta-5m",
+      "foto": "img/forro-protetor-armario-gaveta-5m.jpg"
+    },
+    {
+      "nome": "Suporte porta-papel higiênico com adesivo, sem furar a parede, com apoio em cima",
+      "preco": "R$ 19,80",
+      "link": "https://s.shopee.com.br/4VezuJx9ND",
+      "conferido": "13/12 21:09",
+      "ano": 2026,
+      "categoria": "banheiro",
+      "id": "suporte-porta-papel-higienico-adesivo-sem-furo",
+      "foto": "img/suporte-porta-papel-higienico-adesivo-sem-furo.jpg"
+    },
+    {
       "nome": "Centrífuga de salada manual 4 L, all black (WOW)",
       "preco": "R$ 25,11",
       "link": "https://s.shopee.com.br/2LabhzQJim",
@@ -359,46 +399,6 @@
       "categoria": "cozinha",
       "id": "kit-24-potes-descartaveis-350ml-freezer-marmita-embalagensweb",
       "foto": "img/kit-24-potes-descartaveis-350ml-freezer-marmita-embalagensweb.jpg"
-    },
-    {
-      "nome": "Porta-temperos giratório com 12 potes de vidro, preto",
-      "preco": "R$ 43,49",
-      "link": "https://meli.la/1X3T3TG",
-      "conferido": "06/12 11:08",
-      "ano": 2026,
-      "categoria": "cozinha",
-      "id": "porta-temperos-giratorio-12-potes-vidro-wow-preto",
-      "foto": "img/porta-temperos-giratorio-12-potes-vidro-wow-preto.jpg"
-    },
-    {
-      "nome": "Abajur de mesa Pama Decor com cúpula rústica e base de madeira imbuia",
-      "preco": "R$ 65,22",
-      "link": "https://meli.la/2yY88G7",
-      "conferido": "05/12 21:08",
-      "ano": 2026,
-      "categoria": "decor",
-      "id": "abajur-mesa-pama-decor-russia-madeira-imbuia",
-      "foto": "img/abajur-mesa-pama-decor-russia-madeira-imbuia.jpg"
-    },
-    {
-      "nome": "Kit 2 prateleiras suspensas de madeira 50 cm com alça de couro",
-      "preco": "R$ 43,69",
-      "link": "https://meli.la/2hssZHA",
-      "conferido": "05/12 17:46",
-      "ano": 2026,
-      "categoria": "organizacao",
-      "id": "kit-2-prateleiras-suspensas-alca-couro-50cm-pesmah",
-      "foto": "img/kit-2-prateleiras-suspensas-alca-couro-50cm-pesmah.jpg"
-    },
-    {
-      "nome": "Tapete de banheiro antiderrapante de bolinhas, várias cores",
-      "preco": "a partir de R$ 17,59",
-      "link": "https://s.shopee.com.br/9V3WHfAOiW",
-      "conferido": "05/12 10:11",
-      "ano": 2026,
-      "categoria": "banheiro",
-      "id": "tapete-banheiro-antiderrapante-bolinhas-mg-enxovais",
-      "foto": "img/tapete-banheiro-antiderrapante-bolinhas-mg-enxovais.jpg"
     }
   ]
 }

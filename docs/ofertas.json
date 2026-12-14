@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Porta-escova de dentes autoadesivo de parede, organizador de banheiro",
+      "preco": "a partir de R$ 12,90",
+      "link": "https://s.shopee.com.br/7pvZr0EDK0",
+      "conferido": "14/12 09:43",
+      "ano": 2026,
+      "categoria": "banheiro",
+      "id": "porta-escova-dentes-autoadesivo-parede-mawi3d",
+      "foto": "img/porta-escova-dentes-autoadesivo-parede-mawi3d.jpg"
+    },
+    {
       "nome": "Cesto organizador de brinquedos dobrável, 30 cm",
       "preco": "R$ 34,63",
       "link": "https://meli.la/2TZ5cL4",
@@ -389,16 +399,6 @@
       "ano": 2026,
       "id": "suporte-porta-chaves-parede-multiuso-freijo-techlline",
       "foto": "img/suporte-porta-chaves-parede-multiuso-freijo-techlline.jpg"
-    },
-    {
-      "nome": "Kit 24 potes descartáveis 350 ml com tampa, para freezer e marmita",
-      "preco": "R$ 30,24",
-      "link": "https://meli.la/238yWaD",
-      "conferido": "06/12 18:38",
-      "ano": 2026,
-      "categoria": "cozinha",
-      "id": "kit-24-potes-descartaveis-350ml-freezer-marmita-embalagensweb",
-      "foto": "img/kit-24-potes-descartaveis-350ml-freezer-marmita-embalagensweb.jpg"
     }
   ]
 }

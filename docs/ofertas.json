@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Kit 2 telas protetoras rendadas para travessa (cobre bolo e pudim), 1 P + 1 G",
+      "preco": "R$ 27,90",
+      "link": "https://meli.la/2NcAyZr",
+      "conferido": "14/12 19:08",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "kit-2-telas-protetoras-travessa-cobre-bolo-p-g",
+      "foto": "img/kit-2-telas-protetoras-travessa-cobre-bolo-p-g.jpg"
+    },
+    {
       "nome": "Lixeira dupla com pedal 20 L (2 compartimentos de 10 L) para reciclagem, cor chumbo",
       "preco": "R$ 121,89",
       "link": "https://meli.la/1hztqHR",
@@ -389,16 +399,6 @@
       "ano": 2026,
       "id": "organizador-gaveta-dobravel-24-divisorias-ulife",
       "foto": "img/organizador-gaveta-dobravel-24-divisorias-ulife.jpg"
-    },
-    {
-      "nome": "Porta-controle remoto com 3 compartimentos, amadeirado",
-      "preco": "R$ 37,90",
-      "link": "https://meli.la/1Jv9FpM",
-      "conferido": "06/12 21:13",
-      "categoria": "organizacao",
-      "ano": 2026,
-      "id": "porta-controle-remoto-3-compartimentos-amadeirado-mfhipolito",
-      "foto": "img/porta-controle-remoto-3-compartimentos-amadeirado-mfhipolito.jpg"
     }
   ]
 }

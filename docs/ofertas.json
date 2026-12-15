@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Jogo de 6 taças de vidro Diamond Cristal, 330 ml",
+      "preco": "R$ 36,99",
+      "link": "https://s.shopee.com.br/9KkPEqQRBA",
+      "conferido": "15/12 19:12",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "jogo-6-tacas-vidro-diamond-330ml-sellneeds",
+      "foto": "img/jogo-6-tacas-vidro-diamond-330ml-sellneeds.jpg"
+    },
+    {
       "nome": "Kit 6 potes herméticos quadrados de 1 L, porta-mantimentos empilháveis",
       "preco": "R$ 61,90",
       "link": "https://meli.la/2KmXKMj",
@@ -389,16 +399,6 @@
       "ano": 2026,
       "id": "ventilador-mesa-arno-ultra-silence-force-vdbt",
       "foto": "img/ventilador-mesa-arno-ultra-silence-force-vdbt.jpg"
-    },
-    {
-      "nome": "Pano umedecido com álcool 70° Bacfree Coperalcool, refil",
-      "preco": "R$ 17,49",
-      "link": "https://meli.la/1mAN1zN",
-      "conferido": "07/12 17:39",
-      "categoria": "organizacao",
-      "ano": 2026,
-      "id": "pano-umedecido-alcool-70-bacfree-refil",
-      "foto": "img/pano-umedecido-alcool-70-bacfree-refil.jpg"
     }
   ]
 }

@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Organizador de sacolas plástico preto (puxa-saco) com fita 3M, para cozinha e lavanderia",
+      "preco": "R$ 29,97",
+      "link": "https://meli.la/1Rgi3ir",
+      "conferido": "15/12 09:39",
+      "ano": 2026,
+      "categoria": "organizacao",
+      "id": "organizador-sacolas-plastico-preto-fita-3m",
+      "foto": "img/organizador-sacolas-plastico-preto-fita-3m.jpg"
+    },
+    {
       "nome": "Espelho de parede com LED, formato pílula 40 x 50 cm, moldura em vidro lapidado",
       "preco": "R$ 64,90",
       "link": "https://meli.la/31L1Mkg",
@@ -389,16 +399,6 @@
       "ano": 2026,
       "id": "saboneteira-inox-adesiva-sem-furo-starshop",
       "foto": "img/saboneteira-inox-adesiva-sem-furo-starshop.jpg"
-    },
-    {
-      "nome": "Kit 8 enfeites de Natal espelhados",
-      "preco": "R$ 19,97",
-      "link": "https://s.shopee.com.br/7VIV5uOXCO",
-      "conferido": "06/12 21:13",
-      "categoria": "decor",
-      "ano": 2026,
-      "id": "kit-8-enfeites-arvore-natal-acrilico-espelhado-videcor",
-      "foto": "img/kit-8-enfeites-arvore-natal-acrilico-espelhado-videcor.jpg"
     }
   ]
 }

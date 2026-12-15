@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Espelho de parede com LED, formato pílula 40 x 50 cm, moldura em vidro lapidado",
+      "preco": "R$ 64,90",
+      "link": "https://meli.la/31L1Mkg",
+      "conferido": "14/12 21:43",
+      "ano": 2026,
+      "categoria": "decor",
+      "id": "espelho-parede-led-pilula-40x50-casa-domo",
+      "foto": "img/espelho-parede-led-pilula-40x50-casa-domo.jpg"
+    },
+    {
       "nome": "Kit 2 telas protetoras rendadas para travessa (cobre bolo e pudim), 1 P + 1 G",
       "preco": "R$ 27,90",
       "link": "https://meli.la/2NcAyZr",
@@ -389,16 +399,6 @@
       "ano": 2026,
       "id": "kit-8-enfeites-arvore-natal-acrilico-espelhado-videcor",
       "foto": "img/kit-8-enfeites-arvore-natal-acrilico-espelhado-videcor.jpg"
-    },
-    {
-      "nome": "Organizador de gaveta 24 divisórias",
-      "preco": "a partir de R$ 20,88",
-      "link": "https://s.shopee.com.br/6VPxu2OGft",
-      "conferido": "06/12 21:13",
-      "categoria": "organizacao",
-      "ano": 2026,
-      "id": "organizador-gaveta-dobravel-24-divisorias-ulife",
-      "foto": "img/organizador-gaveta-dobravel-24-divisorias-ulife.jpg"
     }
   ]
 }

@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Kit 6 potes herméticos quadrados de 1 L, porta-mantimentos empilháveis",
+      "preco": "R$ 61,90",
+      "link": "https://meli.la/2KmXKMj",
+      "conferido": "15/12 17:40",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "kit-6-potes-hermeticos-quadrados-1l-mantimentos",
+      "foto": "img/kit-6-potes-hermeticos-quadrados-1l-mantimentos.jpg"
+    },
+    {
       "nome": "Kit 4 formas de gelo com fundo de silicone e tampa rígida, 14 cubos cada",
       "preco": "R$ 27,90",
       "link": "https://meli.la/23SqMAf",
@@ -389,16 +399,6 @@
       "ano": 2026,
       "id": "pano-umedecido-alcool-70-bacfree-refil",
       "foto": "img/pano-umedecido-alcool-70-bacfree-refil.jpg"
-    },
-    {
-      "nome": "Pote hermético com 6 divisórias para geladeira, para frutas, legumes e frios",
-      "preco": "R$ 32,16",
-      "link": "https://meli.la/1aNBhvw",
-      "conferido": "07/12 11:53",
-      "categoria": "cozinha",
-      "ano": 2026,
-      "id": "pote-hermetico-6-divisorias-geladeira-kilate",
-      "foto": "img/pote-hermetico-6-divisorias-geladeira-kilate.jpg"
     }
   ]
 }

@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Fita LED branco quente (amarela) 5 m, 300 LEDs, dupla face, com fonte",
+      "preco": "R$ 26,14",
+      "link": "https://meli.la/2hvnmft",
+      "conferido": "15/12 21:42",
+      "ano": 2026,
+      "categoria": "decor",
+      "id": "fita-led-branco-quente-5m-300-leds-fonte-maffacioli",
+      "foto": "img/fita-led-branco-quente-5m-300-leds-fonte-maffacioli.jpg"
+    },
+    {
       "nome": "Jogo de 6 taças de vidro Diamond Cristal, 330 ml",
       "preco": "R$ 36,99",
       "link": "https://s.shopee.com.br/9KkPEqQRBA",
@@ -389,16 +399,6 @@
       "ano": 2026,
       "id": "quadro-decorativo-sala-moldura-kit-50x70-abstrato-bege-gqdecor",
       "foto": "img/quadro-decorativo-sala-moldura-kit-50x70-abstrato-bege-gqdecor.jpg"
-    },
-    {
-      "nome": "Ventilador de mesa Arno Ultra Silence Force VDBT, 6 pás",
-      "preco": "R$ 277,29",
-      "link": "https://meli.la/2ot42tN",
-      "conferido": "07/12 19:14",
-      "categoria": "decor",
-      "ano": 2026,
-      "id": "ventilador-mesa-arno-ultra-silence-force-vdbt",
-      "foto": "img/ventilador-mesa-arno-ultra-silence-force-vdbt.jpg"
     }
   ]
 }

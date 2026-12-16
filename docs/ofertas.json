@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Suporte de parede em inox para vassoura, rodo, pá e mop, com 7 acessórios",
+      "preco": "R$ 29,90",
+      "link": "https://meli.la/1VLGBQy",
+      "conferido": "16/12 09:36",
+      "ano": 2026,
+      "categoria": "organizacao",
+      "id": "suporte-inox-parede-vassoura-rodo-mop-7-acessorios",
+      "foto": "img/suporte-inox-parede-vassoura-rodo-mop-7-acessorios.jpg"
+    },
+    {
       "nome": "Fita LED branco quente (amarela) 5 m, 300 LEDs, dupla face, com fonte",
       "preco": "R$ 26,14",
       "link": "https://meli.la/2hvnmft",
@@ -389,16 +399,6 @@
       "ano": 2026,
       "id": "kit-33-feltros-adesivos-pes-cadeira-gv",
       "foto": "img/kit-33-feltros-adesivos-pes-cadeira-gv.jpg"
-    },
-    {
-      "nome": "Quadro decorativo para sala com moldura, kit 50x70, abstrato bege",
-      "preco": "R$ 178,39",
-      "link": "https://meli.la/1eD5JFz",
-      "conferido": "07/12 21:37",
-      "categoria": "decor",
-      "ano": 2026,
-      "id": "quadro-decorativo-sala-moldura-kit-50x70-abstrato-bege-gqdecor",
-      "foto": "img/quadro-decorativo-sala-moldura-kit-50x70-abstrato-bege-gqdecor.jpg"
     }
   ]
 }

@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Pedra para afiar faca, duas faces, retangular, para faca e tesoura",
+      "preco": "R$ 19,00",
+      "link": "https://meli.la/2FwyoLE",
+      "conferido": "16/12 11:49",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "pedra-afiar-faca-duas-faces-retangular",
+      "foto": "img/pedra-afiar-faca-duas-faces-retangular.jpg"
+    },
+    {
       "nome": "Suporte de parede em inox para vassoura, rodo, pá e mop, com 7 acessórios",
       "preco": "R$ 29,90",
       "link": "https://meli.la/1VLGBQy",
@@ -389,16 +399,6 @@
       "ano": 2026,
       "id": "porta-talheres-gaveta-extensor-8-divisorias-delini",
       "foto": "img/porta-talheres-gaveta-extensor-8-divisorias-delini.jpg"
-    },
-    {
-      "nome": "Kit 33 feltros adesivos para pés de cadeira, sofá e mesa, cinza",
-      "preco": "R$ 19,00",
-      "link": "https://meli.la/33GnMAY",
-      "conferido": "08/12 09:44",
-      "categoria": "organizacao",
-      "ano": 2026,
-      "id": "kit-33-feltros-adesivos-pes-cadeira-gv",
-      "foto": "img/kit-33-feltros-adesivos-pes-cadeira-gv.jpg"
     }
   ]
 }

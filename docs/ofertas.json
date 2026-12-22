@@ -1,6 +1,186 @@
 {
   "ofertas": [
     {
+      "nome": "Dispenser de parede para papel higiênico rolão 300/500 m, branco (New Classic)",
+      "preco": "R$ 33,14",
+      "link": "https://meli.la/1E3Bf9h",
+      "conferido": "22/12 06:10",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · +10mil vendas na loja · nota 4,8",
+      "id": "dispenser-parede-papel-higienico-rolao-300-500m-branco",
+      "foto": "img/dispenser-parede-papel-higienico-rolao-300-500m-branco.jpg"
+    },
+    {
+      "nome": "Porta-frios triplo de acrílico para geladeira, 3 andares empilháveis com tampa",
+      "preco": "R$ 39,99",
+      "link": "https://meli.la/28idmpM",
+      "conferido": "22/12 06:10",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · +1mil vendidos · nota 4,9",
+      "id": "porta-frios-triplo-acrilico-geladeira-3-andares-tampa",
+      "foto": "img/porta-frios-triplo-acrilico-geladeira-3-andares-tampa.jpg"
+    },
+    {
+      "nome": "Varal retrátil de parede recolhível 30 m com ganchos, para apartamento",
+      "preco": "R$ 49,89",
+      "link": "https://s.shopee.com.br/9ARABzIKjP",
+      "conferido": "22/12 06:10",
+      "ano": 2026,
+      "detalhe": "Shopee · 5.836 vendidos · nota 4,9",
+      "id": "varal-retratil-parede-recolhivel-30m-ganchos-decorgraf",
+      "foto": "img/varal-retratil-parede-recolhivel-30m-ganchos-decorgraf.jpg"
+    },
+    {
+      "nome": "Jogo com 6 copos canelados de vidro resistente 450 ml, transparente (Leshop)",
+      "preco": "R$ 42,99",
+      "link": "https://meli.la/2PwsVxa",
+      "conferido": "22/12 06:10",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · Loja oficial Leshop · nota 4,9",
+      "id": "jogo-6-copos-canelados-vidro-450ml-leshop",
+      "foto": "img/jogo-6-copos-canelados-vidro-450ml-leshop.jpg"
+    },
+    {
+      "nome": "Luminária abajur de mesa LED recarregável sem fio, touch com haste flexível",
+      "preco": "R$ 28,99",
+      "link": "https://s.shopee.com.br/6fjpDXJocO",
+      "conferido": "22/12 06:10",
+      "ano": 2026,
+      "detalhe": "Shopee · 1.898 vendidos · nota 4,9",
+      "id": "luminaria-abajur-mesa-led-recarregavel-touch-haste-flexivel",
+      "foto": "img/luminaria-abajur-mesa-led-recarregavel-touch-haste-flexivel.jpg"
+    },
+    {
+      "nome": "Kit 2 prateleiras adesivas para box de banheiro em alumínio, preto, sem furar",
+      "preco": "R$ 28,99",
+      "link": "https://meli.la/1iLB2H9",
+      "conferido": "21/12 06:16",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · +10mil vendidos na loja · nota 4,8",
+      "id": "kit-2-prateleiras-adesivas-box-banheiro-aluminio-preto",
+      "foto": "img/kit-2-prateleiras-adesivas-box-banheiro-aluminio-preto.jpg"
+    },
+    {
+      "nome": "Pote térmico de inox 530 ml com colher, para sopa, caldo e marmita, rosa (Propius)",
+      "preco": "R$ 35,90",
+      "link": "https://meli.la/2PzXhqx",
+      "conferido": "21/12 06:16",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · loja oficial · nota 4,8",
+      "id": "pote-termico-inox-530ml-com-colher-propius-rosa",
+      "foto": "img/pote-termico-inox-530ml-com-colher-propius-rosa.jpg"
+    },
+    {
+      "nome": "Cesto de bambu 50 L com tampa e alças, dobrável, cor natural (Kontuz)",
+      "preco": "R$ 34,90",
+      "link": "https://meli.la/2s8uRXG",
+      "conferido": "21/12 06:16",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,8 (25 mil aval.)",
+      "id": "cesto-bambu-50l-com-tampa-alcas-dobravel-kontuz",
+      "foto": "img/cesto-bambu-50l-com-tampa-alcas-dobravel-kontuz.jpg"
+    },
+    {
+      "nome": "Kit tábua de frios e queijos em bambu com 4 espátulas (Luwave)",
+      "preco": "R$ 78,00",
+      "link": "https://meli.la/1yPSMYP",
+      "conferido": "21/12 06:16",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,9 (1.972 aval.)",
+      "id": "kit-tabua-frios-queijos-bambu-4-espatulas-luwave",
+      "foto": "img/kit-tabua-frios-queijos-bambu-4-espatulas-luwave.jpg"
+    },
+    {
+      "nome": "Kit 3 vasos decorativos espiral 3D, branco, 3 tamanhos (Marx Greg 3D)",
+      "preco": "R$ 29,67",
+      "link": "https://meli.la/2uQiFzr",
+      "conferido": "21/12 06:16",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · loja oficial · nota 4,7",
+      "id": "kit-3-vasos-decorativos-espiral-3d-branco-marx-greg",
+      "foto": "img/kit-3-vasos-decorativos-espiral-3d-branco-marx-greg.jpg"
+    },
+    {
+      "nome": "Kit 6 panos de chão de microfibra gigantes 80 x 60 cm",
+      "preco": "R$ 37,29",
+      "link": "https://meli.la/1TeZkgY",
+      "conferido": "19/12 06:10",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,7 (3.843 avaliações)",
+      "id": "kit-6-panos-chao-microfibra-gigantes-80x60",
+      "foto": "img/kit-6-panos-chao-microfibra-gigantes-80x60.jpg"
+    },
+    {
+      "nome": "Cesto de roupa rattan 50 L com tampa basculante (Giplast), cor nude",
+      "preco": "R$ 64,90",
+      "link": "https://meli.la/2RHwN7H",
+      "conferido": "19/12 06:10",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,9 (707 avaliações)",
+      "id": "cesto-roupa-rattan-50l-tampa-basculante-giplast-nude",
+      "foto": "img/cesto-roupa-rattan-50l-tampa-basculante-giplast-nude.jpg"
+    },
+    {
+      "nome": "Trepadeira de hera artificial toque realista, 24 m (kit 12 ramos), verde",
+      "preco": "R$ 32,81",
+      "link": "https://meli.la/1qopU7Z",
+      "conferido": "19/12 06:10",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,8 (1.073 avaliações)",
+      "id": "trepadeira-hera-artificial-24m-kit-12-ramos-verde",
+      "foto": "img/trepadeira-hera-artificial-24m-kit-12-ramos-verde.jpg"
+    },
+    {
+      "nome": "Organizador de ovos para geladeira com tampa, 32 ovos, branco",
+      "preco": "R$ 34,90",
+      "link": "https://meli.la/33B5xeE",
+      "conferido": "18/12 06:14",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · +5mil vendidos · nota 4,8",
+      "id": "organizador-ovos-geladeira-tampa-32-unidades",
+      "foto": "img/organizador-ovos-geladeira-tampa-32-unidades.jpg"
+    },
+    {
+      "nome": "Pipoqueira de silicone 2,5 L para micro-ondas, vermelha, Mori Pop MR1110",
+      "preco": "R$ 32,29",
+      "link": "https://meli.la/2EXmF1T",
+      "conferido": "18/12 06:14",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · +10mil vendidos · nota 4,9",
+      "id": "pipoqueira-silicone-2-5l-micro-ondas-mori-pop",
+      "foto": "img/pipoqueira-silicone-2-5l-micro-ondas-mori-pop.jpg"
+    },
+    {
+      "nome": "Rodo de pia dobrável em silicone com cabo de bambu, branco, A Aletronix",
+      "preco": "R$ 20,99",
+      "link": "https://meli.la/1QLd3Qq",
+      "conferido": "18/12 06:14",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · +10mil vendidos · nota 4,8",
+      "id": "rodo-pia-dobravel-silicone-cabo-bambu-aletronix",
+      "foto": "img/rodo-pia-dobravel-silicone-cabo-bambu-aletronix.jpg"
+    },
+    {
+      "nome": "Frigideira antiaderente de cerâmica 24 cm com espátula de silicone (indução e gás)",
+      "preco": "R$ 56,17",
+      "link": "https://meli.la/2dFVLNW",
+      "conferido": "18/12 06:14",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · +5mil vendidos · nota 4,9",
+      "id": "frigideira-ceramica-24cm-espatula-silicone-lecomshop",
+      "foto": "img/frigideira-ceramica-24cm-espatula-silicone-lecomshop.jpg"
+    },
+    {
+      "nome": "Mini astronauta projetor de estrelas e galáxia, luminária noturna bivolt",
+      "preco": "R$ 39,60",
+      "link": "https://meli.la/2ddcZZ2",
+      "conferido": "18/12 06:14",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · +50mil vendidos · nota 4,9",
+      "id": "mini-astronauta-projetor-estrelas-galaxia-luminaria",
+      "foto": "img/mini-astronauta-projetor-estrelas-galaxia-luminaria.jpg"
+    },
+    {
       "nome": "Pedra para afiar faca, duas faces, retangular, para faca e tesoura",
       "preco": "R$ 19,00",
       "link": "https://meli.la/2FwyoLE",
@@ -219,186 +399,6 @@
       "categoria": "decor",
       "id": "cortina-luz-natal-estrela-5-pontas-3m",
       "foto": "img/cortina-luz-natal-estrela-5-pontas-3m.jpg"
-    },
-    {
-      "nome": "Jogo de 6 pratos fundos de vidro liso, para almoço e jantar",
-      "link": "https://s.shopee.com.br/AUwGFHSg8s",
-      "preco": "R$ 36,90",
-      "conferido": "11/12 19:11",
-      "ano": 2026,
-      "categoria": "cozinha",
-      "id": "jogo-de-6-pratos-fundos-de-vidro-liso-pa",
-      "foto": "img/jogo-de-6-pratos-fundos-de-vidro-liso-pa.jpg"
-    },
-    {
-      "nome": "Kit 5 potes de vidro borossilicato 370 ml com tampa hermética, para marmita",
-      "link": "https://meli.la/1eR1Ey4",
-      "preco": "R$ 42,27",
-      "conferido": "11/12 17:43",
-      "ano": 2026,
-      "categoria": "cozinha",
-      "id": "kit-5-potes-de-vidro-borossilicato-370-m",
-      "foto": "img/kit-5-potes-de-vidro-borossilicato-370-m.jpg"
-    },
-    {
-      "nome": "Cafeteira italiana Carneiri de aço inox para 6 xícaras, vai no fogão de indução",
-      "link": "https://meli.la/1MdPsTt",
-      "preco": "R$ 51,99",
-      "conferido": "11/12 11:46",
-      "ano": 2026,
-      "categoria": "cozinha",
-      "id": "cafeteira-italiana-carneiri-de-aco-inox-",
-      "foto": "img/cafeteira-italiana-carneiri-de-aco-inox-.jpg"
-    },
-    {
-      "nome": "Cesto caixa organizadora dobrável grande, para guarda-roupa e gaveta, cinza",
-      "link": "https://meli.la/1xwqTUa",
-      "preco": "R$ 28,91",
-      "conferido": "11/12 09:42",
-      "ano": 2026,
-      "categoria": "organizacao",
-      "id": "cesto-caixa-organizadora-dobravel-grande",
-      "foto": "img/cesto-caixa-organizadora-dobravel-grande.jpg"
-    },
-    {
-      "nome": "Tapete antiderrapante para sala ou quarto, 2,00 x 1,40 m, caramelo",
-      "preco": "R$ 72,98",
-      "link": "https://meli.la/15R2rCx",
-      "conferido": "10/12 21:42",
-      "categoria": "decor",
-      "ano": 2026,
-      "id": "tapete-antiderrapante-sala-quarto-200x140-casakazi",
-      "foto": "img/tapete-antiderrapante-sala-quarto-200x140-casakazi.jpg"
-    },
-    {
-      "nome": "Jogo de facas de cozinha 8 peças Genebra, antiaderente",
-      "preco": "R$ 29,99",
-      "link": "https://s.shopee.com.br/40iku7ujTO",
-      "conferido": "10/12 19:15",
-      "categoria": "cozinha",
-      "ano": 2026,
-      "id": "jogo-facas-8-pecas-genebra-maq-tools",
-      "foto": "img/jogo-facas-8-pecas-genebra-maq-tools.jpg"
-    },
-    {
-      "nome": "Kit 3 rodos de espuma passa-cera para piso laminado e porcelanato",
-      "preco": "R$ 24,48",
-      "link": "https://meli.la/2wZydmu",
-      "conferido": "10/12 17:42",
-      "categoria": "organizacao",
-      "ano": 2026,
-      "id": "kit-3-rodos-espuma-passa-cera-casa-pratika",
-      "foto": "img/kit-3-rodos-espuma-passa-cera-casa-pratika.jpg"
-    },
-    {
-      "nome": "Tábua de corte dupla face: inox de um lado e plástico PP do outro, 36,5 x 25 cm",
-      "preco": "a partir de R$ 30,36",
-      "link": "https://meli.la/2CJyAg8",
-      "conferido": "10/12 11:52",
-      "categoria": "cozinha",
-      "ano": 2026,
-      "id": "tabua-corte-dupla-face-inox-pp-laicailai",
-      "foto": "img/tabua-corte-dupla-face-inox-pp-laicailai.jpg"
-    },
-    {
-      "nome": "Cabide de 5 camadas organizador para blusas, calças e toalhas",
-      "preco": "a partir de R$ 10,97",
-      "link": "https://s.shopee.com.br/5fqyt7LH5Z",
-      "conferido": "10/12 09:43",
-      "categoria": "organizacao",
-      "ano": 2026,
-      "id": "cabide-5-camadas-organizador-blusas-qalix",
-      "foto": "img/cabide-5-camadas-organizador-blusas-qalix.jpg"
-    },
-    {
-      "nome": "Costela-de-adão artificial com vaso de polietileno e casca de pinus",
-      "preco": "a partir de R$ 67,90",
-      "link": "https://s.shopee.com.br/5AudW2QSIv",
-      "conferido": "09/12 21:36",
-      "categoria": "decor",
-      "ano": 2026,
-      "id": "costela-de-adao-artificial-vaso-polietileno-kardia",
-      "foto": "img/costela-de-adao-artificial-vaso-polietileno-kardia.jpg"
-    },
-    {
-      "nome": "Kit 2 formas de pizza 36 cm de aço carbono antiaderente, cinza-escuro",
-      "link": "https://meli.la/2rUU6KH",
-      "preco": "R$ 32,59",
-      "conferido": "09/12 19:08",
-      "ano": 2026,
-      "categoria": "cozinha",
-      "id": "kit-2-formas-pizza-36cm-aco-carbono-thl-home",
-      "foto": "img/kit-2-formas-pizza-36cm-aco-carbono-thl-home.jpg"
-    },
-    {
-      "nome": "Kit 4 rolos de saco de lixo 10 L, 160 unidades, para pia e banheiro",
-      "link": "https://s.shopee.com.br/2BH586ZDPo",
-      "preco": "R$ 25,99",
-      "conferido": "09/12 17:36",
-      "ano": 2026,
-      "categoria": "organizacao",
-      "id": "kit-4-rolos-saco-lixo-10l-160un-evolute",
-      "foto": "img/kit-4-rolos-saco-lixo-10l-160un-evolute.jpg"
-    },
-    {
-      "nome": "Escorredor de louças dobrável de inox para pia, prata com preto",
-      "link": "https://meli.la/1vj9CZn",
-      "preco": "R$ 23,74",
-      "conferido": "09/12 11:50",
-      "ano": 2026,
-      "categoria": "cozinha",
-      "id": "escorredor-loucas-dobravel-inox-comprae",
-      "foto": "img/escorredor-loucas-dobravel-inox-comprae.jpg"
-    },
-    {
-      "nome": "Kit 5 pinos de parede para pendurar espelho e casaco",
-      "link": "https://meli.la/1iuam8r",
-      "preco": "R$ 23,98",
-      "conferido": "09/12 09:37",
-      "ano": 2026,
-      "categoria": "organizacao",
-      "id": "kit-5-pinos-parede-pendurador-newrise",
-      "foto": "img/kit-5-pinos-parede-pendurador-newrise.jpg"
-    },
-    {
-      "nome": "Arandela LED 8 W retangular, 2 focos, luz branco quente, preta",
-      "link": "https://meli.la/31Y6n1G",
-      "preco": "R$ 38,00",
-      "conferido": "08/12 21:41",
-      "ano": 2026,
-      "categoria": "decor",
-      "id": "arandela-led-8w-retangular-2-focos-preta-qina",
-      "foto": "img/arandela-led-8w-retangular-2-focos-preta-qina.jpg"
-    },
-    {
-      "nome": "Panela de pressão antiaderente 4,5 L com fechamento externo",
-      "preco": "R$ 139,90",
-      "link": "https://s.shopee.com.br/1CXMcDmvu",
-      "conferido": "08/12 19:10",
-      "categoria": "cozinha",
-      "ano": 2026,
-      "id": "panela-pressao-antiaderente-4-5l-fechamento-externo-nacional",
-      "foto": "img/panela-pressao-antiaderente-4-5l-fechamento-externo-nacional.jpg"
-    },
-    {
-      "nome": "Mop spray com reservatório de água e cabo regulável",
-      "preco": "a partir de R$ 36,48",
-      "link": "https://meli.la/1wtQ8L5",
-      "conferido": "08/12 17:43",
-      "categoria": "organizacao",
-      "ano": 2026,
-      "id": "mop-spray-reservatorio-cabo-regulavel-powermaid",
-      "foto": "img/mop-spray-reservatorio-cabo-regulavel-powermaid.jpg"
-    },
-    {
-      "nome": "Porta-talheres organizador de gaveta com extensor, 8 divisórias, cinza",
-      "preco": "R$ 47,37",
-      "link": "https://meli.la/1RCWFHu",
-      "conferido": "08/12 11:52",
-      "categoria": "organizacao",
-      "ano": 2026,
-      "id": "porta-talheres-gaveta-extensor-8-divisorias-delini",
-      "foto": "img/porta-talheres-gaveta-extensor-8-divisorias-delini.jpg"
     }
   ]
 }

@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Porta-frios triplo de acrílico para geladeira, 3 andares empilháveis com tampa",
+      "link": "https://meli.la/28idmpM",
+      "preco": "R$ 39,99",
+      "conferido": "22/12 11:51",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "porta-frios-triplo-acrilico-geladeira-3-andares-tampa",
+      "foto": "img/porta-frios-triplo-acrilico-geladeira-3-andares-tampa.jpg"
+    },
+    {
       "nome": "Dispenser de parede para papel higiênico rolão 300/500 m, branco (New Classic)",
       "link": "https://meli.la/1E3Bf9h",
       "preco": "R$ 34,28",
@@ -9,16 +19,6 @@
       "categoria": "banheiro",
       "id": "dispenser-parede-papel-higienico-rolao-300-500m-branco",
       "foto": "img/dispenser-parede-papel-higienico-rolao-300-500m-branco.jpg"
-    },
-    {
-      "nome": "Porta-frios triplo de acrílico para geladeira, 3 andares empilháveis com tampa",
-      "preco": "R$ 39,99",
-      "link": "https://meli.la/28idmpM",
-      "conferido": "22/12 06:10",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · +1mil vendidos · nota 4,9",
-      "id": "porta-frios-triplo-acrilico-geladeira-3-andares-tampa",
-      "foto": "img/porta-frios-triplo-acrilico-geladeira-3-andares-tampa.jpg"
     },
     {
       "nome": "Varal retrátil de parede recolhível 30 m com ganchos, para apartamento",

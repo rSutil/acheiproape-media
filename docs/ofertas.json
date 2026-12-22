@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Jogo com 6 copos canelados de vidro resistente 450 ml, transparente (Leshop)",
+      "link": "https://meli.la/2PwsVxa",
+      "preco": "R$ 42,99",
+      "conferido": "22/12 19:15",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "jogo-6-copos-canelados-vidro-450ml-leshop",
+      "foto": "img/jogo-6-copos-canelados-vidro-450ml-leshop.jpg"
+    },
+    {
       "nome": "Varal retrátil de parede recolhível 30 m com ganchos, para apartamento",
       "link": "https://s.shopee.com.br/9ARABzIKjP",
       "preco": "R$ 49,90",
@@ -29,16 +39,6 @@
       "categoria": "banheiro",
       "id": "dispenser-parede-papel-higienico-rolao-300-500m-branco",
       "foto": "img/dispenser-parede-papel-higienico-rolao-300-500m-branco.jpg"
-    },
-    {
-      "nome": "Jogo com 6 copos canelados de vidro resistente 450 ml, transparente (Leshop)",
-      "preco": "R$ 42,99",
-      "link": "https://meli.la/2PwsVxa",
-      "conferido": "22/12 06:10",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · Loja oficial Leshop · nota 4,9",
-      "id": "jogo-6-copos-canelados-vidro-450ml-leshop",
-      "foto": "img/jogo-6-copos-canelados-vidro-450ml-leshop.jpg"
     },
     {
       "nome": "Luminária abajur de mesa LED recarregável sem fio, touch com haste flexível",

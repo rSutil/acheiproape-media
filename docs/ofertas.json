@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Boleira redonda com tampa transparente Glamour (Loja Plasútil)",
+      "link": "https://s.shopee.com.br/7KzXbxNJFx",
+      "preco": "R$ 49,90",
+      "conferido": "23/12 19:08",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "boleira-com-tampa-porta-bolo-redonda-plasutil",
+      "foto": "img/boleira-com-tampa-porta-bolo-redonda-plasutil.jpg"
+    },
+    {
       "nome": "Espanador de pó extensível retrátil até 2,8 m em microfibra, cinza-escuro",
       "link": "https://meli.la/1ZXjTJK",
       "preco": "R$ 19,24",
@@ -390,16 +400,6 @@
       "categoria": "organizacao",
       "id": "forro-protetor-armario-gaveta-5m",
       "foto": "img/forro-protetor-armario-gaveta-5m.jpg"
-    },
-    {
-      "nome": "Suporte porta-papel higiênico com adesivo, sem furar a parede, com apoio em cima",
-      "preco": "R$ 19,80",
-      "link": "https://s.shopee.com.br/4VezuJx9ND",
-      "conferido": "13/12 21:09",
-      "ano": 2026,
-      "categoria": "banheiro",
-      "id": "suporte-porta-papel-higienico-adesivo-sem-furo",
-      "foto": "img/suporte-porta-papel-higienico-adesivo-sem-furo.jpg"
     }
   ]
 }

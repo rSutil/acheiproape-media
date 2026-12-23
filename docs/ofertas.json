@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Espanador de pó extensível retrátil até 2,8 m em microfibra, cinza-escuro",
+      "link": "https://meli.la/1ZXjTJK",
+      "preco": "R$ 19,24",
+      "conferido": "23/12 17:46",
+      "ano": 2026,
+      "categoria": "organizacao",
+      "id": "espanador-po-extensivel-retratil-2-8m-microfibra",
+      "foto": "img/espanador-po-extensivel-retratil-2-8m-microfibra.jpg"
+    },
+    {
       "nome": "Kit 3 potes de vidro hermético P, M e G refratário com tampa (SELLNEEDS)",
       "link": "https://s.shopee.com.br/7Ag4DfSFRo",
       "preco": "R$ 41,99",
@@ -19,16 +29,6 @@
       "detalhe": "Mercado Livre · nota 4,8 (2.040 avaliações)",
       "id": "bandeja-organizadora-facas-gaveta-18-compartimentos-cinza",
       "foto": "img/bandeja-organizadora-facas-gaveta-18-compartimentos-cinza.jpg"
-    },
-    {
-      "nome": "Espanador de pó extensível retrátil até 2,8 m em microfibra, cinza-escuro",
-      "preco": "R$ 19,49",
-      "link": "https://meli.la/1ZXjTJK",
-      "conferido": "23/12 06:15",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · +5mil vendas na loja · nota 4,7",
-      "id": "espanador-po-extensivel-retratil-2-8m-microfibra",
-      "foto": "img/espanador-po-extensivel-retratil-2-8m-microfibra.jpg"
     },
     {
       "nome": "Bandeja espelhada decorativa formato orgânico com borda em couro ecológico, 38 x 26 cm",

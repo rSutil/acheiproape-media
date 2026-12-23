@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Kit 3 quadros decorativos minimalistas abstratos boho, marrom-claro",
+      "link": "https://meli.la/1Nf6N6F",
+      "preco": "R$ 35,90",
+      "conferido": "22/12 21:44",
+      "ano": 2026,
+      "categoria": "decor",
+      "id": "kit-3-quadros-decorativos-minimalistas-abstratos-boho",
+      "foto": "img/kit-3-quadros-decorativos-minimalistas-abstratos-boho.jpg"
+    },
+    {
       "nome": "Jogo com 6 copos canelados de vidro resistente 450 ml, transparente (Leshop)",
       "link": "https://meli.la/2PwsVxa",
       "preco": "R$ 42,99",
@@ -389,16 +399,6 @@
       "categoria": "organizacao",
       "id": "espuma-limpa-estofados-zip-clean-300ml",
       "foto": "img/espuma-limpa-estofados-zip-clean-300ml.jpg"
-    },
-    {
-      "nome": "Cortina de luz de Natal com estrelas de 5 pontas, 3 m, pisca-pisca LED bivolt",
-      "preco": "a partir de R$ 33,99",
-      "link": "https://s.shopee.com.br/40imVO7wso",
-      "conferido": "11/12 21:38",
-      "ano": 2026,
-      "categoria": "decor",
-      "id": "cortina-luz-natal-estrela-5-pontas-3m",
-      "foto": "img/cortina-luz-natal-estrela-5-pontas-3m.jpg"
     }
   ]
 }

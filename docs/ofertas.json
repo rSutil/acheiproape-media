@@ -1,6 +1,57 @@
 {
   "ofertas": [
     {
+      "nome": "Kit 3 potes de vidro hermético P, M e G refratário com tampa (SELLNEEDS)",
+      "link": "https://s.shopee.com.br/7Ag4DfSFRo",
+      "preco": "R$ 41,99",
+      "conferido": "23/12 11:54",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "kit-3-potes-vidro-hermetico-pmg-refratario-sellneeds",
+      "foto": "img/kit-3-potes-vidro-hermetico-pmg-refratario-sellneeds.jpg"
+    },
+    {
+      "nome": "Organizador de facas para gaveta de cozinha com 18 compartimentos em 2 níveis, cinza",
+      "preco": "R$ 23,99",
+      "link": "https://meli.la/2Wz1v7j",
+      "conferido": "23/12 06:15",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,8 (2.040 avaliações)",
+      "id": "bandeja-organizadora-facas-gaveta-18-compartimentos-cinza",
+      "foto": "img/bandeja-organizadora-facas-gaveta-18-compartimentos-cinza.jpg"
+    },
+    {
+      "nome": "Espanador de pó extensível retrátil até 2,8 m em microfibra, cinza-escuro",
+      "preco": "R$ 19,49",
+      "link": "https://meli.la/1ZXjTJK",
+      "conferido": "23/12 06:15",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · +5mil vendas na loja · nota 4,7",
+      "id": "espanador-po-extensivel-retratil-2-8m-microfibra",
+      "foto": "img/espanador-po-extensivel-retratil-2-8m-microfibra.jpg"
+    },
+    {
+      "nome": "Bandeja espelhada decorativa formato orgânico com borda em couro ecológico, 38 x 26 cm",
+      "preco": "R$ 39,90",
+      "link": "https://s.shopee.com.br/3Vmp2v2Mya",
+      "conferido": "23/12 06:15",
+      "ano": 2026,
+      "detalhe": "Shopee · 1.297 vendidos · nota 4,9",
+      "id": "bandeja-espelhada-decorativa-organico-couro-ecologico-38cm",
+      "foto": "img/bandeja-espelhada-decorativa-organico-couro-ecologico-38cm.jpg"
+    },
+    {
+      "nome": "Porta-pão de bambu com tampa retrátil, bege (Casa Laura)",
+      "preco": "R$ 65,90",
+      "link": "https://meli.la/2Xo4zLE",
+      "conferido": "23/12 06:15",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,9 (7.142 avaliações)",
+      "categoria": "cozinha",
+      "id": "porta-pao-bambu-tampa-retratil-bege-casa-laura",
+      "foto": "img/porta-pao-bambu-tampa-retratil-bege-casa-laura.jpg"
+    },
+    {
       "nome": "Kit 3 quadros decorativos minimalistas abstratos boho, marrom-claro",
       "link": "https://meli.la/1Nf6N6F",
       "preco": "R$ 35,90",
@@ -349,56 +400,6 @@
       "categoria": "banheiro",
       "id": "suporte-porta-papel-higienico-adesivo-sem-furo",
       "foto": "img/suporte-porta-papel-higienico-adesivo-sem-furo.jpg"
-    },
-    {
-      "nome": "Centrífuga de salada manual 4 L, all black (WOW)",
-      "preco": "R$ 25,11",
-      "link": "https://s.shopee.com.br/2LabhzQJim",
-      "conferido": "13/12 18:32",
-      "ano": 2026,
-      "categoria": "cozinha",
-      "id": "centrifuga-salada-4l-manual-all-black-wow",
-      "foto": "img/centrifuga-salada-4l-manual-all-black-wow.jpg"
-    },
-    {
-      "nome": "Rack organizador de armário de cozinha em aço, prateleira 40 x 24 x 20 cm, branco",
-      "preco": "R$ 41,80",
-      "link": "https://meli.la/2oVZNkJ",
-      "conferido": "13/12 11:05",
-      "ano": 2026,
-      "categoria": "cozinha",
-      "id": "rack-40-organizador-armario-cozinha-aco-branco",
-      "foto": "img/rack-40-organizador-armario-cozinha-aco-branco.jpg"
-    },
-    {
-      "nome": "Kit 10 mini porta-retratos estilo polaroid para mesa, brancos",
-      "preco": "R$ 39,92",
-      "link": "https://meli.la/1UU395h",
-      "conferido": "12/12 21:06",
-      "ano": 2026,
-      "categoria": "decor",
-      "id": "kit-10-mini-porta-retratos-polaroid-mesa-branco",
-      "foto": "img/kit-10-mini-porta-retratos-polaroid-mesa-branco.jpg"
-    },
-    {
-      "nome": "Massa mágica tapa-furo para parede, 2 unidades de 250 g com espátula e lixa",
-      "preco": "R$ 27,90",
-      "link": "https://meli.la/1hfzv2d",
-      "conferido": "12/12 17:44",
-      "ano": 2026,
-      "categoria": "organizacao",
-      "id": "massa-magica-tapa-furo-parede-2un-espatula-lixa",
-      "foto": "img/massa-magica-tapa-furo-parede-2un-espatula-lixa.jpg"
-    },
-    {
-      "nome": "Espuma limpa estofados Zip Clean 300 ml, limpeza a seco de sofá, colchão e banco de carro",
-      "preco": "a partir de R$ 17,18",
-      "link": "https://s.shopee.com.br/60TsTjAl9w",
-      "conferido": "12/12 10:09",
-      "ano": 2026,
-      "categoria": "organizacao",
-      "id": "espuma-limpa-estofados-zip-clean-300ml",
-      "foto": "img/espuma-limpa-estofados-zip-clean-300ml.jpg"
     }
   ]
 }

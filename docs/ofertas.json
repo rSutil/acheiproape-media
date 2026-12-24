@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Bandeja espelhada decorativa formato orgânico com borda em couro ecológico, 38 x 26 cm",
+      "link": "https://s.shopee.com.br/3Vmp2v2Mya",
+      "preco": "R$ 39,90",
+      "conferido": "23/12 21:39",
+      "ano": 2026,
+      "categoria": "decor",
+      "id": "bandeja-espelhada-decorativa-organico-couro-ecologico-38cm",
+      "foto": "img/bandeja-espelhada-decorativa-organico-couro-ecologico-38cm.jpg"
+    },
+    {
       "nome": "Boleira redonda com tampa transparente Glamour (Loja Plasútil)",
       "link": "https://s.shopee.com.br/7KzXbxNJFx",
       "preco": "R$ 49,90",
@@ -39,16 +49,6 @@
       "detalhe": "Mercado Livre · nota 4,8 (2.040 avaliações)",
       "id": "bandeja-organizadora-facas-gaveta-18-compartimentos-cinza",
       "foto": "img/bandeja-organizadora-facas-gaveta-18-compartimentos-cinza.jpg"
-    },
-    {
-      "nome": "Bandeja espelhada decorativa formato orgânico com borda em couro ecológico, 38 x 26 cm",
-      "preco": "R$ 39,90",
-      "link": "https://s.shopee.com.br/3Vmp2v2Mya",
-      "conferido": "23/12 06:15",
-      "ano": 2026,
-      "detalhe": "Shopee · 1.297 vendidos · nota 4,9",
-      "id": "bandeja-espelhada-decorativa-organico-couro-ecologico-38cm",
-      "foto": "img/bandeja-espelhada-decorativa-organico-couro-ecologico-38cm.jpg"
     },
     {
       "nome": "Porta-pão de bambu com tampa retrátil, bege (Casa Laura)",

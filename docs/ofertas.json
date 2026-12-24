@@ -12,16 +12,6 @@
       "foto": "img/kit-3-porta-sabao-em-po-amaciante-2-5l-dispenser.jpg"
     },
     {
-      "nome": "Jogo 6 pratos de sobremesa rasos de vidro branco 18 cm",
-      "preco": "R$ 37,99",
-      "link": "https://meli.la/1cGknaT",
-      "conferido": "24/12 06:17",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · nota 4,8 (1.072 avaliações)",
-      "id": "jogo-6-pratos-sobremesa-rasos-vidro-branco-18cm",
-      "foto": "img/jogo-6-pratos-sobremesa-rasos-vidro-branco-18cm.jpg"
-    },
-    {
       "nome": "Porta-sabonete líquido e detergente, dispenser moderno preto",
       "link": "https://meli.la/2qi4Qdi",
       "preco": "R$ 22,37",
@@ -42,6 +32,17 @@
       "categoria": "cozinha",
       "id": "coador-cafe-inox-103-filtro-permanente-reutilizavel",
       "foto": "img/coador-cafe-inox-103-filtro-permanente-reutilizavel.jpg"
+    },
+    {
+      "nome": "Jogo 6 pratos de sobremesa rasos de vidro branco 18 cm",
+      "preco": "R$ 37,99",
+      "link": "https://meli.la/1cGknaT",
+      "conferido": "24/12 06:17",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,8 (1.072 avaliações)",
+      "categoria": "cozinha",
+      "id": "jogo-6-pratos-sobremesa-rasos-vidro-branco-18cm",
+      "foto": "img/jogo-6-pratos-sobremesa-rasos-vidro-branco-18cm.jpg"
     },
     {
       "nome": "Kit organizadores de gavetas colmeia com 24 divisórias (roupas íntimas e meias)",
@@ -405,5 +406,63 @@
       "id": "kit-2-telas-protetoras-travessa-cobre-bolo-p-g",
       "foto": "img/kit-2-telas-protetoras-travessa-cobre-bolo-p-g.jpg"
     }
-  ]
+  ],
+  "carrossel-mesa-da-virada-2026-12-24": {
+    "id": "carrossel-mesa-da-virada-2026-12-24",
+    "nome": "Mesa da virada — 4 achados com entrega Full",
+    "loja": "Mercado Livre",
+    "categoria": "decor",
+    "conferido": "24/12 15:45",
+    "ano": 2026,
+    "data_comercial": "Réveillon",
+    "fase": "ultima_chamada",
+    "entrega": "full",
+    "ultimo_dia_full": "2026-12-29",
+    "itens": [
+      {
+        "ordem": 1,
+        "id": "tacas-acrilico-espumante-170ml-30un",
+        "item_id": "MLB4865210996",
+        "nome": "30 taças de acrílico para espumante 170 ml",
+        "preco": "R$ 76,00",
+        "link": "https://meli.la/1W1tUyG",
+        "conferido": "24/12 15:45",
+        "ano": 2026,
+        "entrega": "full"
+      },
+      {
+        "ordem": 2,
+        "id": "balde-gelo-inox-lehavi-4-5l",
+        "item_id": "MLB26649934",
+        "nome": "Balde de gelo inox Lehavi 4,5 L",
+        "preco": "R$ 44,52",
+        "link": "https://meli.la/22LKtcY",
+        "conferido": "24/12 15:45",
+        "ano": 2026,
+        "entrega": "full"
+      },
+      {
+        "ordem": 3,
+        "id": "kit-12-velas-led-bateria",
+        "item_id": "MLBU1427215029",
+        "nome": "Kit 12 velas de LED com bateria",
+        "preco": "R$ 35,95",
+        "link": "https://meli.la/2N576RA",
+        "conferido": "24/12 15:45",
+        "ano": 2026,
+        "entrega": "full"
+      },
+      {
+        "ordem": 4,
+        "id": "caminho-de-mesa-2-20x0-40m",
+        "item_id": "MLB2066515660",
+        "nome": "Caminho de mesa 2,20 x 0,40 m",
+        "preco": "R$ 29,90",
+        "link": "https://meli.la/2vyubtD",
+        "conferido": "24/12 15:45",
+        "ano": 2026,
+        "entrega": "full"
+      }
+    ]
+  }
 }

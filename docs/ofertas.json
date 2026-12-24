@@ -1,6 +1,57 @@
 {
   "ofertas": [
     {
+      "nome": "Coador de café de aço inox 103 com filtro permanente reutilizável",
+      "preco": "R$ 30,49",
+      "link": "https://meli.la/314Zgbh",
+      "conferido": "24/12 06:17",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,7 (17.027 avaliações)",
+      "id": "coador-cafe-inox-103-filtro-permanente-reutilizavel",
+      "foto": "img/coador-cafe-inox-103-filtro-permanente-reutilizavel.jpg"
+    },
+    {
+      "nome": "Kit 3 porta-sabão em pó e amaciante 2,5 L, dispenser transparente para lavanderia",
+      "preco": "R$ 46,99",
+      "link": "https://meli.la/1UFDn5J",
+      "conferido": "24/12 06:17",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,8 (528 avaliações)",
+      "id": "kit-3-porta-sabao-em-po-amaciante-2-5l-dispenser",
+      "foto": "img/kit-3-porta-sabao-em-po-amaciante-2-5l-dispenser.jpg"
+    },
+    {
+      "nome": "Jogo 6 pratos de sobremesa rasos de vidro branco 18 cm",
+      "preco": "R$ 37,99",
+      "link": "https://meli.la/1cGknaT",
+      "conferido": "24/12 06:17",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,8 (1.072 avaliações)",
+      "id": "jogo-6-pratos-sobremesa-rasos-vidro-branco-18cm",
+      "foto": "img/jogo-6-pratos-sobremesa-rasos-vidro-branco-18cm.jpg"
+    },
+    {
+      "nome": "Porta-sabonete líquido e detergente, dispenser moderno preto",
+      "link": "https://meli.la/2qi4Qdi",
+      "preco": "R$ 22,37",
+      "detalhe": "Mercado Livre · nota 4,8 (257 avaliações)",
+      "conferido": "24/12 06:17",
+      "ano": 2026,
+      "categoria": "banheiro",
+      "id": "porta-sabonete-liquido-dispenser-moderno-preto",
+      "foto": "img/porta-sabonete-liquido-dispenser-moderno-preto.jpg"
+    },
+    {
+      "nome": "Kit organizadores de gavetas colmeia com 24 divisórias (roupas íntimas e meias)",
+      "preco": "R$ 19,99",
+      "link": "https://s.shopee.com.br/7KzZCrs4de",
+      "conferido": "24/12 06:15",
+      "ano": 2026,
+      "detalhe": "Shopee · a partir de R$ 19,99 (até R$ 44,99 conforme kit) · nota 4,9 (275 vendidos)",
+      "id": "kit-colmeia-organizadora-gavetas-24-divisorias-maxmulti",
+      "foto": "img/kit-colmeia-organizadora-gavetas-24-divisorias-maxmulti.jpg"
+    },
+    {
       "nome": "Cesto de bambu 50 L com tampa e alças, dobrável, cor natural (Kontuz)",
       "preco": "R$ 39,90",
       "link": "https://meli.la/2s8uRXG",
@@ -351,56 +402,6 @@
       "categoria": "cozinha",
       "id": "kit-2-telas-protetoras-travessa-cobre-bolo-p-g",
       "foto": "img/kit-2-telas-protetoras-travessa-cobre-bolo-p-g.jpg"
-    },
-    {
-      "nome": "Lixeira dupla com pedal 20 L (2 compartimentos de 10 L) para reciclagem, cor chumbo",
-      "preco": "R$ 121,89",
-      "link": "https://meli.la/1hztqHR",
-      "conferido": "14/12 17:38",
-      "ano": 2026,
-      "categoria": "organizacao",
-      "id": "lixeira-dupla-pedal-20l-reciclagem-chumbo",
-      "foto": "img/lixeira-dupla-pedal-20l-reciclagem-chumbo.jpg"
-    },
-    {
-      "nome": "Descascador multifuncional de zinco para legumes, batata e frutas, prateado",
-      "preco": "R$ 39,78",
-      "link": "https://meli.la/33MTmmz",
-      "conferido": "14/12 11:53",
-      "ano": 2026,
-      "categoria": "cozinha",
-      "id": "descascador-multifuncional-zinco-legumes-batata",
-      "foto": "img/descascador-multifuncional-zinco-legumes-batata.jpg"
-    },
-    {
-      "nome": "Porta-escova de dentes autoadesivo de parede, organizador de banheiro",
-      "preco": "a partir de R$ 12,90",
-      "link": "https://s.shopee.com.br/7pvZr0EDK0",
-      "conferido": "14/12 09:43",
-      "ano": 2026,
-      "categoria": "banheiro",
-      "id": "porta-escova-dentes-autoadesivo-parede-mawi3d",
-      "foto": "img/porta-escova-dentes-autoadesivo-parede-mawi3d.jpg"
-    },
-    {
-      "nome": "Cesto organizador de brinquedos dobrável, 30 cm",
-      "preco": "R$ 34,63",
-      "link": "https://meli.la/2TZ5cL4",
-      "conferido": "13/12 21:09",
-      "ano": 2026,
-      "categoria": "organizacao",
-      "id": "cesto-organizador-brinquedos-dobravel-30cm",
-      "foto": "img/cesto-organizador-brinquedos-dobravel-30cm.jpg"
-    },
-    {
-      "nome": "Toalha de mesa natalina de oxford estampada, 4, 6 ou 8 lugares",
-      "preco": "a partir de R$ 44,99",
-      "link": "https://s.shopee.com.br/907U3GpJsU",
-      "conferido": "13/12 21:09",
-      "ano": 2026,
-      "categoria": "decor",
-      "id": "toalha-mesa-natalina-oxford-realeza",
-      "foto": "img/toalha-mesa-natalina-oxford-realeza.jpg"
     }
   ]
 }

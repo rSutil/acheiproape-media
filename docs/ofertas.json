@@ -1,6 +1,27 @@
 {
   "ofertas": [
     {
+      "nome": "Cesto de bambu 50 L com tampa e alças, dobrável, cor natural (Kontuz)",
+      "preco": "R$ 39,90",
+      "link": "https://meli.la/2s8uRXG",
+      "conferido": "24/12 00:19",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,8 (25 mil aval.)",
+      "id": "cesto-bambu-50l-com-tampa-alcas-dobravel-kontuz",
+      "foto": "img/cesto-bambu-50l-com-tampa-alcas-dobravel-kontuz.jpg"
+    },
+    {
+      "nome": "Kit 20 suportes adesivos (gancho) para quadro, sem prego e sem furo",
+      "preco": "R$ 19,98",
+      "link": "https://meli.la/2jt18ds",
+      "conferido": "24/12 00:19",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · +5 mil vendidos · nota 4,7",
+      "categoria": "organizacao",
+      "id": "kit-20-suportes-adesivos-quadro-sem-furo",
+      "foto": "img/kit-20-suportes-adesivos-quadro-sem-furo.jpg"
+    },
+    {
       "nome": "Bandeja espelhada decorativa formato orgânico com borda em couro ecológico, 38 x 26 cm",
       "link": "https://s.shopee.com.br/3Vmp2v2Mya",
       "preco": "R$ 39,90",
@@ -140,16 +161,6 @@
       "detalhe": "Mercado Livre · loja oficial · nota 4,8",
       "id": "pote-termico-inox-530ml-com-colher-propius-rosa",
       "foto": "img/pote-termico-inox-530ml-com-colher-propius-rosa.jpg"
-    },
-    {
-      "nome": "Cesto de bambu 50 L com tampa e alças, dobrável, cor natural (Kontuz)",
-      "preco": "R$ 34,90",
-      "link": "https://meli.la/2s8uRXG",
-      "conferido": "21/12 06:16",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · nota 4,8 (25 mil aval.)",
-      "id": "cesto-bambu-50l-com-tampa-alcas-dobravel-kontuz",
-      "foto": "img/cesto-bambu-50l-com-tampa-alcas-dobravel-kontuz.jpg"
     },
     {
       "nome": "Kit tábua de frios e queijos em bambu com 4 espátulas (Luwave)",
@@ -390,16 +401,6 @@
       "categoria": "decor",
       "id": "toalha-mesa-natalina-oxford-realeza",
       "foto": "img/toalha-mesa-natalina-oxford-realeza.jpg"
-    },
-    {
-      "nome": "Forro protetor de armário e gaveta, 5 m x 0,50 m, transparente fosco",
-      "preco": "R$ 58,90",
-      "link": "https://meli.la/2XSLw34",
-      "conferido": "13/12 21:09",
-      "ano": 2026,
-      "categoria": "organizacao",
-      "id": "forro-protetor-armario-gaveta-5m",
-      "foto": "img/forro-protetor-armario-gaveta-5m.jpg"
     }
   ]
 }

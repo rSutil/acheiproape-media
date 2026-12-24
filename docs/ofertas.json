@@ -1,16 +1,6 @@
 {
   "ofertas": [
     {
-      "nome": "Coador de café de aço inox 103 com filtro permanente reutilizável",
-      "preco": "R$ 30,49",
-      "link": "https://meli.la/314Zgbh",
-      "conferido": "24/12 06:17",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · nota 4,7 (17.027 avaliações)",
-      "id": "coador-cafe-inox-103-filtro-permanente-reutilizavel",
-      "foto": "img/coador-cafe-inox-103-filtro-permanente-reutilizavel.jpg"
-    },
-    {
       "nome": "Kit 3 porta-sabão em pó e amaciante 2,5 L, dispenser transparente para lavanderia",
       "preco": "R$ 46,99",
       "link": "https://meli.la/1UFDn5J",
@@ -40,6 +30,17 @@
       "categoria": "banheiro",
       "id": "porta-sabonete-liquido-dispenser-moderno-preto",
       "foto": "img/porta-sabonete-liquido-dispenser-moderno-preto.jpg"
+    },
+    {
+      "nome": "Coador de café de aço inox 103 com filtro permanente reutilizável",
+      "link": "https://meli.la/314Zgbh",
+      "preco": "R$ 30,49",
+      "detalhe": "Mercado Livre · nota 4,7 (17.027 avaliações)",
+      "conferido": "24/12 06:17",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "coador-cafe-inox-103-filtro-permanente-reutilizavel",
+      "foto": "img/coador-cafe-inox-103-filtro-permanente-reutilizavel.jpg"
     },
     {
       "nome": "Kit organizadores de gavetas colmeia com 24 divisórias (roupas íntimas e meias)",

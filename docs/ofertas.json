@@ -1,6 +1,58 @@
 {
   "ofertas": [
     {
+      "nome": "Fruteira de chão estante modular de plástico com 4 prateleiras",
+      "link": "https://meli.la/1DQDdGz",
+      "preco": "R$ 39,90",
+      "detalhe": "Mercado Livre · nota 4,7 (5.440 avaliações)",
+      "conferido": "25/12 09:41",
+      "ano": 2026,
+      "categoria": "organizacao",
+      "id": "fruteira-chao-estante-modular-4-prateleiras-lemann",
+      "foto": "img/fruteira-chao-estante-modular-4-prateleiras-lemann.jpg"
+    },
+    {
+      "nome": "Mop rodo mágico com esponja 2 em 1, enxuga e varre para limpeza geral",
+      "preco": "R$ 39,05",
+      "link": "https://s.shopee.com.br/3qPidIFReV",
+      "conferido": "25/12 06:13",
+      "ano": 2026,
+      "detalhe": "Shopee · nota 4,8 (1.378 vendidos)",
+      "id": "mop-rodo-magico-esponja-2em1-limpeza-geral-apollo",
+      "foto": "img/mop-rodo-magico-esponja-2em1-limpeza-geral-apollo.jpg"
+    },
+    {
+      "nome": "Bandeja de café da manhã na cama com pés dobráveis, 39 x 26 cm, bege",
+      "preco": "R$ 25,92",
+      "link": "https://meli.la/2R8YLtg",
+      "conferido": "25/12 06:12",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,8 (400 avaliações)",
+      "id": "bandeja-cafe-manha-cama-pes-dobraveis-39x26cm-bege",
+      "foto": "img/bandeja-cafe-manha-cama-pes-dobraveis-39x26cm-bege.jpg"
+    },
+    {
+      "nome": "Kit 3 colheres (conchas) de sorvete de alumínio polido profissional 18 cm",
+      "preco": "R$ 44,90",
+      "link": "https://meli.la/1ND2DTY",
+      "conferido": "25/12 06:12",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,8 (1.283 avaliações)",
+      "categoria": "cozinha",
+      "id": "kit-3-colheres-sorvete-aluminio-polido-18cm",
+      "foto": "img/kit-3-colheres-sorvete-aluminio-polido-18cm.jpg"
+    },
+    {
+      "nome": "Garrafa térmica a vácuo inox 18/8 510 ml antivazamento para café, chá e água (Watersy)",
+      "preco": "R$ 22,99",
+      "link": "https://s.shopee.com.br/30qa2rIErM",
+      "conferido": "25/12 06:10",
+      "ano": 2026,
+      "detalhe": "Shopee · a partir de R$ 22,99 (até R$ 34,99) · nota 4,9 (2.103 vendidos)",
+      "id": "garrafa-termica-vacuo-inox-510ml-watersy",
+      "foto": "img/garrafa-termica-vacuo-inox-510ml-watersy.jpg"
+    },
+    {
       "nome": "Kit 3 porta-sabão em pó e amaciante 2,5 L, dispenser transparente para lavanderia",
       "preco": "R$ 46,99",
       "link": "https://meli.la/1UFDn5J",
@@ -356,56 +408,6 @@
       "categoria": "cozinha",
       "id": "jogo-6-tacas-vidro-diamond-330ml-sellneeds",
       "foto": "img/jogo-6-tacas-vidro-diamond-330ml-sellneeds.jpg"
-    },
-    {
-      "nome": "Kit 6 potes herméticos quadrados de 1 L, porta-mantimentos empilháveis",
-      "preco": "R$ 61,90",
-      "link": "https://meli.la/2KmXKMj",
-      "conferido": "15/12 17:40",
-      "ano": 2026,
-      "categoria": "cozinha",
-      "id": "kit-6-potes-hermeticos-quadrados-1l-mantimentos",
-      "foto": "img/kit-6-potes-hermeticos-quadrados-1l-mantimentos.jpg"
-    },
-    {
-      "nome": "Kit 4 formas de gelo com fundo de silicone e tampa rígida, 14 cubos cada",
-      "preco": "R$ 27,90",
-      "link": "https://meli.la/23SqMAf",
-      "conferido": "15/12 11:54",
-      "ano": 2026,
-      "categoria": "cozinha",
-      "id": "kit-4-formas-gelo-silicone-tampa-rigida-14-cubos",
-      "foto": "img/kit-4-formas-gelo-silicone-tampa-rigida-14-cubos.jpg"
-    },
-    {
-      "nome": "Organizador de sacolas plástico preto (puxa-saco) com fita 3M, para cozinha e lavanderia",
-      "preco": "R$ 29,97",
-      "link": "https://meli.la/1Rgi3ir",
-      "conferido": "15/12 09:39",
-      "ano": 2026,
-      "categoria": "organizacao",
-      "id": "organizador-sacolas-plastico-preto-fita-3m",
-      "foto": "img/organizador-sacolas-plastico-preto-fita-3m.jpg"
-    },
-    {
-      "nome": "Espelho de parede com LED, formato pílula 40 x 50 cm, moldura em vidro lapidado",
-      "preco": "R$ 64,90",
-      "link": "https://meli.la/31L1Mkg",
-      "conferido": "14/12 21:43",
-      "ano": 2026,
-      "categoria": "decor",
-      "id": "espelho-parede-led-pilula-40x50-casa-domo",
-      "foto": "img/espelho-parede-led-pilula-40x50-casa-domo.jpg"
-    },
-    {
-      "nome": "Kit 2 telas protetoras rendadas para travessa (cobre bolo e pudim), 1 P + 1 G",
-      "preco": "R$ 27,90",
-      "link": "https://meli.la/2NcAyZr",
-      "conferido": "14/12 19:08",
-      "ano": 2026,
-      "categoria": "cozinha",
-      "id": "kit-2-telas-protetoras-travessa-cobre-bolo-p-g",
-      "foto": "img/kit-2-telas-protetoras-travessa-cobre-bolo-p-g.jpg"
     }
   ],
   "carrossel-mesa-da-virada-2026-12-24": {

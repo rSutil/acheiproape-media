@@ -1,6 +1,17 @@
 {
   "ofertas": [
     {
+      "nome": "Kit 3 cestos organizadores de bambu com forro (P, M e G)",
+      "preco": "R$ 39,90",
+      "link": "https://meli.la/1sstPVg",
+      "conferido": "26/12 17:41",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,8 (+50 mil vendidos)",
+      "categoria": "organizacao",
+      "id": "kit-3-cestos-organizadores-bambu-forro",
+      "foto": "img/kit-3-cestos-organizadores-bambu-forro.jpg"
+    },
+    {
       "nome": "Escova limpa limo e rejunte Scotch-Brite 3M",
       "link": "https://meli.la/2zdzQp7",
       "preco": "R$ 32,75",
@@ -10,19 +21,6 @@
       "categoria": "banheiro",
       "id": "escova-limpa-limo-rejunte-scotch-brite-3m",
       "foto": "img/escova-limpa-limo-rejunte-scotch-brite-3m.jpg"
-    },
-    {
-      "nome": "Kit 3 cestos organizadores de bambu com forro (P, M e G)",
-      "preco": "R$ 39,90",
-      "link": "https://meli.la/1sstPVg",
-      "conferido": "26/12 06:12",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · nota 4,8 (+50 mil vendidos)",
-      "id": "kit-3-cestos-organizadores-bambu-forro",
-      "foto": "img/kit-3-cestos-organizadores-bambu-forro.jpg",
-      "data_comercial": "sem data",
-      "fase": "sem_data",
-      "entrega": "full"
     },
     {
       "nome": "Kit 5 capas de almofada decorativas 45 x 45, suede, marrom flores",

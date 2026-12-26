@@ -1,6 +1,60 @@
 {
   "ofertas": [
     {
+      "nome": "Escova limpa limo e rejunte Scotch-Brite 3M",
+      "link": "https://meli.la/2zdzQp7",
+      "preco": "R$ 32,75",
+      "detalhe": "Mercado Livre · nota 4,8 (+5 mil vendidos)",
+      "conferido": "26/12 10:12",
+      "ano": 2026,
+      "categoria": "banheiro",
+      "id": "escova-limpa-limo-rejunte-scotch-brite-3m",
+      "foto": "img/escova-limpa-limo-rejunte-scotch-brite-3m.jpg"
+    },
+    {
+      "nome": "Kit 3 cestos organizadores de bambu com forro (P, M e G)",
+      "preco": "R$ 39,90",
+      "link": "https://meli.la/1sstPVg",
+      "conferido": "26/12 06:12",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,8 (+50 mil vendidos)",
+      "id": "kit-3-cestos-organizadores-bambu-forro",
+      "foto": "img/kit-3-cestos-organizadores-bambu-forro.jpg",
+      "data_comercial": "sem data",
+      "fase": "sem_data",
+      "entrega": "full"
+    },
+    {
+      "nome": "Kit 5 capas de almofada decorativas 45 x 45, suede, marrom flores",
+      "preco": "R$ 56,99",
+      "link": "https://meli.la/11Eh9MF",
+      "conferido": "26/12 06:12",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,8 (+1000 vendidos)",
+      "id": "kit-5-capas-almofada-decorativas-45x45-suede",
+      "foto": "img/kit-5-capas-almofada-decorativas-45x45-suede.jpg",
+      "data_comercial": "sem data",
+      "fase": "sem_data",
+      "entrega": "full_nao_confirmado_curl"
+    },
+    {
+      "nome": "Kit 20 suportes adesivos (gancho) para quadro, sem prego e sem furo",
+      "preco": "R$ 19,98",
+      "link": "https://meli.la/2jt18ds",
+      "conferido": "26/12 06:12",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · +5 mil vendidos · nota 4,7",
+      "categoria": "organizacao",
+      "id": "kit-20-suportes-adesivos-quadro-sem-furo",
+      "foto": "img/kit-20-suportes-adesivos-quadro-sem-furo.jpg",
+      "origem": "reel",
+      "data_comercial": "sem data",
+      "fase": "sem_data",
+      "entrega": "full_nao_confirmado_curl",
+      "post": "2026-12-26-achado80-ganchos-adesivos",
+      "canais": "nenhum"
+    },
+    {
       "nome": "Fruteira de chão estante modular de plástico com 4 prateleiras",
       "link": "https://meli.la/1DQDdGz",
       "preco": "R$ 39,90",
@@ -118,17 +172,6 @@
       "detalhe": "Mercado Livre · nota 4,8 (25 mil aval.)",
       "id": "cesto-bambu-50l-com-tampa-alcas-dobravel-kontuz",
       "foto": "img/cesto-bambu-50l-com-tampa-alcas-dobravel-kontuz.jpg"
-    },
-    {
-      "nome": "Kit 20 suportes adesivos (gancho) para quadro, sem prego e sem furo",
-      "preco": "R$ 19,98",
-      "link": "https://meli.la/2jt18ds",
-      "conferido": "24/12 00:19",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · +5 mil vendidos · nota 4,7",
-      "categoria": "organizacao",
-      "id": "kit-20-suportes-adesivos-quadro-sem-furo",
-      "foto": "img/kit-20-suportes-adesivos-quadro-sem-furo.jpg"
     },
     {
       "nome": "Bandeja espelhada decorativa formato orgânico com borda em couro ecológico, 38 x 26 cm",
@@ -380,36 +423,6 @@
       "categoria": "cozinha",
       "id": "pedra-afiar-faca-duas-faces-retangular",
       "foto": "img/pedra-afiar-faca-duas-faces-retangular.jpg"
-    },
-    {
-      "nome": "Suporte de parede em inox para vassoura, rodo, pá e mop, com 7 acessórios",
-      "preco": "R$ 29,90",
-      "link": "https://meli.la/1VLGBQy",
-      "conferido": "16/12 09:36",
-      "ano": 2026,
-      "categoria": "organizacao",
-      "id": "suporte-inox-parede-vassoura-rodo-mop-7-acessorios",
-      "foto": "img/suporte-inox-parede-vassoura-rodo-mop-7-acessorios.jpg"
-    },
-    {
-      "nome": "Fita LED branco quente (amarela) 5 m, 300 LEDs, dupla face, com fonte",
-      "preco": "R$ 26,14",
-      "link": "https://meli.la/2hvnmft",
-      "conferido": "15/12 21:42",
-      "ano": 2026,
-      "categoria": "decor",
-      "id": "fita-led-branco-quente-5m-300-leds-fonte-maffacioli",
-      "foto": "img/fita-led-branco-quente-5m-300-leds-fonte-maffacioli.jpg"
-    },
-    {
-      "nome": "Jogo de 6 taças de vidro Diamond Cristal, 330 ml",
-      "preco": "R$ 36,99",
-      "link": "https://s.shopee.com.br/9KkPEqQRBA",
-      "conferido": "15/12 19:12",
-      "ano": 2026,
-      "categoria": "cozinha",
-      "id": "jogo-6-tacas-vidro-diamond-330ml-sellneeds",
-      "foto": "img/jogo-6-tacas-vidro-diamond-330ml-sellneeds.jpg"
     }
   ],
   "carrossel-mesa-da-virada-2026-12-24": {

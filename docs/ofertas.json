@@ -22,16 +22,6 @@
       "foto": "img/mop-rodo-magico-esponja-2em1-limpeza-geral-apollo.jpg"
     },
     {
-      "nome": "Bandeja de café da manhã na cama com pés dobráveis, 39 x 26 cm, bege",
-      "preco": "R$ 25,92",
-      "link": "https://meli.la/2R8YLtg",
-      "conferido": "25/12 06:12",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · nota 4,8 (400 avaliações)",
-      "id": "bandeja-cafe-manha-cama-pes-dobraveis-39x26cm-bege",
-      "foto": "img/bandeja-cafe-manha-cama-pes-dobraveis-39x26cm-bege.jpg"
-    },
-    {
       "nome": "Kit 3 colheres (conchas) de sorvete de alumínio polido profissional 18 cm",
       "link": "https://meli.la/1ND2DTY",
       "preco": "R$ 44,90",
@@ -41,6 +31,17 @@
       "categoria": "cozinha",
       "id": "kit-3-colheres-sorvete-aluminio-polido-18cm",
       "foto": "img/kit-3-colheres-sorvete-aluminio-polido-18cm.jpg"
+    },
+    {
+      "nome": "Bandeja de café da manhã na cama com pés dobráveis, 39 x 26 cm, bege",
+      "link": "https://meli.la/2R8YLtg",
+      "preco": "R$ 25,92",
+      "detalhe": "Mercado Livre · nota 4,8 (400 avaliações)",
+      "conferido": "25/12 06:12",
+      "ano": 2026,
+      "categoria": "decor",
+      "id": "bandeja-cafe-manha-cama-pes-dobraveis-39x26cm-bege",
+      "foto": "img/bandeja-cafe-manha-cama-pes-dobraveis-39x26cm-bege.jpg"
     },
     {
       "nome": "Garrafa térmica a vácuo inox 18/8 510 ml antivazamento para café, chá e água (Watersy)",

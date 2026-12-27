@@ -1,6 +1,17 @@
 {
   "ofertas": [
     {
+      "nome": "Kit 5 capas de almofada decorativas 45 x 45, suede, marrom flores",
+      "preco": "R$ 56,99",
+      "link": "https://meli.la/11Eh9MF",
+      "conferido": "26/12 21:07",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,8 (+1000 vendidos)",
+      "categoria": "decor",
+      "id": "kit-5-capas-almofada-decorativas-45x45-suede",
+      "foto": "img/kit-5-capas-almofada-decorativas-45x45-suede.jpg"
+    },
+    {
       "nome": "Kit 3 cestos organizadores de bambu com forro (P, M e G)",
       "preco": "R$ 39,90",
       "link": "https://meli.la/1sstPVg",
@@ -21,19 +32,6 @@
       "categoria": "banheiro",
       "id": "escova-limpa-limo-rejunte-scotch-brite-3m",
       "foto": "img/escova-limpa-limo-rejunte-scotch-brite-3m.jpg"
-    },
-    {
-      "nome": "Kit 5 capas de almofada decorativas 45 x 45, suede, marrom flores",
-      "preco": "R$ 56,99",
-      "link": "https://meli.la/11Eh9MF",
-      "conferido": "26/12 06:12",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · nota 4,8 (+1000 vendidos)",
-      "id": "kit-5-capas-almofada-decorativas-45x45-suede",
-      "foto": "img/kit-5-capas-almofada-decorativas-45x45-suede.jpg",
-      "data_comercial": "sem data",
-      "fase": "sem_data",
-      "entrega": "full_nao_confirmado_curl"
     },
     {
       "nome": "Kit 20 suportes adesivos (gancho) para quadro, sem prego e sem furo",

@@ -1,6 +1,85 @@
 {
   "ofertas": [
     {
+      "nome": "Fruteira aramada redonda com suporte para banana, preta (Arthi Black)",
+      "link": "https://meli.la/1fBXEjh",
+      "preco": "R$ 32,99",
+      "detalhe": "Mercado Livre · nota 4,9 (+1000 vendidos)",
+      "conferido": "27/12 11:08",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "fruteira-aramada-redonda-suporte-banana-arthi-black",
+      "foto": "img/fruteira-aramada-redonda-suporte-banana-arthi-black.jpg"
+    },
+    {
+      "nome": "30 taças de acrílico para espumante 170 ml",
+      "preco": "R$ 76,00",
+      "link": "https://meli.la/1W1tUyG",
+      "conferido": "27/12 06:16",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,9 (+10 mil vendidos)",
+      "categoria": "cozinha",
+      "id": "tacas-acrilico-espumante-170ml-30un",
+      "origem": "reel",
+      "data_comercial": "Réveillon",
+      "fase": "ultima_chamada",
+      "entrega": "full_nao_confirmado_curl",
+      "post": "2026-12-27-mesa-da-virada",
+      "canais": "nenhum",
+      "estoque": "disponível no card (sem aviso de pausa)"
+    },
+    {
+      "nome": "Balde de gelo inox Lehavi 4,5 L",
+      "preco": "R$ 69,00",
+      "link": "https://meli.la/22LKtcY",
+      "conferido": "27/12 06:16",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · anúncio pausado",
+      "categoria": "cozinha",
+      "id": "balde-gelo-inox-lehavi-4-5l",
+      "origem": "reel",
+      "data_comercial": "Réveillon",
+      "fase": "ultima_chamada",
+      "entrega": "anuncio_pausado",
+      "post": "2026-12-27-mesa-da-virada",
+      "canais": "nenhum",
+      "estoque": "Anúncio pausado no card do meli.la em 27/12 06:16. Sai do mapa, do direct e do canal; usar versão sem balde."
+    },
+    {
+      "nome": "Kit 12 velas de LED com bateria",
+      "preco": "R$ 35,95",
+      "link": "https://meli.la/2N576RA",
+      "conferido": "27/12 06:16",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,7 (+10 mil vendidos)",
+      "categoria": "decoracao",
+      "id": "kit-12-velas-led-bateria",
+      "origem": "reel",
+      "data_comercial": "Réveillon",
+      "fase": "ultima_chamada",
+      "entrega": "full_nao_confirmado_curl",
+      "post": "2026-12-27-mesa-da-virada",
+      "canais": "nenhum",
+      "estoque": "disponível no card (sem aviso de pausa)"
+    },
+    {
+      "nome": "Caminho de mesa 2,20 x 0,40 m",
+      "preco": "R$ 29,90",
+      "link": "https://meli.la/2vyubtD",
+      "conferido": "27/12 06:16",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,9 (+500 vendidos)",
+      "categoria": "decoracao",
+      "id": "caminho-de-mesa-2-20x0-40m",
+      "origem": "reel",
+      "data_comercial": "Réveillon",
+      "fase": "ultima_chamada",
+      "entrega": "full",
+      "post": "2026-12-27-mesa-da-virada",
+      "canais": "nenhum",
+      "estoque": "card mostra ÚLTIMAS 5 e Full"
+    },
+    {
       "nome": "Kit 5 capas de almofada decorativas 45 x 45, suede, marrom flores",
       "preco": "R$ 56,99",
       "link": "https://meli.la/11Eh9MF",
@@ -369,56 +448,6 @@
       "detalhe": "Mercado Livre · +5mil vendidos · nota 4,8",
       "id": "organizador-ovos-geladeira-tampa-32-unidades",
       "foto": "img/organizador-ovos-geladeira-tampa-32-unidades.jpg"
-    },
-    {
-      "nome": "Pipoqueira de silicone 2,5 L para micro-ondas, vermelha, Mori Pop MR1110",
-      "preco": "R$ 32,29",
-      "link": "https://meli.la/2EXmF1T",
-      "conferido": "18/12 06:14",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · +10mil vendidos · nota 4,9",
-      "id": "pipoqueira-silicone-2-5l-micro-ondas-mori-pop",
-      "foto": "img/pipoqueira-silicone-2-5l-micro-ondas-mori-pop.jpg"
-    },
-    {
-      "nome": "Rodo de pia dobrável em silicone com cabo de bambu, branco, A Aletronix",
-      "preco": "R$ 20,99",
-      "link": "https://meli.la/1QLd3Qq",
-      "conferido": "18/12 06:14",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · +10mil vendidos · nota 4,8",
-      "id": "rodo-pia-dobravel-silicone-cabo-bambu-aletronix",
-      "foto": "img/rodo-pia-dobravel-silicone-cabo-bambu-aletronix.jpg"
-    },
-    {
-      "nome": "Frigideira antiaderente de cerâmica 24 cm com espátula de silicone (indução e gás)",
-      "preco": "R$ 56,17",
-      "link": "https://meli.la/2dFVLNW",
-      "conferido": "18/12 06:14",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · +5mil vendidos · nota 4,9",
-      "id": "frigideira-ceramica-24cm-espatula-silicone-lecomshop",
-      "foto": "img/frigideira-ceramica-24cm-espatula-silicone-lecomshop.jpg"
-    },
-    {
-      "nome": "Mini astronauta projetor de estrelas e galáxia, luminária noturna bivolt",
-      "preco": "R$ 39,60",
-      "link": "https://meli.la/2ddcZZ2",
-      "conferido": "18/12 06:14",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · +50mil vendidos · nota 4,9",
-      "id": "mini-astronauta-projetor-estrelas-galaxia-luminaria",
-      "foto": "img/mini-astronauta-projetor-estrelas-galaxia-luminaria.jpg"
-    },
-    {
-      "nome": "Pedra para afiar faca, duas faces, retangular, para faca e tesoura",
-      "preco": "R$ 19,00",
-      "link": "https://meli.la/2FwyoLE",
-      "conferido": "16/12 11:49",
-      "ano": 2026,
-      "categoria": "cozinha",
-      "id": "pedra-afiar-faca-duas-faces-retangular",
-      "foto": "img/pedra-afiar-faca-duas-faces-retangular.jpg"
     }
   ],
   "carrossel-mesa-da-virada-2026-12-24": {
@@ -475,6 +504,48 @@
         "link": "https://meli.la/2vyubtD",
         "conferido": "24/12 15:45",
         "ano": 2026,
+        "entrega": "full"
+      }
+    ]
+  },
+  "reel-mesa-da-virada-2026-12-27": {
+    "id": "reel-mesa-da-virada-2026-12-27",
+    "nome": "Mesa da virada com 4 achados",
+    "loja": "Mercado Livre",
+    "conferido": "27/12 06:16",
+    "ano": 2026,
+    "data_comercial": "Réveillon",
+    "fase": "ultima_chamada",
+    "ultimo_dia_full": "2026-12-29",
+    "versao": "sem-balde, porque o anúncio do balde está pausado",
+    "itens": [
+      {
+        "ordem": 1,
+        "id": "tacas-acrilico-espumante-170ml-30un",
+        "preco": "R$ 76,00",
+        "link": "https://meli.la/1W1tUyG",
+        "entrega": "full_nao_confirmado_curl"
+      },
+      {
+        "ordem": 2,
+        "id": "balde-gelo-inox-lehavi-4-5l",
+        "preco": "R$ 69,00",
+        "link": "https://meli.la/22LKtcY",
+        "entrega": "anuncio_pausado",
+        "sai": true
+      },
+      {
+        "ordem": 3,
+        "id": "kit-12-velas-led-bateria",
+        "preco": "R$ 35,95",
+        "link": "https://meli.la/2N576RA",
+        "entrega": "full_nao_confirmado_curl"
+      },
+      {
+        "ordem": 4,
+        "id": "caminho-de-mesa-2-20x0-40m",
+        "preco": "R$ 29,90",
+        "link": "https://meli.la/2vyubtD",
         "entrega": "full"
       }
     ]

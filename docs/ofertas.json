@@ -1,6 +1,16 @@
 {
   "ofertas": [
     {
+      "nome": "Escova lava-esfrega roupa com alças para as mãos (Noviça)",
+      "preco": "R$ 25,60",
+      "link": "https://meli.la/1RaX5cH",
+      "conferido": "28/12 17:41",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,9 (+1000 vendidos)",
+      "id": "escova-lava-esfrega-roupa-alcas-novica",
+      "foto": "img/escova-lava-esfrega-roupa-alcas-novica.jpg"
+    },
+    {
       "nome": "Suporte suspenso para 8 xícaras, encaixa na prateleira do armário",
       "preco": "R$ 28,90",
       "link": "https://meli.la/16J4BFp",
@@ -30,16 +40,6 @@
       "detalhe": "Mercado Livre · nota 4,7 (+10 mil vendidos)",
       "id": "jarra-vidro-borossilicato-1-5l-tampa-inox",
       "foto": "img/jarra-vidro-borossilicato-1-5l-tampa-inox.jpg"
-    },
-    {
-      "nome": "Escova lava-esfrega roupa com alças para as mãos (Noviça)",
-      "preco": "R$ 25,60",
-      "link": "https://meli.la/1RaX5cH",
-      "conferido": "28/12 06:12",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · nota 4,9 (+1000 vendidos)",
-      "id": "escova-lava-esfrega-roupa-alcas-novica",
-      "foto": "img/escova-lava-esfrega-roupa-alcas-novica.jpg"
     },
     {
       "nome": "Kit 10 utensílios de silicone com cabo inox (colheres, espátulas, pegador)",

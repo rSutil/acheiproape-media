@@ -1,14 +1,15 @@
 {
   "ofertas": [
     {
-      "nome": "Jarra de vidro borossilicato 1,5 L com tampa inox hermética, para água e suco",
-      "preco": "R$ 31,77",
-      "link": "https://meli.la/1ezXeNF",
-      "conferido": "28/12 06:16",
+      "nome": "Suporte suspenso para 8 xícaras, encaixa na prateleira do armário",
+      "preco": "R$ 28,90",
+      "link": "https://meli.la/16J4BFp",
+      "conferido": "28/12 11:59",
       "ano": 2026,
-      "detalhe": "Mercado Livre · nota 4,7 (+10 mil vendidos)",
-      "id": "jarra-vidro-borossilicato-1-5l-tampa-inox",
-      "foto": "img/jarra-vidro-borossilicato-1-5l-tampa-inox.jpg"
+      "detalhe": "Mercado Livre · nota 4,8 (+1000 vendidos)",
+      "categoria": "cozinha",
+      "id": "suporte-suspenso-8-xicaras-armario",
+      "foto": "img/suporte-suspenso-8-xicaras-armario.jpg"
     },
     {
       "nome": "Suporte para duchinha/chuveirinho universal, fixa na parede (branco)",
@@ -19,6 +20,16 @@
       "detalhe": "Mercado Livre · nota 4,8 (+1000 vendidos)",
       "id": "suporte-duchinha-chuveirinho-universal-branco",
       "foto": "img/suporte-duchinha-chuveirinho-universal-branco.jpg"
+    },
+    {
+      "nome": "Jarra de vidro borossilicato 1,5 L com tampa inox hermética, para água e suco",
+      "preco": "R$ 31,77",
+      "link": "https://meli.la/1ezXeNF",
+      "conferido": "28/12 06:16",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,7 (+10 mil vendidos)",
+      "id": "jarra-vidro-borossilicato-1-5l-tampa-inox",
+      "foto": "img/jarra-vidro-borossilicato-1-5l-tampa-inox.jpg"
     },
     {
       "nome": "Escova lava-esfrega roupa com alças para as mãos (Noviça)",
@@ -445,16 +456,6 @@
       "detalhe": "Mercado Livre · +10mil vendidos na loja · nota 4,8",
       "id": "kit-2-prateleiras-adesivas-box-banheiro-aluminio-preto",
       "foto": "img/kit-2-prateleiras-adesivas-box-banheiro-aluminio-preto.jpg"
-    },
-    {
-      "nome": "Pote térmico de inox 530 ml com colher, para sopa, caldo e marmita, rosa (Propius)",
-      "preco": "R$ 35,90",
-      "link": "https://meli.la/2PzXhqx",
-      "conferido": "21/12 06:16",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · loja oficial · nota 4,8",
-      "id": "pote-termico-inox-530ml-com-colher-propius-rosa",
-      "foto": "img/pote-termico-inox-530ml-com-colher-propius-rosa.jpg"
     }
   ],
   "carrossel-mesa-da-virada-2026-12-24": {

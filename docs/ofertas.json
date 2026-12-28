@@ -1,6 +1,17 @@
 {
   "ofertas": [
     {
+      "nome": "Kit 10 utensílios de silicone com cabo inox (colheres, espátulas, pegador)",
+      "preco": "R$ 78,00",
+      "link": "https://meli.la/1uePPff",
+      "conferido": "28/12 19:08",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,9 (+1000 vendidos)",
+      "categoria": "cozinha",
+      "id": "kit-10-utensilios-silicone-cabo-inox",
+      "foto": "img/kit-10-utensilios-silicone-cabo-inox.jpg"
+    },
+    {
       "nome": "Escova lava-esfrega roupa com alças para as mãos (Noviça)",
       "preco": "R$ 25,60",
       "link": "https://meli.la/1RaX5cH",
@@ -40,16 +51,6 @@
       "detalhe": "Mercado Livre · nota 4,7 (+10 mil vendidos)",
       "id": "jarra-vidro-borossilicato-1-5l-tampa-inox",
       "foto": "img/jarra-vidro-borossilicato-1-5l-tampa-inox.jpg"
-    },
-    {
-      "nome": "Kit 10 utensílios de silicone com cabo inox (colheres, espátulas, pegador)",
-      "preco": "R$ 78,00",
-      "link": "https://meli.la/1uePPff",
-      "conferido": "28/12 06:12",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · nota 4,9 (+1000 vendidos)",
-      "id": "kit-10-utensilios-silicone-cabo-inox",
-      "foto": "img/kit-10-utensilios-silicone-cabo-inox.jpg"
     },
     {
       "nome": "Kit 3 vasos decorativos pretos em espiral, para sala e estante",

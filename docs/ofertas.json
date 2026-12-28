@@ -1,6 +1,56 @@
 {
   "ofertas": [
     {
+      "nome": "Jarra de vidro borossilicato 1,5 L com tampa inox hermética, para água e suco",
+      "preco": "R$ 31,77",
+      "link": "https://meli.la/1ezXeNF",
+      "conferido": "28/12 06:16",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,7 (+10 mil vendidos)",
+      "id": "jarra-vidro-borossilicato-1-5l-tampa-inox",
+      "foto": "img/jarra-vidro-borossilicato-1-5l-tampa-inox.jpg"
+    },
+    {
+      "nome": "Suporte para duchinha/chuveirinho universal, fixa na parede (branco)",
+      "preco": "R$ 19,90",
+      "link": "https://meli.la/29gNHTw",
+      "conferido": "28/12 09:37",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,8 (+1000 vendidos)",
+      "id": "suporte-duchinha-chuveirinho-universal-branco",
+      "foto": "img/suporte-duchinha-chuveirinho-universal-branco.jpg"
+    },
+    {
+      "nome": "Escova lava-esfrega roupa com alças para as mãos (Noviça)",
+      "preco": "R$ 25,60",
+      "link": "https://meli.la/1RaX5cH",
+      "conferido": "28/12 06:12",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,9 (+1000 vendidos)",
+      "id": "escova-lava-esfrega-roupa-alcas-novica",
+      "foto": "img/escova-lava-esfrega-roupa-alcas-novica.jpg"
+    },
+    {
+      "nome": "Kit 10 utensílios de silicone com cabo inox (colheres, espátulas, pegador)",
+      "preco": "R$ 78,00",
+      "link": "https://meli.la/1uePPff",
+      "conferido": "28/12 06:12",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,9 (+1000 vendidos)",
+      "id": "kit-10-utensilios-silicone-cabo-inox",
+      "foto": "img/kit-10-utensilios-silicone-cabo-inox.jpg"
+    },
+    {
+      "nome": "Kit 3 vasos decorativos pretos em espiral, para sala e estante",
+      "preco": "R$ 24,79",
+      "link": "https://s.shopee.com.br/80FMNTUvxY",
+      "conferido": "28/12 06:12",
+      "ano": 2026,
+      "detalhe": "Shopee · nota 4,7 (3838 vendidos)",
+      "id": "kit-3-vasos-decorativos-pretos-espiral",
+      "foto": "img/kit-3-vasos-decorativos-pretos-espiral.jpg"
+    },
+    {
       "nome": "Tábua giratória de bambu 32 cm",
       "link": "https://meli.la/1q7FsWJ",
       "preco": "R$ 43,90",
@@ -405,66 +455,6 @@
       "detalhe": "Mercado Livre · loja oficial · nota 4,8",
       "id": "pote-termico-inox-530ml-com-colher-propius-rosa",
       "foto": "img/pote-termico-inox-530ml-com-colher-propius-rosa.jpg"
-    },
-    {
-      "nome": "Kit tábua de frios e queijos em bambu com 4 espátulas (Luwave)",
-      "preco": "R$ 78,00",
-      "link": "https://meli.la/1yPSMYP",
-      "conferido": "21/12 06:16",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · nota 4,9 (1.972 aval.)",
-      "id": "kit-tabua-frios-queijos-bambu-4-espatulas-luwave",
-      "foto": "img/kit-tabua-frios-queijos-bambu-4-espatulas-luwave.jpg"
-    },
-    {
-      "nome": "Kit 3 vasos decorativos espiral 3D, branco, 3 tamanhos (Marx Greg 3D)",
-      "preco": "R$ 29,67",
-      "link": "https://meli.la/2uQiFzr",
-      "conferido": "21/12 06:16",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · loja oficial · nota 4,7",
-      "id": "kit-3-vasos-decorativos-espiral-3d-branco-marx-greg",
-      "foto": "img/kit-3-vasos-decorativos-espiral-3d-branco-marx-greg.jpg"
-    },
-    {
-      "nome": "Kit 6 panos de chão de microfibra gigantes 80 x 60 cm",
-      "preco": "R$ 37,29",
-      "link": "https://meli.la/1TeZkgY",
-      "conferido": "19/12 06:10",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · nota 4,7 (3.843 avaliações)",
-      "id": "kit-6-panos-chao-microfibra-gigantes-80x60",
-      "foto": "img/kit-6-panos-chao-microfibra-gigantes-80x60.jpg"
-    },
-    {
-      "nome": "Cesto de roupa rattan 50 L com tampa basculante (Giplast), cor nude",
-      "preco": "R$ 64,90",
-      "link": "https://meli.la/2RHwN7H",
-      "conferido": "19/12 06:10",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · nota 4,9 (707 avaliações)",
-      "id": "cesto-roupa-rattan-50l-tampa-basculante-giplast-nude",
-      "foto": "img/cesto-roupa-rattan-50l-tampa-basculante-giplast-nude.jpg"
-    },
-    {
-      "nome": "Trepadeira de hera artificial toque realista, 24 m (kit 12 ramos), verde",
-      "preco": "R$ 32,81",
-      "link": "https://meli.la/1qopU7Z",
-      "conferido": "19/12 06:10",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · nota 4,8 (1.073 avaliações)",
-      "id": "trepadeira-hera-artificial-24m-kit-12-ramos-verde",
-      "foto": "img/trepadeira-hera-artificial-24m-kit-12-ramos-verde.jpg"
-    },
-    {
-      "nome": "Organizador de ovos para geladeira com tampa, 32 ovos, branco",
-      "preco": "R$ 34,90",
-      "link": "https://meli.la/33B5xeE",
-      "conferido": "18/12 06:14",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · +5mil vendidos · nota 4,8",
-      "id": "organizador-ovos-geladeira-tampa-32-unidades",
-      "foto": "img/organizador-ovos-geladeira-tampa-32-unidades.jpg"
     }
   ],
   "carrossel-mesa-da-virada-2026-12-24": {

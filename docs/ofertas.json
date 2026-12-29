@@ -1,6 +1,17 @@
 {
   "ofertas": [
     {
+      "nome": "Kit 3 colheres de pau de madeira maciça, utensílios de cozinha",
+      "preco": "R$ 29,90",
+      "link": "https://meli.la/1dtDwnw",
+      "conferido": "29/12 11:49",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,8 (+1000 vendidos)",
+      "categoria": "cozinha",
+      "id": "kit-3-colheres-de-pau-madeira-macica",
+      "foto": "img/kit-3-colheres-de-pau-madeira-macica.jpg"
+    },
+    {
       "nome": "Lixeira suspensa com tampa 9 L com suporte adesivo e alça de pendurar",
       "preco": "a partir de R$ 27,99",
       "link": "https://s.shopee.com.br/5VXzoMzaWa",
@@ -463,16 +474,6 @@
       "categoria": "cozinha",
       "id": "jogo-6-copos-canelados-vidro-450ml-leshop",
       "foto": "img/jogo-6-copos-canelados-vidro-450ml-leshop.jpg"
-    },
-    {
-      "nome": "Varal retrátil de parede recolhível 30 m com ganchos, para apartamento",
-      "link": "https://s.shopee.com.br/9ARABzIKjP",
-      "preco": "R$ 49,90",
-      "conferido": "22/12 17:43",
-      "ano": 2026,
-      "categoria": "organizacao",
-      "id": "varal-retratil-parede-recolhivel-30m-ganchos-decorgraf",
-      "foto": "img/varal-retratil-parede-recolhivel-30m-ganchos-decorgraf.jpg"
     }
   ],
   "carrossel-mesa-da-virada-2026-12-24": {

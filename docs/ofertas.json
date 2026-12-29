@@ -1,6 +1,71 @@
 {
   "ofertas": [
     {
+      "nome": "Lixeira suspensa com tampa 9 L com suporte adesivo e alça de pendurar",
+      "preco": "a partir de R$ 27,99",
+      "link": "https://s.shopee.com.br/5VXzoMzaWa",
+      "conferido": "29/12 09:43",
+      "ano": 2026,
+      "detalhe": "Shopee · até R$ 32,99 · nota 4,9 (2213 vendidos)",
+      "categoria": "banheiro",
+      "id": "lixeira-suspensa-tampa-9l-adesivo-alca-luli",
+      "foto": "img/lixeira-suspensa-tampa-9l-adesivo-alca-luli.jpg"
+    },
+    {
+      "nome": "Jarra de vidro borossilicato 1,5 L com tampa inox hermética, para água e suco",
+      "preco": "R$ 31,77",
+      "link": "https://meli.la/1ezXeNF",
+      "conferido": "29/12 06:20",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,7 (+10 mil vendidos)",
+      "id": "jarra-vidro-borossilicato-1-5l-tampa-inox",
+      "foto": "img/jarra-vidro-borossilicato-1-5l-tampa-inox.jpg",
+      "data_comercial": "sem data",
+      "fase": "sem_data",
+      "entrega": "full"
+    },
+    {
+      "nome": "Balde dobrável retrátil 10 L de silicone com alça (Powermaid)",
+      "preco": "R$ 27,70",
+      "link": "https://meli.la/1fndsSe",
+      "conferido": "29/12 06:20",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,9 (631 avaliações)",
+      "id": "balde-dobravel-retratil-10l-silicone-powermaid",
+      "foto": "img/balde-dobravel-retratil-10l-silicone-powermaid.jpg",
+      "data_comercial": "sem data",
+      "fase": "sem_data",
+      "entrega": "full"
+    },
+    {
+      "nome": "Espremedor manual de limão de alumínio, profissional reforçado, cinza",
+      "preco": "R$ 28,26",
+      "link": "https://meli.la/2opezbi",
+      "conferido": "29/12 06:20",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,9 (304 avaliações)",
+      "categoria": "cozinha",
+      "id": "espremedor-manual-limao-aluminio-profissional-cinza",
+      "foto": "img/espremedor-manual-limao-aluminio-profissional-cinza.jpg",
+      "data_comercial": "sem data",
+      "fase": "sem_data",
+      "entrega": "full"
+    },
+    {
+      "nome": "Balão metalizado 2027 prata grande, 75 cm, para decorar a sala na virada",
+      "preco": "R$ 23,48",
+      "link": "https://meli.la/1F2Dc81",
+      "conferido": "29/12 06:20",
+      "ano": 2026,
+      "detalhe": "Mercado Livre · nota 4,8 (32 avaliações)",
+      "categoria": "decor",
+      "id": "balao-metalizado-2027-prata-75cm",
+      "foto": "img/balao-metalizado-2027-prata-75cm.jpg",
+      "data_comercial": "Réveillon",
+      "fase": "ultima_chamada",
+      "entrega": "full"
+    },
+    {
       "nome": "Kit 3 vasos decorativos pretos em espiral, para sala e estante",
       "link": "https://s.shopee.com.br/80FMNTUvxY",
       "preco": "R$ 24,79",
@@ -52,16 +117,6 @@
       "detalhe": "Mercado Livre · nota 4,8 (+1000 vendidos)",
       "id": "suporte-duchinha-chuveirinho-universal-branco",
       "foto": "img/suporte-duchinha-chuveirinho-universal-branco.jpg"
-    },
-    {
-      "nome": "Jarra de vidro borossilicato 1,5 L com tampa inox hermética, para água e suco",
-      "preco": "R$ 31,77",
-      "link": "https://meli.la/1ezXeNF",
-      "conferido": "28/12 06:16",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · nota 4,7 (+10 mil vendidos)",
-      "id": "jarra-vidro-borossilicato-1-5l-tampa-inox",
-      "foto": "img/jarra-vidro-borossilicato-1-5l-tampa-inox.jpg"
     },
     {
       "nome": "Tábua giratória de bambu 32 cm",
@@ -418,46 +473,6 @@
       "categoria": "organizacao",
       "id": "varal-retratil-parede-recolhivel-30m-ganchos-decorgraf",
       "foto": "img/varal-retratil-parede-recolhivel-30m-ganchos-decorgraf.jpg"
-    },
-    {
-      "nome": "Porta-frios triplo de acrílico para geladeira, 3 andares empilháveis com tampa",
-      "link": "https://meli.la/28idmpM",
-      "preco": "R$ 39,99",
-      "conferido": "22/12 11:51",
-      "ano": 2026,
-      "categoria": "cozinha",
-      "id": "porta-frios-triplo-acrilico-geladeira-3-andares-tampa",
-      "foto": "img/porta-frios-triplo-acrilico-geladeira-3-andares-tampa.jpg"
-    },
-    {
-      "nome": "Dispenser de parede para papel higiênico rolão 300/500 m, branco (New Classic)",
-      "link": "https://meli.la/1E3Bf9h",
-      "preco": "R$ 34,28",
-      "conferido": "22/12 09:36",
-      "ano": 2026,
-      "categoria": "banheiro",
-      "id": "dispenser-parede-papel-higienico-rolao-300-500m-branco",
-      "foto": "img/dispenser-parede-papel-higienico-rolao-300-500m-branco.jpg"
-    },
-    {
-      "nome": "Luminária abajur de mesa LED recarregável sem fio, touch com haste flexível",
-      "preco": "R$ 28,99",
-      "link": "https://s.shopee.com.br/6fjpDXJocO",
-      "conferido": "22/12 06:10",
-      "ano": 2026,
-      "detalhe": "Shopee · 1.898 vendidos · nota 4,9",
-      "id": "luminaria-abajur-mesa-led-recarregavel-touch-haste-flexivel",
-      "foto": "img/luminaria-abajur-mesa-led-recarregavel-touch-haste-flexivel.jpg"
-    },
-    {
-      "nome": "Kit 2 prateleiras adesivas para box de banheiro em alumínio, preto, sem furar",
-      "preco": "R$ 28,99",
-      "link": "https://meli.la/1iLB2H9",
-      "conferido": "21/12 06:16",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · +10mil vendidos na loja · nota 4,8",
-      "id": "kit-2-prateleiras-adesivas-box-banheiro-aluminio-preto",
-      "foto": "img/kit-2-prateleiras-adesivas-box-banheiro-aluminio-preto.jpg"
     }
   ],
   "carrossel-mesa-da-virada-2026-12-24": {
@@ -559,5 +574,31 @@
         "entrega": "full"
       }
     ]
+  },
+  "story-isca-2026-12-29": {
+    "id": "story-isca-2026-12-29",
+    "nome": "Story teaser da isca Casa em ordem pra 2027 — achado 1, porta-temperos giratório",
+    "loja": "Mercado Livre",
+    "conferido": "29/12 06:20",
+    "ano": 2026,
+    "data_comercial": "sem data",
+    "fase": "sem_data",
+    "entrega": "full",
+    "hora": "20:00",
+    "quem_posta": "Ricardo",
+    "mapa_quero": "achado 1, porta-temperos giratório (MLB71570644), 5 min depois",
+    "itens": [
+      {
+        "ordem": 1,
+        "id": "porta-temperos-giratorio-12-potes-vidro",
+        "item_id": "MLB71570644",
+        "nome": "Porta-temperos giratório, 12 potes de vidro",
+        "preco": "R$ 42,87",
+        "link": "https://meli.la/1xkjjjM",
+        "conferido": "29/12 06:20",
+        "entrega": "full"
+      }
+    ],
+    "obs": "Link [LINK-01] preenchido. GET https://meli.la/1xkjjjM 29/12 06:20: mesmo produto, R$ 42,87, Full no card em destaque. Item exclusivo da isca, fora dos blocos. Mapa do QUERO às 20:05 não feito nesta curadoria."
   }
 }

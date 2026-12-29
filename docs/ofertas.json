@@ -1,6 +1,17 @@
 {
   "ofertas": [
     {
+      "nome": "Kit 3 vasos decorativos pretos em espiral, para sala e estante",
+      "link": "https://s.shopee.com.br/80FMNTUvxY",
+      "preco": "R$ 24,79",
+      "detalhe": "Shopee · nota 4,7 (3707 vendidos)",
+      "conferido": "28/12 21:43",
+      "ano": 2026,
+      "categoria": "decor",
+      "id": "kit-3-vasos-decorativos-pretos-espiral",
+      "foto": "img/kit-3-vasos-decorativos-pretos-espiral.jpg"
+    },
+    {
       "nome": "Kit 10 utensílios de silicone com cabo inox (colheres, espátulas, pegador)",
       "preco": "R$ 78,00",
       "link": "https://meli.la/1uePPff",
@@ -51,16 +62,6 @@
       "detalhe": "Mercado Livre · nota 4,7 (+10 mil vendidos)",
       "id": "jarra-vidro-borossilicato-1-5l-tampa-inox",
       "foto": "img/jarra-vidro-borossilicato-1-5l-tampa-inox.jpg"
-    },
-    {
-      "nome": "Kit 3 vasos decorativos pretos em espiral, para sala e estante",
-      "preco": "R$ 24,79",
-      "link": "https://s.shopee.com.br/80FMNTUvxY",
-      "conferido": "28/12 06:12",
-      "ano": 2026,
-      "detalhe": "Shopee · nota 4,7 (3838 vendidos)",
-      "id": "kit-3-vasos-decorativos-pretos-espiral",
-      "foto": "img/kit-3-vasos-decorativos-pretos-espiral.jpg"
     },
     {
       "nome": "Tábua giratória de bambu 32 cm",

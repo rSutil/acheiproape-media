@@ -1,6 +1,17 @@
 {
   "ofertas": [
     {
+      "nome": "Espremedor manual de limão de alumínio, profissional reforçado, cinza",
+      "link": "https://meli.la/2opezbi",
+      "preco": "R$ 26,13",
+      "detalhe": "Mercado Livre · nota 4,9 (+5 mil vendidos)",
+      "conferido": "29/12 19:14",
+      "ano": 2026,
+      "categoria": "cozinha",
+      "id": "espremedor-manual-limao-aluminio-profissional-cinza",
+      "foto": "img/espremedor-manual-limao-aluminio-profissional-cinza.jpg"
+    },
+    {
       "nome": "Balde dobrável retrátil 10 L de silicone com alça (Powermaid)",
       "link": "https://meli.la/1fndsSe",
       "preco": "R$ 30,90",
@@ -42,20 +53,6 @@
       "detalhe": "Mercado Livre · nota 4,7 (+10 mil vendidos)",
       "id": "jarra-vidro-borossilicato-1-5l-tampa-inox",
       "foto": "img/jarra-vidro-borossilicato-1-5l-tampa-inox.jpg",
-      "data_comercial": "sem data",
-      "fase": "sem_data",
-      "entrega": "full"
-    },
-    {
-      "nome": "Espremedor manual de limão de alumínio, profissional reforçado, cinza",
-      "preco": "R$ 28,26",
-      "link": "https://meli.la/2opezbi",
-      "conferido": "29/12 06:20",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · nota 4,9 (304 avaliações)",
-      "categoria": "cozinha",
-      "id": "espremedor-manual-limao-aluminio-profissional-cinza",
-      "foto": "img/espremedor-manual-limao-aluminio-profissional-cinza.jpg",
       "data_comercial": "sem data",
       "fase": "sem_data",
       "entrega": "full"

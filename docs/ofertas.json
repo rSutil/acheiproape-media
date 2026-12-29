@@ -1,6 +1,17 @@
 {
   "ofertas": [
     {
+      "nome": "Balde dobrável retrátil 10 L de silicone com alça (Powermaid)",
+      "link": "https://meli.la/1fndsSe",
+      "preco": "R$ 30,90",
+      "detalhe": "Mercado Livre · nota 4,9 (+5 mil vendidos)",
+      "conferido": "29/12 17:42",
+      "ano": 2026,
+      "categoria": "organizacao",
+      "id": "balde-dobravel-retratil-10l-silicone-powermaid",
+      "foto": "img/balde-dobravel-retratil-10l-silicone-powermaid.jpg"
+    },
+    {
       "nome": "Kit 3 colheres de pau de madeira maciça, utensílios de cozinha",
       "preco": "R$ 29,90",
       "link": "https://meli.la/1dtDwnw",
@@ -31,19 +42,6 @@
       "detalhe": "Mercado Livre · nota 4,7 (+10 mil vendidos)",
       "id": "jarra-vidro-borossilicato-1-5l-tampa-inox",
       "foto": "img/jarra-vidro-borossilicato-1-5l-tampa-inox.jpg",
-      "data_comercial": "sem data",
-      "fase": "sem_data",
-      "entrega": "full"
-    },
-    {
-      "nome": "Balde dobrável retrátil 10 L de silicone com alça (Powermaid)",
-      "preco": "R$ 27,70",
-      "link": "https://meli.la/1fndsSe",
-      "conferido": "29/12 06:20",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · nota 4,9 (631 avaliações)",
-      "id": "balde-dobravel-retratil-10l-silicone-powermaid",
-      "foto": "img/balde-dobravel-retratil-10l-silicone-powermaid.jpg",
       "data_comercial": "sem data",
       "fase": "sem_data",
       "entrega": "full"

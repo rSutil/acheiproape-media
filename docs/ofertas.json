@@ -1,6 +1,20 @@
 {
   "ofertas": [
     {
+      "nome": "Balão metalizado 2027 prata grande, 75 cm, para decorar a sala na virada",
+      "link": "https://meli.la/1F2Dc81",
+      "preco": "R$ 23,48",
+      "detalhe": "Mercado Livre · nota 4,9 (+1000 vendidos)",
+      "conferido": "29/12 21:44",
+      "ano": 2026,
+      "categoria": "decor",
+      "id": "balao-metalizado-2027-prata-75cm",
+      "foto": "img/balao-metalizado-2027-prata-75cm.jpg",
+      "data_comercial": "Réveillon",
+      "fase": "ultima_chamada",
+      "entrega": "full"
+    },
+    {
       "nome": "Espremedor manual de limão de alumínio, profissional reforçado, cinza",
       "link": "https://meli.la/2opezbi",
       "preco": "R$ 26,13",
@@ -55,20 +69,6 @@
       "foto": "img/jarra-vidro-borossilicato-1-5l-tampa-inox.jpg",
       "data_comercial": "sem data",
       "fase": "sem_data",
-      "entrega": "full"
-    },
-    {
-      "nome": "Balão metalizado 2027 prata grande, 75 cm, para decorar a sala na virada",
-      "preco": "R$ 23,48",
-      "link": "https://meli.la/1F2Dc81",
-      "conferido": "29/12 06:20",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · nota 4,8 (32 avaliações)",
-      "categoria": "decor",
-      "id": "balao-metalizado-2027-prata-75cm",
-      "foto": "img/balao-metalizado-2027-prata-75cm.jpg",
-      "data_comercial": "Réveillon",
-      "fase": "ultima_chamada",
       "entrega": "full"
     },
     {

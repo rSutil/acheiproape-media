@@ -1,6 +1,17 @@
 {
   "ofertas": [
     {
+      "nome": "Luminária de mesa LED sem fio, dimerizável e recarregável",
+      "link": "https://meli.la/2SzzvBK",
+      "preco": "R$ 39,59",
+      "detalhe": "Mercado Livre · nota 4,7 (+10 mil vendidos)",
+      "conferido": "30/12 17:55",
+      "ano": 2026,
+      "categoria": "decor",
+      "id": "luminaria-mesa-led-sem-fio-dimerizavel",
+      "foto": "img/luminaria-mesa-led-sem-fio-dimerizavel.jpg"
+    },
+    {
       "nome": "Balão metalizado 2027 prata grande, 75 cm, para decorar a sala na virada",
       "link": "https://meli.la/1F2Dc81",
       "preco": "R$ 23,48",
@@ -459,16 +470,6 @@
       "categoria": "decor",
       "id": "kit-3-quadros-decorativos-minimalistas-abstratos-boho",
       "foto": "img/kit-3-quadros-decorativos-minimalistas-abstratos-boho.jpg"
-    },
-    {
-      "nome": "Jogo com 6 copos canelados de vidro resistente 450 ml, transparente (Leshop)",
-      "link": "https://meli.la/2PwsVxa",
-      "preco": "R$ 42,99",
-      "conferido": "22/12 19:15",
-      "ano": 2026,
-      "categoria": "cozinha",
-      "id": "jogo-6-copos-canelados-vidro-450ml-leshop",
-      "foto": "img/jogo-6-copos-canelados-vidro-450ml-leshop.jpg"
     }
   ],
   "carrossel-mesa-da-virada-2026-12-24": {
@@ -596,5 +597,32 @@
       }
     ],
     "obs": "Link [LINK-01] preenchido. GET https://meli.la/1xkjjjM 29/12 06:20: mesmo produto, R$ 42,87, Full no card em destaque. Item exclusivo da isca, fora dos blocos. Mapa do QUERO às 20:05 não feito nesta curadoria."
+  },
+  "reel-cantinho-de-estudo-2026-12-30": {
+    "id": "reel-cantinho-de-estudo-2026-12-30",
+    "nome": "Reel do cantinho de estudo — luminária de mesa LED sem fio, dimerizável",
+    "loja": "Mercado Livre",
+    "conferido": "30/12 05:37",
+    "ano": 2026,
+    "data_comercial": "volta às aulas",
+    "fase": "semente",
+    "entrega": "full",
+    "hora": "15:00",
+    "post": "2026-12-30-cantinho-de-estudo",
+    "origem": "reel",
+    "itens": [
+      {
+        "ordem": 1,
+        "id": "luminaria-mesa-led-sem-fio-dimerizavel",
+        "item_id": "MLB4509045875",
+        "nome": "Luminária de mesa LED sem fio, dimerizável",
+        "preco": "R$ 39,59",
+        "link": "https://meli.la/2SzzvBK",
+        "conferido": "30/12 05:37",
+        "entrega": "full",
+        "estoque": "disponível no card em destaque (sem aviso de pausa)"
+      }
+    ],
+    "obs": "Link [LINK-01] preenchido. GET https://meli.la/2SzzvBK em 30/12 05:37 com User-Agent de navegador: perfil ricardosutil, og:title 'Luminária Mesa Abajur Led Dimerizável Sem Fio Recarregável - R$ 39,59', card em destaque MLB4509045875, preço 39,59, ship_logistics full, nota 4,7 e +10mil vendidos. O txt de 25/12 dizia sem Full; o texto do post não promete Full e fica como está. Bloco dos canais às 17:30 é deste post. Mapa do QUERO em posts_ofertas.json não feito nesta curadoria (é no horário do Reel). Reel não publicado por esta curadoria."
   }
 }

@@ -1,6 +1,17 @@
 {
   "ofertas": [
     {
+      "nome": "Cabideiro de chão com 9 ganchos, mancebo desmontável para roupas",
+      "link": "https://s.shopee.com.br/3Vn1o3qzTD",
+      "preco": "R$ 29,99",
+      "detalhe": "Shopee · nota 4,7 (2.180 vendidos)",
+      "conferido": "31/12 17:50",
+      "ano": 2026,
+      "categoria": "organizacao",
+      "id": "cabideiro-chao-9-ganchos-mancebo",
+      "foto": "img/cabideiro-chao-9-ganchos-mancebo.jpg"
+    },
+    {
       "nome": "Luminária de mesa LED sem fio, dimerizável e recarregável",
       "link": "https://meli.la/2SzzvBK",
       "preco": "R$ 39,59",
@@ -460,16 +471,6 @@
       "categoria": "cozinha",
       "id": "porta-pao-bambu-tampa-retratil-bege-casa-laura",
       "foto": "img/porta-pao-bambu-tampa-retratil-bege-casa-laura.jpg"
-    },
-    {
-      "nome": "Kit 3 quadros decorativos minimalistas abstratos boho, marrom-claro",
-      "link": "https://meli.la/1Nf6N6F",
-      "preco": "R$ 35,90",
-      "conferido": "22/12 21:44",
-      "ano": 2026,
-      "categoria": "decor",
-      "id": "kit-3-quadros-decorativos-minimalistas-abstratos-boho",
-      "foto": "img/kit-3-quadros-decorativos-minimalistas-abstratos-boho.jpg"
     }
   ],
   "carrossel-mesa-da-virada-2026-12-24": {

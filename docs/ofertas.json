@@ -1,6 +1,50 @@
 {
   "ofertas": [
     {
+      "nome": "Kit 6 caixas transparentes para sapato",
+      "preco": "R$ 61,98",
+      "link": "https://meli.la/2UdJGbW",
+      "conferido": "01/01 17:44",
+      "ano": 2027,
+      "detalhe": "Mercado Livre",
+      "categoria": "organizacao",
+      "id": "kit-6-caixas-transparentes-sapato",
+      "foto": "img/kit-6-caixas-transparentes-sapato.jpg"
+    },
+    {
+      "nome": "Kit 2 colmeias de gaveta",
+      "preco": "R$ 33,90",
+      "link": "https://meli.la/1kWgXst",
+      "conferido": "01/01 17:44",
+      "ano": 2027,
+      "detalhe": "Mercado Livre",
+      "categoria": "organizacao",
+      "id": "kit-2-colmeias-gaveta",
+      "foto": "img/kit-2-colmeias-gaveta.jpg"
+    },
+    {
+      "nome": "Cabide de metal para 5 calças",
+      "preco": "R$ 24,99",
+      "link": "https://meli.la/2tqX2eL",
+      "conferido": "01/01 17:44",
+      "ano": 2027,
+      "detalhe": "Mercado Livre",
+      "categoria": "organizacao",
+      "id": "cabide-metal-5-calcas",
+      "foto": "img/cabide-metal-5-calcas.jpg"
+    },
+    {
+      "nome": "Kit 50 cabides de veludo",
+      "preco": "R$ 74,90",
+      "link": "https://meli.la/1GqGTQm",
+      "conferido": "01/01 17:44",
+      "ano": 2027,
+      "detalhe": "Mercado Livre",
+      "categoria": "organizacao",
+      "id": "kit-50-cabides-veludo",
+      "foto": "img/kit-50-cabides-veludo.jpg"
+    },
+    {
       "nome": "Cabideiro de chão com 9 ganchos, mancebo desmontável para roupas",
       "link": "https://s.shopee.com.br/3Vn1o3qzTD",
       "preco": "R$ 29,99",
@@ -430,47 +474,6 @@
       "categoria": "cozinha",
       "id": "boleira-com-tampa-porta-bolo-redonda-plasutil",
       "foto": "img/boleira-com-tampa-porta-bolo-redonda-plasutil.jpg"
-    },
-    {
-      "nome": "Espanador de pó extensível retrátil até 2,8 m em microfibra, cinza-escuro",
-      "link": "https://meli.la/1ZXjTJK",
-      "preco": "R$ 19,24",
-      "conferido": "23/12 17:46",
-      "ano": 2026,
-      "categoria": "organizacao",
-      "id": "espanador-po-extensivel-retratil-2-8m-microfibra",
-      "foto": "img/espanador-po-extensivel-retratil-2-8m-microfibra.jpg"
-    },
-    {
-      "nome": "Kit 3 potes de vidro hermético P, M e G refratário com tampa (SELLNEEDS)",
-      "link": "https://s.shopee.com.br/7Ag4DfSFRo",
-      "preco": "R$ 41,99",
-      "conferido": "23/12 11:54",
-      "ano": 2026,
-      "categoria": "cozinha",
-      "id": "kit-3-potes-vidro-hermetico-pmg-refratario-sellneeds",
-      "foto": "img/kit-3-potes-vidro-hermetico-pmg-refratario-sellneeds.jpg"
-    },
-    {
-      "nome": "Organizador de facas para gaveta de cozinha com 18 compartimentos em 2 níveis, cinza",
-      "preco": "R$ 23,99",
-      "link": "https://meli.la/2Wz1v7j",
-      "conferido": "23/12 06:15",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · nota 4,8 (2.040 avaliações)",
-      "id": "bandeja-organizadora-facas-gaveta-18-compartimentos-cinza",
-      "foto": "img/bandeja-organizadora-facas-gaveta-18-compartimentos-cinza.jpg"
-    },
-    {
-      "nome": "Porta-pão de bambu com tampa retrátil, bege (Casa Laura)",
-      "preco": "R$ 65,90",
-      "link": "https://meli.la/2Xo4zLE",
-      "conferido": "23/12 06:15",
-      "ano": 2026,
-      "detalhe": "Mercado Livre · nota 4,9 (7.142 avaliações)",
-      "categoria": "cozinha",
-      "id": "porta-pao-bambu-tampa-retratil-bege-casa-laura",
-      "foto": "img/porta-pao-bambu-tampa-retratil-bege-casa-laura.jpg"
     }
   ],
   "carrossel-mesa-da-virada-2026-12-24": {
@@ -625,5 +628,91 @@
       }
     ],
     "obs": "Link [LINK-01] preenchido. GET https://meli.la/2SzzvBK em 30/12 05:37 com User-Agent de navegador: perfil ricardosutil, og:title 'Luminária Mesa Abajur Led Dimerizável Sem Fio Recarregável - R$ 39,59', card em destaque MLB4509045875, preço 39,59, ship_logistics full, nota 4,7 e +10mil vendidos. O txt de 25/12 dizia sem Full; o texto do post não promete Full e fica como está. Bloco dos canais às 17:30 é deste post. Mapa do QUERO em posts_ofertas.json não feito nesta curadoria (é no horário do Reel). Reel não publicado por esta curadoria."
+  },
+  "reel-guarda-roupa-2027-01-01": {
+    "id": "reel-guarda-roupa-2027-01-01",
+    "nome": "Reel do guarda-roupa do ano novo — 4 achados abaixo de R$ 75",
+    "loja": "Mercado Livre",
+    "conferido": "01/01 06:15",
+    "ano": 2027,
+    "data_comercial": "organização de janeiro",
+    "fase": "achados",
+    "entrega": "full",
+    "hora": "15:00",
+    "post": "2027-01-01-guarda-roupa",
+    "origem": "reel",
+    "itens": [
+      {
+        "ordem": 1,
+        "id": "kit-50-cabides-veludo",
+        "item_id": "MLB25848425",
+        "nome": "Kit 50 cabides de veludo",
+        "preco": "R$ 74,90",
+        "link": "https://meli.la/1GqGTQm",
+        "conferido": "01/01 06:15",
+        "entrega": "full",
+        "estoque": "disponível no card em destaque (sem aviso de pausa)"
+      },
+      {
+        "ordem": 2,
+        "id": "cabide-metal-5-calcas",
+        "item_id": "MLB4432728739",
+        "nome": "Cabide de metal para 5 calças",
+        "preco": "R$ 24,99",
+        "link": "https://meli.la/2tqX2eL",
+        "conferido": "01/01 06:15",
+        "entrega": "full",
+        "estoque": "disponível no card em destaque (sem aviso de pausa)"
+      },
+      {
+        "ordem": 3,
+        "id": "kit-2-colmeias-gaveta",
+        "item_id": "MLB77522789",
+        "nome": "Kit 2 colmeias de gaveta",
+        "preco": "R$ 33,90",
+        "link": "https://meli.la/1kWgXst",
+        "conferido": "01/01 06:15",
+        "entrega": "full",
+        "estoque": "disponível no card em destaque (sem aviso de pausa)"
+      },
+      {
+        "ordem": 4,
+        "id": "kit-6-caixas-transparentes-sapato",
+        "item_id": "MLBU3880455256",
+        "nome": "Kit 6 caixas transparentes para sapato",
+        "preco": "R$ 61,98",
+        "link": "https://meli.la/2UdJGbW",
+        "conferido": "01/01 06:15",
+        "entrega": "full",
+        "estoque": "disponível no card em destaque (sem aviso de pausa)"
+      }
+    ],
+    "obs": "Os 4 links estão preenchidos. GET dos meli.la em 01/01 06:15 com User-Agent de navegador: perfil ricardosutil, mesmo produto no card em destaque, ship_logistics full nos 4. Cabide de metal: o txt de 25/12 dizia R$ 21,49 e SEM Full; hoje R$ 24,99 e Full. Colmeias: o txt dizia R$ 34,90; hoje R$ 33,90. Bloco dos canais às 17:30 é deste post, sem linha de fase. Mapa do QUERO em posts_ofertas.json não feito nesta curadoria (é às 15:05). Reel não publicado por esta curadoria."
+  },
+  "story-isca-2027-01-01": {
+    "id": "story-isca-2027-01-01",
+    "nome": "2º story teaser da isca Casa em ordem pra 2027 — achado 1, porta-temperos giratório",
+    "loja": "Mercado Livre",
+    "conferido": "01/01 06:15",
+    "ano": 2027,
+    "data_comercial": "organização de janeiro",
+    "fase": "achados",
+    "entrega": "full",
+    "hora": "20:00",
+    "quem_posta": "Ricardo",
+    "mapa_quero": "achado 1, porta-temperos giratório (MLB71570644), 5 min depois",
+    "itens": [
+      {
+        "ordem": 1,
+        "id": "porta-temperos-giratorio-12-potes-vidro",
+        "item_id": "MLB71570644",
+        "nome": "Porta-temperos giratório, 12 potes de vidro",
+        "preco": "R$ 42,87",
+        "link": "https://meli.la/1xkjjjM",
+        "conferido": "01/01 06:15",
+        "entrega": "full"
+      }
+    ],
+    "obs": "Link preenchido. GET https://meli.la/1xkjjjM 01/01 06:15: mesmo produto, R$ 42,87, Full no card em destaque. Item exclusivo da isca, fora dos blocos. A orientação da isca de 01/01 01h50 passou a lista para 9 achados, porque o organizador de talheres (MLB64001956) estava indisponível. Mapa do QUERO às 20:05 não feito nesta curadoria."
   }
 }

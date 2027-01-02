@@ -1,6 +1,17 @@
 {
   "ofertas": [
     {
+      "nome": "Kit 4 organizadores multiuso de acrílico",
+      "preco": "R$ 24,90",
+      "link": "https://s.shopee.com.br/9fNiLEFzS5",
+      "conferido": "02/01 10:14",
+      "ano": 2027,
+      "detalhe": "Shopee · nota 4,9",
+      "categoria": "organizacao",
+      "id": "kit-4-organizadores-multiuso-modular-acrilico",
+      "foto": "img/kit-4-organizadores-multiuso-modular-acrilico.jpg"
+    },
+    {
       "nome": "Kit 6 caixas transparentes para sapato",
       "preco": "R$ 61,98",
       "link": "https://meli.la/2UdJGbW",
@@ -464,16 +475,6 @@
       "categoria": "decor",
       "id": "bandeja-espelhada-decorativa-organico-couro-ecologico-38cm",
       "foto": "img/bandeja-espelhada-decorativa-organico-couro-ecologico-38cm.jpg"
-    },
-    {
-      "nome": "Boleira redonda com tampa transparente Glamour (Loja Plasútil)",
-      "link": "https://s.shopee.com.br/7KzXbxNJFx",
-      "preco": "R$ 49,90",
-      "conferido": "23/12 19:08",
-      "ano": 2026,
-      "categoria": "cozinha",
-      "id": "boleira-com-tampa-porta-bolo-redonda-plasutil",
-      "foto": "img/boleira-com-tampa-porta-bolo-redonda-plasutil.jpg"
     }
   ],
   "carrossel-mesa-da-virada-2026-12-24": {
@@ -714,5 +715,149 @@
       }
     ],
     "obs": "Link preenchido. GET https://meli.la/1xkjjjM 01/01 06:15: mesmo produto, R$ 42,87, Full no card em destaque. Item exclusivo da isca, fora dos blocos. A orientação da isca de 01/01 01h50 passou a lista para 9 achados, porque o organizador de talheres (MLB64001956) estava indisponível. Mapa do QUERO às 20:05 não feito nesta curadoria."
+  },
+  "isca-casa-em-ordem-2027-01-02": {
+    "id": "isca-casa-em-ordem-2027-01-02",
+    "nome": "Isca Casa em ordem pra 2027 — lista só do canal do WhatsApp, 10:00",
+    "loja": "Mercado Livre",
+    "conferido": "02/01 06:13",
+    "ano": 2027,
+    "data_comercial": "organização de janeiro",
+    "fase": "achados",
+    "entrega": "full",
+    "hora": "10:00",
+    "canais": [
+      "whatsapp"
+    ],
+    "status": "AGUARDA_LIBERACAO_RICARDO",
+    "itens": [
+      {
+        "ordem": 1,
+        "id": "porta-temperos-giratorio-12-potes-vidro",
+        "item_id": "MLB71570644",
+        "nome": "Porta-temperos giratório, 12 potes de vidro",
+        "preco": "R$ 42,87",
+        "link": "https://meli.la/1xkjjjM",
+        "conferido": "02/01 06:13",
+        "entrega": "full",
+        "estoque": "disponível no card em destaque"
+      },
+      {
+        "ordem": 2,
+        "id": "organizador-geladeira-6-8l-3-cestos",
+        "item_id": "MLB47649271",
+        "nome": "Organizador de geladeira 6,8 L com 3 cestos",
+        "preco": "R$ 78,90",
+        "link": "https://meli.la/2i6Wnui",
+        "conferido": "02/01 06:13",
+        "entrega": "nao_confirmada",
+        "estoque": "Anúncio em revisão no card em destaque; preço subiu de R$ 48,77/48,91; Full não aparece no card",
+        "sair_da_lista": true
+      },
+      {
+        "ordem": 3,
+        "id": "kit-pia-3-pecas",
+        "item_id": "MLBU714365562",
+        "nome": "Kit pia 3 peças: lixeira, porta-detergente e rodinho",
+        "preco": "R$ 31,90",
+        "link": "https://meli.la/1wpRVJS",
+        "conferido": "02/01 06:13",
+        "entrega": "full",
+        "estoque": "disponível no card em destaque"
+      },
+      {
+        "ordem": 4,
+        "id": "kit-3-caixas-organizadoras-5l",
+        "item_id": "MLB29039199",
+        "nome": "Kit 3 caixas organizadoras 5 L com tampa",
+        "preco": "R$ 45,88",
+        "link": "https://meli.la/1W7sCk9",
+        "conferido": "02/01 06:13",
+        "entrega": "full",
+        "estoque": "disponível no card em destaque"
+      },
+      {
+        "ordem": 5,
+        "id": "sapateira-vertical-7-andares",
+        "item_id": "MLB63114868",
+        "nome": "Sapateira vertical 7 andares (21 pares)",
+        "preco": "R$ 48,90",
+        "link": "https://meli.la/2AaQkmg",
+        "conferido": "02/01 06:13",
+        "entrega": "full",
+        "estoque": "disponível no card em destaque"
+      },
+      {
+        "ordem": 6,
+        "id": "suporte-6-ganchos-atras-porta",
+        "item_id": "MLB72720743",
+        "nome": "Suporte de 6 ganchos para atrás da porta",
+        "preco": "R$ 25,82",
+        "link": "https://meli.la/139dvNS",
+        "conferido": "02/01 06:13",
+        "entrega": "full",
+        "estoque": "disponível no card em destaque"
+      },
+      {
+        "ordem": 7,
+        "id": "kit-2-porta-shampoo-adesivos",
+        "item_id": "MLB80903492",
+        "nome": "Kit 2 porta-shampoo adesivos, sem furar",
+        "preco": "R$ 38,90",
+        "link": "https://meli.la/2CmjW3D",
+        "conferido": "02/01 06:13",
+        "entrega": "full",
+        "estoque": "disponível no card em destaque"
+      },
+      {
+        "ordem": 8,
+        "id": "suporte-inox-vassoura-rodo-mop",
+        "item_id": "MLB51339648",
+        "nome": "Suporte inox para vassoura, rodo e mop",
+        "preco": "R$ 25,90",
+        "link": "https://meli.la/1VLGBQy",
+        "conferido": "02/01 06:13",
+        "entrega": "full",
+        "estoque": "disponível no card em destaque"
+      },
+      {
+        "ordem": 9,
+        "id": "cesto-dobravel-nylon",
+        "item_id": "MLB25943281",
+        "nome": "Cesto dobrável de nylon",
+        "preco": "R$ 19,00",
+        "link": "https://meli.la/1V5QqrF",
+        "conferido": "02/01 06:13",
+        "entrega": "full",
+        "estoque": "disponível no card em destaque"
+      }
+    ],
+    "obs": "Versão de 9 achados no Drive (subpasta 'versao-01-01-9-itens (aguarda ok do Ricardo)') ainda sem liberação vista. Conferência 02/01 06:13 pelo meli.la: 8 itens seguem no card em destaque, Full, mesmos preços da versão de 01/01. O organizador de geladeira (MLB47649271) está 'Anúncio em revisão', a R$ 78,90, e o card não mostra Full: sai da lista, sem troca. A capa de 9 itens ainda mostra esse organizador a R$ 48,77. O organizador de talheres voltou ao card em destaque, mas a R$ 56,90, acima de R$ 50, e continua fora. Não publicar até o Ricardo liberar e resolver a capa."
+  },
+  "story-isca-2027-01-02": {
+    "id": "story-isca-2027-01-02",
+    "nome": "Story 'Saiu!' da isca Casa em ordem pra 2027 — achado 1, porta-temperos giratório",
+    "loja": "Mercado Livre",
+    "conferido": "02/01 06:13",
+    "ano": 2027,
+    "data_comercial": "organização de janeiro",
+    "fase": "achados",
+    "entrega": "full",
+    "hora": "10:05",
+    "quem_posta": "Ricardo",
+    "mapa_quero": "achado 1, porta-temperos giratório (MLB71570644), 5 min depois",
+    "itens": [
+      {
+        "ordem": 1,
+        "id": "porta-temperos-giratorio-12-potes-vidro",
+        "item_id": "MLB71570644",
+        "nome": "Porta-temperos giratório, 12 potes de vidro",
+        "preco": "R$ 42,87",
+        "link": "https://meli.la/1xkjjjM",
+        "conferido": "02/01 06:13",
+        "entrega": "full"
+      }
+    ],
+    "obs": "Link preenchido. GET 02/01 06:13: mesmo produto, R$ 42,87, Full. Mapa do QUERO às 10:10 não feito nesta curadoria."
   }
 }
